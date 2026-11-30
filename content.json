@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 19–28°C. No severe-weather warning for the city.",
+    "weatherSummary": "Morning fog or mist. Bengaluru: 19–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, SUNDAY, NOVEMBER 29, 2026",
+    "dateline": "BENGALURU, MONDAY, NOVEMBER 30, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -20,236 +20,251 @@
       "City"
     ],
     [
-      "India & Public Health",
+      "India & Public Affairs",
       "Nation"
     ],
     [
-      "India & Industry & Diplomacy",
+      "India & Travel",
       "Nation"
     ],
     [
-      "Sport & Indian Teams",
+      "India & Sport",
       "Sport"
     ],
     [
-      "Bengaluru & Environment",
+      "Bengaluru & Public Services",
       "City"
     ],
     [
-      "India & Technology",
+      "India & Security",
       "Nation"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast for Bengaluru, with temperatures around 19–28°C and no severe-weather warning for the city.",
+    "text": "Morning fog or mist is forecast in Bengaluru. Temperatures: 19–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The Indian Express",
+    "source": "International Chess Federation (FIDE)",
     "kicker": "INDIA • WORLD CHESS CHAMPIONSHIP",
-    "headline": "GUKESH AND SINDAROV SEEK FIRST BREAKTHROUGH AS TITLE MATCH REACHES GAME FIVE",
-    "deck": "Four straight draws have left the world championship level at 2–2; the Indian defending champion plays Black in Sunday’s fifth game in Geneva.",
+    "headline": "SINDAROV TAKES 3–2 LEAD AFTER FIRST DECISIVE GAME AGAINST GUKESH",
+    "deck": "The Uzbek challenger converted a rook endgame after Gukesh’s queen exchange on move 31; the Indian champion has White in Monday’s sixth game.",
     "paragraphs": [
-      "India’s D Gukesh and Uzbekistan’s Javokhir Sindarov return to the board for Game 5 on Sunday, with the score level at two points apiece after four consecutive draws. Sindarov has White; play is scheduled for 3 pm local time in Geneva.",
-      "The 14-game contest runs through December 12, with the first player to reach 7½ points crowned champion. No result from Sunday’s game was available when this morning edition was prepared."
+      "Javokhir Sindarov defeated defending champion D Gukesh in 47 moves in Game 5 of the world chess championship on Sunday, taking a 3–2 lead in the 14-game match. It was the first decisive result after four draws.",
+      "Gukesh had equalised but, short on time, exchanged queens and entered a rook endgame that Sindarov converted. Nine games remain; Game 6 is scheduled for Monday at 3 pm Geneva time, with Gukesh playing White."
     ],
-    "moreUrl": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/",
+    "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/",
     "image": {
-      "src": "https://www.fide.com/wp-content/uploads/WCM-2026-D04-Gukesh-Sindarov.jpg",
-      "alt": "World champion D Gukesh and challenger Javokhir Sindarov during their 2026 title match in Geneva.",
-      "caption": "Gukesh and Sindarov begin Game 5 with the match tied 2–2. Photo: FIDE."
+      "src": "https://www.fide.com/wp-content/uploads/WCM-2026-D05-Gukesh-Presser.jpg",
+      "alt": "D Gukesh speaks to reporters after losing Game 5 of the world championship match in Geneva.",
+      "caption": "Gukesh said there is still a long way to go in the 14-game match. Photo: FIDE."
     }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The New Indian Express",
-    "kicker": "BENGALURU • ASHA WORKERS",
-    "headline": "KARNATAKA ANNOUNCES ₹2,000 ASHA HONORARIUM HIKE FROM JANUARY",
-    "subhead": "Union leaders welcomed the assurance, but some workers at Freedom Park said the protest’s status remained unsettled.",
+    "source": "The Indian Express",
+    "kicker": "JHARKHAND • ROAD CRASH",
+    "headline": "13 MEMBERS OF BIHAR FAMILY KILLED IN RAMGARH HIGHWAY CRASH",
+    "subhead": "The family was travelling to a temple; one survivor is being treated in hospital.",
     "paragraphs": [
-      "Chief Minister D K Shivakumar announced an additional ₹2,000 a month for Karnataka’s ASHA workers from January 1, 2027. The state says the increase will take their monthly honorarium to ₹9,000, including existing state and central components.",
-      "The union announced that its 12-day Bengaluru protest would end, while some workers at the site said they were not satisfied and wanted ₹15,000. The final status remained disputed in the report."
+      "Thirteen members of a family from Bihar’s Nalanda district were killed when their SUV crashed into another vehicle on NH-33 in Jharkhand’s Ramgarh district early Sunday. Four children and four women were among those who died.",
+      "One person survived and is receiving treatment. Police said the vehicle may have been travelling at high speed and are investigating the circumstances."
     ],
-    "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Nov/28/asha-workers-end-12-day-bengaluru-protest-after-karnataka-government-offers-2000-hike",
+    "moreUrl": "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/",
     "image": {
-      "src": "https://cf-images.assettype.com/newindianexpress%2F2026-11-28%2Fz3lbq4mz%2F1005318826.jpg?auto=format%2Ccompress&fit=max&rect=0%2C90%2C1280%2C720&w=480",
-      "alt": "Karnataka Deputy Chief Minister D K Shivakumar addresses a press conference after talks with ASHA and Anganwadi workers.",
-      "caption": "The honorarium increase is due to take effect on January 1, 2027. Screengrab: X/@DKShivakumar."
+      "src": "https://images.indianexpress.com/2026/11/Jharkhand-road-accident.jpg?w=1024",
+      "alt": "Police at the scene of a fatal crash involving a family’s SUV in Ramgarh district, Jharkhand.",
+      "caption": "The crash happened on NH-33 as the family travelled from Bihar. Photo: The Indian Express."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • CITY, CULTURE & GREEN SPACE —",
+      "separator": "— BENGALURU & KARNATAKA • CULTURE, COMMUNITY & SAFETY —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru city, culture and green space news",
+      "ariaLabel": "Bengaluru culture, community and safety news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • KADALEKAI PARISHE",
-          "headline": "POOR RAINS CUT GROUNDNUT SUPPLIES AT MALLESWARAM FAIR",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • CUBBON PARK",
+          "headline": "FLOWER SHOW BRINGS NAMMA METRO AND KARNATAKA WOMEN’S STORIES TO CUBBON PARK",
           "paragraphs": [
-            "The three-day Kadalekai Parishe opened Saturday with vendors reporting reduced harvests after poor rainfall. Raw groundnuts sold for ₹100–150 a kg and roasted varieties for ₹150–200, with more produce sourced from Tamil Nadu and Andhra Pradesh.",
-            "Organisers expected two to three lakh visitors; sellers described availability as the lowest in nearly a decade."
+            "The 13-day Hovugala Habba flower show runs through December 7, with floral displays inspired by Karnataka, including Namma Metro and tributes to Rani Abbakka, Kittur Rani Chennamma and Maharani Kempananjammanni.",
+            "Organisers say the display uses more than 1.25 lakh pots grown in the park, with additional plants brought in. Visitors have also raised accessibility concerns for older people and people with disabilities."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/kadalekai-parishe-poor-rains-hit-groundnut-supplies-in-bengaluru-prices-soar/amp_articleshow/136251712.cms"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/cubbon-park-flower-show-namma-metro-india-gate-replicas-bengaluru-10983743/lite/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/11/Bengaluru-Cubbon-Park-flower-show-inside.jpg?resize=600%2C338",
+            "alt": "Flower displays at the Cubbon Park flower show in Bengaluru.",
+            "caption": "The exhibition features floral installations and tributes to women from Karnataka. Photo: The Indian Express."
+          }
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • URBAN FOREST",
-          "headline": "TURAHALLI MINOR FOREST SPARED; TREE PARK SHIFTED TO ADJOINING LAND",
+          "source": "The Indian Express",
+          "kicker": "NORTH BENGALURU • WASTE MANAGEMENT",
+          "headline": "GERMAN-BORN RESIDENT’S QR-TRACKED SYSTEM HELPS BETTAHALASURU SORT 4.5 TONNES OF WASTE A DAY",
           "paragraphs": [
-            "Karnataka’s forest department will keep Turahalli Minor Forest out of a proposed mega tree park and develop adjacent barren land instead, following residents’ concerns about altering the natural forest.",
-            "The cabinet is expected to consider a wider proposal for ten Bengaluru green spaces."
+            "Myriam Shankar has spent more than two decades working on waste management in North Bengaluru. Her EcoGram project introduced household QR codes to track door-to-door collection in Bettahalasuru.",
+            "The gram panchayat now collects and sorts about 4.5 tonnes daily, sending wet waste for biomethanation and dry waste to authorised recyclers."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-govt-spares-turahalli-forest-plans-mega-tree-park-on-adjoining-land/amp_articleshow/136250935.cms"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/meet-german-banker-who-set-out-to-fix-north-bengalurus-garbage-problem-10983697/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/11/German-woman-Bengaluru-garbage-problem.jpg?w=1024",
+            "alt": "Myriam Shankar, who has worked on waste collection and recycling in North Bengaluru.",
+            "caption": "Shankar’s EcoGram project has worked with the Bettahalasuru gram panchayat. Photo: Special arrangement / The Indian Express."
+          }
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "KARNATAKA • INDUSTRY & JOBS",
-          "headline": "KAWASAKI TO CREATE ABOUT 600 TECHNICAL JOBS IN HAROHALLI",
+          "source": "The Indian Express",
+          "kicker": "CHIKKAMAGALURU • LABOUR & POLICE",
+          "headline": "POLICE BOOK COFFEE ESTATE OWNER, BROTHER OVER ALLEGED ASSAULT OF MIGRANT WORKERS",
           "paragraphs": [
-            "Karnataka says Japanese manufacturer Kawasaki has agreed to create around 600 technical jobs at its Harohalli facility, with recruitment focused on local candidates.",
-            "The announcement came during the chief minister’s Japan outreach as the state seeks further Japanese investment."
+            "Police booked two brothers after a 28-year-old worker alleged she was assaulted and threatened at a coffee estate in Chikkamagaluru. She and 34 other workers had travelled from Tamil Nadu for coffee-picking work.",
+            "Investigators are examining allegations of assault, caste abuse and a wage dispute. Police said four teams were formed to trace the accused; the allegations have not been adjudicated."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Nov/28/karnataka-looks-beyond-bengaluru-for-japanese-investments-kawasaki-to-create-600-jobs-in-harohalli-cm-dks"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/chikkamagaluru-coffee-estate-owner-brother-booked-assault-woman-worker-gun-10983180/lite/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/11/Karnataka-coffee-estate-assault.jpg?w=640",
+            "alt": "A screengrab published by The Indian Express in its report about the alleged assault of workers at a Karnataka coffee estate.",
+            "caption": "Police are investigating the workers’ allegations. Image: The Indian Express."
+          }
         }
       ]
     },
     {
-      "separator": "— INDIA • HEALTH, SCIENCE & CITIZENSHIP —",
+      "separator": "— INDIA • WATER, CULTURE & ENFORCEMENT —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India health, science and citizenship news",
+      "ariaLabel": "India water, culture and law enforcement news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • IMMUNISATION",
-          "headline": "INDIA UNLIKELY TO MEET 2026 MEASLES-RUBELLA ELIMINATION TARGET",
+          "source": "Hindustan Times",
+          "kicker": "INDIA–BANGLADESH • GANGA WATER TREATY",
+          "headline": "DHAKA SEEKS RENEWAL OF GANGA WATER TREATY AHEAD OF DECEMBER 12 EXPIRY",
           "paragraphs": [
-            "India is unlikely to meet its 2026 target to eliminate measles and rubella, despite first-dose vaccine coverage of about 98% and second-dose coverage of 95%, according to a report citing WHO.",
-            "The country recorded about 17,995 measles cases in 2025. The report says sustained immunisation and surveillance remain necessary."
+            "Bangladesh says it wants to renew the 1996 Ganga water-sharing treaty before it expires on December 12 and has written to India seeking talks. State Minister for Foreign Affairs Shama Obaed Islam said Dhaka prefers extending the existing agreement.",
+            "The treaty governs dry-season sharing at the Farakka Barrage. India had not publicly responded to the latest request in the report."
           ],
-          "moreUrl": "https://indianexpress.com/article/health-wellness/india-unlikely-to-meet-2026-measles-rubella-elimination-goal-despite-98-vaccination-coverage-who-10981804/"
+          "moreUrl": "https://www.hindustantimes.com/india-news/bangladesh-seeks-renewal-of-existinhg-ganga-water-treaty-issues-will-be-resolved-at-appropriate-time-101795969937435.html"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Press Information Bureau",
+          "kicker": "NEW DELHI • BHUPEN HAZARIKA CENTENARY",
+          "headline": "PM MODI JOINS CLOSING CEREMONY FOR BHUPEN HAZARIKA’S BIRTH CENTENARY",
+          "paragraphs": [
+            "The year-long centenary celebrations for singer-composer Bhupen Hazarika concluded at Bharat Mandapam in New Delhi on Sunday, with Prime Minister Narendra Modi attending the closing ceremony.",
+            "The event marked 100 years since Hazarika’s birth in Assam. Modi paid tribute to his influence on music and the culture of the Northeast."
+          ],
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343595&lang=2&reg=48"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "ThePrint (PTI)",
-          "kicker": "NEW DELHI • MEDICAL TECHNOLOGY",
-          "headline": "AIIMS DELHI PERFORMS INDIA’S FIRST ROBOTIC-GUIDED PARKINSON’S DBS",
+          "kicker": "MANIPUR • NARCOTICS ENFORCEMENT",
+          "headline": "SECURITY TEAMS DESTROY ILLEGAL POPPY CROPS ACROSS 19 ACRES IN MANIPUR",
           "paragraphs": [
-            "AIIMS Delhi says a joint team with Tel Aviv University has performed India’s first robotic-guided deep-brain-stimulation procedure for a patient with Parkinson’s disease.",
-            "Robotic guidance helps plan and guide electrode placement; the procedure was demonstrated at an international workshop."
+            "Joint teams destroyed poppy plantations across about 19 acres in Manipur’s Senapati and Tamenglong districts, police said Sunday. Teams collected samples during one of the operations.",
+            "The drives involved police, forest staff and central security personnel. Authorities said the cultivation was illegal."
           ],
-          "moreUrl": "https://theprint.in/india/aiims-delhi-performs-indias-first-robotic-guided-dbs-surgery-for-parkinsons/3112060/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • CITIZEN SERVICES",
-          "headline": "CITIZENSHIP REGISTRATION AND NATURALISATION CERTIFICATES TO GO DIGITAL",
-          "paragraphs": [
-            "A Home Ministry amendment provides for digital certificates for citizenship registration and naturalisation, with physical copies available on request.",
-            "The change updates certificate format and delivery rules; it does not alter citizenship eligibility criteria."
-          ],
-          "moreUrl": "https://indianexpress.com/article/india/citizenship-registration-naturalisation-certificates-to-go-digital-10981806/lite/"
+          "moreUrl": "https://theprint.in/india/manipur-illegal-poppy-plantations-on-19-acres-destroyed/3112173/"
         }
       ]
     },
     {
-      "separator": "— INDIA • INDUSTRY, DEFENCE & DIPLOMACY —",
+      "separator": "— INDIA • RAIL, AIR TRAVEL & CITY BENEFITS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India industry, defence and diplomacy news",
+      "ariaLabel": "India rail, air travel and public benefits news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Bharat Petroleum / NSE filing",
-          "kicker": "ANDHRA PRADESH • ENERGY INVESTMENT",
-          "headline": "BPCL BOARD CLEARS ₹1.27-LAKH-CRORE REFINERY AND PETROCHEMICAL COMPLEX",
+          "source": "The Tribune",
+          "kicker": "AIR TRAVEL • SAUDI ARABIA",
+          "headline": "AIR INDIA EXTENDS SAUDI FLIGHT SUSPENSIONS THROUGH DECEMBER 31",
           "paragraphs": [
-            "Bharat Petroleum’s board approved a greenfield refinery and petrochemical complex at Ramayapatnam, Andhra Pradesh, with estimated gross capital expenditure of ₹1,26,656 crore, subject to government and regulatory approvals.",
-            "The project would be taken up through a wholly owned subsidiary. The estimate carries a stated margin of plus or minus 20%."
+            "Air India said flights to and from Jeddah, Dammam and Riyadh will remain suspended until December 31, citing the prevailing regional situation. Air India Express is due to resume Jeddah services on December 2, according to the report.",
+            "Passengers with affected bookings should check the airline’s current rebooking and refund guidance before travelling."
           ],
-          "moreUrl": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf"
+          "moreUrl": "https://www.tribuneindia.com/news/india/air-india-extends-saudi-flight-suspension-till-dec-31-ai-express-to-resume-jeddah-services-on-dec-2/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "News9Live",
-          "kicker": "INDIAN NAVY • SHIPBUILDING",
-          "headline": "NAVY RECEIVES FINAL PROJECT 17A STEALTH FRIGATE VINDHYAGIRI",
+          "source": "Hindustan Times",
+          "kicker": "INDIAN RAILWAYS • FOOD SAFETY",
+          "headline": "IRCTC FINES VENDOR ₹2 LAKH AFTER PASSENGER FINDS METAL BOLT IN VADA",
           "paragraphs": [
-            "Garden Reach Shipbuilders and Engineers handed over Vindhyagiri to the Indian Navy in Kolkata, completing delivery of all seven Nilgiri-class Project 17A frigates.",
-            "The ship’s commissioning is a separate next step."
+            "IRCTC fined catering contractor Express Food Services ₹2 lakh after a passenger reported finding a metal bolt in a vada served on the Bengaluru–Belagavi Vande Bharat train.",
+            "The corporation said it had taken action against the contractor. The complaint prompted a wider discussion about onboard food checks."
           ],
-          "moreUrl": "https://www.news9live.com/india/indian-navy-receives-vindhyagiri-seventh-and-final-indigenous-stealth-frigate-under-project-17a-3028284/amp"
+          "moreUrl": "https://www.hindustantimes.com/india-news/irctc-imposes-fine-on-catering-firm-after-passenger-complains-about-metal-bolt-in-vande-bharat-food-101795973619842-amp.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • DENMARK PARTNERSHIP",
-          "headline": "INDIA AND DENMARK AGREE ON FIVE-YEAR PLAN FOR STRATEGIC COOPERATION",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • WELFARE BENEFITS",
+          "headline": "GBA SCHEDULES ₹352.81-CRORE WELFARE DISTRIBUTION FOR 17,771 BENEFICIARIES",
           "paragraphs": [
-            "India and Denmark agreed to a 2027–2031 action plan covering defence, emerging technologies, space and people mobility after talks between their foreign ministers in New Delhi.",
-            "The plan sets a framework for expanded cooperation; it is not a trade or defence treaty."
+            "The Greater Bengaluru Authority is scheduled to distribute benefits under ten welfare schemes to 17,771 selected beneficiaries at Bengaluru Palace Grounds on Monday.",
+            "The programme includes support for livelihoods, education, mobility and housing. The figure is a programme target; the distribution was still due to take place when this edition was prepared."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/india-denmark-joint-action-plan-2027-2031-jaishankar-rasmussen-defence-space-10982781/"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Nov/29/bengaluru-over-17000-to-benefit-from-gba-schemes-after-a-long-wait"
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA’S BOXERS, CRICKETERS & SHUTTLERS —",
+      "separator": "— SPORT • CHESS, HOCKEY & CRICKET —",
       "className": "news-section sports-section",
       "ariaLabel": "Indian sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "World Boxing",
-          "kicker": "INDIA • WORLD BOXING CUP",
-          "headline": "INDIA BOXERS OPEN WORLD CUP FINALS WITH FIVE WINS",
+          "source": "Hockey India",
+          "kicker": "INDIA • WOMEN’S ASIAN CHAMPIONS TROPHY",
+          "headline": "INDIA FIGHT BACK TO BEAT CHINA 3–1 AND CLAIM RECORD FOURTH HOCKEY TITLE",
           "paragraphs": [
-            "Indian boxers recorded five victories on the opening day of the World Boxing Cup Finals on Saturday. Nine other nations also had at least one winner.",
-            "Quarter-finals continue in Tashkent across the weekend; the opening-day tally is not a medal count."
+            "India came from behind to beat China 3–1 in Saturday’s final in Bhopal, winning the Women’s Asian Champions Trophy for a record fourth time and a third consecutive edition.",
+            "Deepika scored twice from penalty corners and Ishika added a field goal in a decisive third-quarter spell."
           ],
-          "moreUrl": "https://worldboxing.org/india-pick-up-five-wins-on-thrilling-opening-day-of-world-boxing-cup-finals/"
+          "moreUrl": "https://www.hockeyindia.org/news/indian-womens-hockey-team-crowns-historic-year-with-record-fourth-asian-champions-trophy-title-in-bhopal"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "BCCI",
-          "kicker": "WOMEN’S CRICKET • U19",
-          "headline": "INDIA U19 WOMEN GO 2–0 UP AFTER 106-RUN WIN OVER ENGLAND",
+          "source": "International Cricket Council",
+          "kicker": "CHRISTCHURCH • INDIA–NEW ZEALAND TEST",
+          "headline": "JUREL’S 88 NOT ENOUGH AS NEW ZEALAND BUILD 243-RUN LEAD IN SECOND TEST",
           "paragraphs": [
-            "India Under-19 women made 230 for six and dismissed England for 124 to win the second Youth T20I by 106 runs in Vadodara on Saturday.",
-            "The result gives India a 2–0 lead in the five-match series; the next match is scheduled for December 1."
+            "Dhruv Jurel made 88 as India were dismissed for 246 on Day 3 in Christchurch. New Zealand reached 133 for three in its second innings, leading by 243 at stumps.",
+            "India’s bowlers took three wickets late in the day, but New Zealand closed with seven still in hand."
           ],
-          "moreUrl": "https://www.bcci.tv/matches/239670/More/match-details"
+          "moreUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-tighten-grip-on-christchurch-test"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
+          "source": "The Week (PTI)",
           "kicker": "BADMINTON • SYED MODI INTERNATIONAL",
-          "headline": "TANVI SHARMA, TREESA–GAYATRI REACH FINALS IN LUCKNOW",
+          "headline": "TANVI SHARMA AND TREESA–GAYATRI FALL SHORT IN SYED MODI FINALS",
           "paragraphs": [
-            "Teenager Tanvi Sharma reached the women’s singles final with a comeback win over compatriot Unnati Hooda, while Treesa Jolly and Gayatri Gopichand advanced in women’s doubles.",
-            "The Syed Modi India International finals are scheduled for Sunday."
+            "Teenager Tanvi Sharma finished runner-up in women’s singles after losing to Thailand’s Supanida Katethong. Defending doubles champions Treesa Jolly and Gayatri Gopichand also lost their final in Lucknow.",
+            "The results ended India’s hopes of a home double at the Super 300 tournament."
           ],
-          "moreUrl": "https://www.hindustantimes.com/sports/badminton/syed-modi-badminton-teenager-tanvi-sharma-treesa-gayatri-in-final-101795876780954-amp.html"
+          "moreUrl": "https://www.theweek.in/wire-updates/sports/2026/11/29/treesa-gayatri-tanvi-lose-syed-modi-finals.amp.html"
         }
       ]
     }
