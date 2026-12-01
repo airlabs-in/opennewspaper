@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Morning fog or mist. Bengaluru: 19–28°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 16–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, MONDAY, NOVEMBER 30, 2026",
+    "dateline": "BENGALURU, TUESDAY, DECEMBER 1, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -24,7 +24,7 @@
       "Nation"
     ],
     [
-      "India & Travel",
+      "India & Economy",
       "Nation"
     ],
     [
@@ -32,239 +32,229 @@
       "Sport"
     ],
     [
-      "Bengaluru & Public Services",
+      "Bengaluru & Civic Life",
       "City"
     ],
     [
-      "India & Security",
+      "India & Infrastructure",
       "Nation"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Morning fog or mist is forecast in Bengaluru. Temperatures: 19–28°C; no weather warning is in force.",
+    "text": "Partly cloudy skies in Bengaluru. Temperatures: 16–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
     "source": "International Chess Federation (FIDE)",
     "kicker": "INDIA • WORLD CHESS CHAMPIONSHIP",
-    "headline": "SINDAROV TAKES 3–2 LEAD AFTER FIRST DECISIVE GAME AGAINST GUKESH",
-    "deck": "The Uzbek challenger converted a rook endgame after Gukesh’s queen exchange on move 31; the Indian champion has White in Monday’s sixth game.",
+    "headline": "SINDAROV BEATS GUKESH AGAIN, TAKES COMMANDING 4–2 MATCH LEAD",
+    "deck": "The challenger won with Black in 25 moves after a striking exchange sacrifice, leaving defending champion D Gukesh two points behind after six of 14 games.",
     "paragraphs": [
-      "Javokhir Sindarov defeated defending champion D Gukesh in 47 moves in Game 5 of the world chess championship on Sunday, taking a 3–2 lead in the 14-game match. It was the first decisive result after four draws.",
-      "Gukesh had equalised but, short on time, exchanged queens and entered a rook endgame that Sindarov converted. Nine games remain; Game 6 is scheduled for Monday at 3 pm Geneva time, with Gukesh playing White."
+      "Javokhir Sindarov defeated D Gukesh in Game 6 of the world championship match on Monday, resigning the Indian with the black pieces after 25 moves. It is the second consecutive win for the 20-year-old challenger.",
+      "Sindarov’s Hyper-Accelerated Dragon led to a sharp attack, capped by an exchange sacrifice on move 13. He now leads 4–2 in the 14-game match; Tuesday is a rest day before play resumes."
     ],
-    "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/",
+    "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/",
     "image": {
-      "src": "https://www.fide.com/wp-content/uploads/WCM-2026-D05-Gukesh-Presser.jpg",
-      "alt": "D Gukesh speaks to reporters after losing Game 5 of the world championship match in Geneva.",
-      "caption": "Gukesh said there is still a long way to go in the 14-game match. Photo: FIDE."
+      "src": "https://www.fide.com/wp-content/uploads/WCM-2026-D06-Presser.jpg",
+      "alt": "Javokhir Sindarov speaks after defeating D Gukesh in Game 6 of the world championship match.",
+      "caption": "Sindarov has won two games in a row and leads 4–2. Photo: FIDE / Michal Walusza."
     }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "JHARKHAND • ROAD CRASH",
-    "headline": "13 MEMBERS OF BIHAR FAMILY KILLED IN RAMGARH HIGHWAY CRASH",
-    "subhead": "The family was travelling to a temple; one survivor is being treated in hospital.",
+    "source": "The Associated Press",
+    "kicker": "MADHYA PRADESH • HIGHWAY CRASH",
+    "headline": "26 KILLED, 12 INJURED AFTER TRUCK CRUSHES PASSENGER BUS IN SATNA",
+    "subhead": "The collision happened on a highway in Madhya Pradesh; officials said the truck overturned on impact.",
     "paragraphs": [
-      "Thirteen members of a family from Bihar’s Nalanda district were killed when their SUV crashed into another vehicle on NH-33 in Jharkhand’s Ramgarh district early Sunday. Four children and four women were among those who died.",
-      "One person survived and is receiving treatment. Police said the vehicle may have been travelling at high speed and are investigating the circumstances."
+      "At least 26 people were killed and 12 injured when a truck collided with a passenger bus in Satna district, Madhya Pradesh, on Monday, authorities said. The truck overturned on impact, crushing the bus.",
+      "Prime Minister Narendra Modi offered condolences and announced financial assistance for the victims’ families. Officials said the injured were receiving treatment."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/",
-    "image": {
-      "src": "https://images.indianexpress.com/2026/11/Jharkhand-road-accident.jpg?w=1024",
-      "alt": "Police at the scene of a fatal crash involving a family’s SUV in Ramgarh district, Jharkhand.",
-      "caption": "The crash happened on NH-33 as the family travelled from Bihar. Photo: The Indian Express."
-    }
+    "moreUrl": "https://apnews.com/article/india-bus-accident-madhya-pradesh-5e012228acc54aad25981718f8219163"
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • CULTURE, COMMUNITY & SAFETY —",
+      "separator": "— BENGALURU & KARNATAKA • SAFETY, CIVIC LIFE & COURTS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru culture, community and safety news",
+      "ariaLabel": "Bengaluru safety, civic life and court news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • CUBBON PARK",
-          "headline": "FLOWER SHOW BRINGS NAMMA METRO AND KARNATAKA WOMEN’S STORIES TO CUBBON PARK",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • PAYING GUEST SAFETY",
+          "headline": "POLICE ISSUE 22 NOTICES TO PG OWNERS OVER MISSING CCTV CAMERAS",
           "paragraphs": [
-            "The 13-day Hovugala Habba flower show runs through December 7, with floral displays inspired by Karnataka, including Namma Metro and tributes to Rani Abbakka, Kittur Rani Chennamma and Maharani Kempananjammanni.",
-            "Organisers say the display uses more than 1.25 lakh pots grown in the park, with additional plants brought in. Visitors have also raised accessibility concerns for older people and people with disabilities."
+            "Police in Bengaluru’s northeast division issued 22 notices to paying-guest accommodation owners after inspections across Yelahanka, Devanahalli, Chikkajala and Bagalur found establishments without required CCTV cameras.",
+            "Teams also checked resident records, licences, locks, guards and fire extinguishers. The notices were issued under the Karnataka Public Safety (Measures) Enforcement Act."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/cubbon-park-flower-show-namma-metro-india-gate-replicas-bengaluru-10983743/lite/",
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-police-issue-22-notices-to-pg-owners-for-missing-cctv-during-inspections-in-northeast-division/articleshow/136303871.cms",
           "image": {
-            "src": "https://images.indianexpress.com/2026/11/Bengaluru-Cubbon-Park-flower-show-inside.jpg?resize=600%2C338",
-            "alt": "Flower displays at the Cubbon Park flower show in Bengaluru.",
-            "caption": "The exhibition features floral installations and tributes to women from Karnataka. Photo: The Indian Express."
+            "src": "https://static.toiimg.com/thumb/msid-136303870,imgsize-360212,width-400,height-225,resizemode-75/img-20261130-wa0013jpg.jpg",
+            "alt": "A Bengaluru police officer questions a paying guest accommodation employee during an inspection.",
+            "caption": "Police checked safety and record-keeping at PG accommodations in the northeast division. Photo: TOI."
           }
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "NORTH BENGALURU • WASTE MANAGEMENT",
-          "headline": "GERMAN-BORN RESIDENT’S QR-TRACKED SYSTEM HELPS BETTAHALASURU SORT 4.5 TONNES OF WASTE A DAY",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • WARD NAMES",
+          "headline": "HIGH COURT UPHOLDS STATE’S RENAMING OF HEMMIGEPURA WARD AS KENGERI KOTE",
           "paragraphs": [
-            "Myriam Shankar has spent more than two decades working on waste management in North Bengaluru. Her EcoGram project introduced household QR codes to track door-to-door collection in Bettahalasuru.",
-            "The gram panchayat now collects and sorts about 4.5 tonnes daily, sending wet waste for biomethanation and dry waste to authorised recyclers."
+            "The Karnataka High Court dismissed a public-interest petition challenging the state’s decision to rename Hemmigepura ward as Kengeri Kote. The petitioners had also contested the renaming of Mylasandra and Kengeri wards.",
+            "The division bench said the state acted within its legal powers and that the petitioners had not established standing to challenge the policy decision."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/meet-german-banker-who-set-out-to-fix-north-bengalurus-garbage-problem-10983697/",
-          "image": {
-            "src": "https://images.indianexpress.com/2026/11/German-woman-Bengaluru-garbage-problem.jpg?w=1024",
-            "alt": "Myriam Shankar, who has worked on waste collection and recycling in North Bengaluru.",
-            "caption": "Shankar’s EcoGram project has worked with the Bettahalasuru gram panchayat. Photo: Special arrangement / The Indian Express."
-          }
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-high-court-dismisses-pil-petition-challenging-renaming-of-hemmigepura-ward-to-kengeri-kote-in-bengaluru/amp_articleshow/136303887.cms"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "CHIKKAMAGALURU • LABOUR & POLICE",
-          "headline": "POLICE BOOK COFFEE ESTATE OWNER, BROTHER OVER ALLEGED ASSAULT OF MIGRANT WORKERS",
+          "source": "Hindustan Times",
+          "kicker": "BENGALURU • CYBERCRIME",
+          "headline": "WOMAN FILES COMPLAINT AFTER PRIVATE VIDEOS ALLEGEDLY APPEAR ON PORN SITES",
           "paragraphs": [
-            "Police booked two brothers after a 28-year-old worker alleged she was assaulted and threatened at a coffee estate in Chikkamagaluru. She and 34 other workers had travelled from Tamil Nadu for coffee-picking work.",
-            "Investigators are examining allegations of assault, caste abuse and a wage dispute. Police said four teams were formed to trace the accused; the allegations have not been adjudicated."
+            "A 26-year-old Bengaluru software professional told police that friends alerted her to intimate videos on pornographic websites. She alleges her former live-in partner retained the recordings after saying they had been deleted.",
+            "The complainant supplied links to investigators, who said the material had been taken down and that they were examining who uploaded it. Police are treating the case as an allegation under investigation."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/chikkamagaluru-coffee-estate-owner-brother-booked-assault-woman-worker-gun-10983180/lite/",
-          "image": {
-            "src": "https://images.indianexpress.com/2026/11/Karnataka-coffee-estate-assault.jpg?w=640",
-            "alt": "A screengrab published by The Indian Express in its report about the alleged assault of workers at a Karnataka coffee estate.",
-            "caption": "Police are investigating the workers’ allegations. Image: The Indian Express."
-          }
+          "moreUrl": "https://www.hindustantimes.com/india-news/bengaluru-woman-accuses-ex-partner-of-circulating-recordings-of-intimate-moments-on-porn-sites-101796012680095.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • WATER, CULTURE & ENFORCEMENT —",
+      "separator": "— INDIA • COURTS, WORK & PUBLIC POLICY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India water, culture and law enforcement news",
+      "ariaLabel": "India court, work and public policy news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "Hindustan Times",
-          "kicker": "INDIA–BANGLADESH • GANGA WATER TREATY",
-          "headline": "DHAKA SEEKS RENEWAL OF GANGA WATER TREATY AHEAD OF DECEMBER 12 EXPIRY",
+          "source": "The Indian Express",
+          "kicker": "SUPREME COURT • NATIONAL SONG",
+          "headline": "SUPREME COURT DECLINES TO STAY CENTRE’S SIX-STANZA VANDE MATARAM GUIDELINE",
           "paragraphs": [
-            "Bangladesh says it wants to renew the 1996 Ganga water-sharing treaty before it expires on December 12 and has written to India seeking talks. State Minister for Foreign Affairs Shama Obaed Islam said Dhaka prefers extending the existing agreement.",
-            "The treaty governs dry-season sharing at the Farakka Barrage. India had not publicly responded to the latest request in the report."
+            "The Supreme Court declined interim relief against the Centre’s protocol for singing or playing all six stanzas of Vande Mataram before the National Anthem when both are performed together.",
+            "The bench said the challenge required a response from the state before it could rule on the merits. It reiterated that people who do not recite the song cannot be penalised under its earlier clarification."
           ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/bangladesh-seeks-renewal-of-existinhg-ganga-water-treaty-issues-will-be-resolved-at-appropriate-time-101795969937435.html"
+          "moreUrl": "https://indianexpress.com/article/legal-news/supreme-court-refuses-pause-centres-vande-mataram-six-stanza-order-national-song-10984407/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Hindustan Times",
+          "kicker": "KERALA • WORKPLACE SAFETY",
+          "headline": "KERALA BILL WOULD ALLOW WOMEN’S NIGHT SHIFTS WITH TRANSPORT AND SECURITY SAFEGUARDS",
+          "paragraphs": [
+            "The Kerala government moved an amendment bill covering women employed between 9 pm and 6 am in shops and commercial establishments. It would permit night work while requiring safety arrangements.",
+            "The proposal includes transport and security measures and is intended to widen women’s access to night-shift jobs."
+          ],
+          "moreUrl": "https://www.hindustantimes.com/india-news/keralam-moves-bill-to-ease-night-shift-work-for-women-mandates-transport-security-101796047522447.html"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Ministry of Statistics and Programme Implementation",
+          "kicker": "INDIA • INDUSTRIAL OUTPUT",
+          "headline": "INDUSTRIAL PRODUCTION GROWS 13.2% IN OCTOBER, LED BY MANUFACTURING",
+          "paragraphs": [
+            "India’s Index of Industrial Production rose 13.2% year on year in October, according to the government’s release. Manufacturing output increased 14.3%, while electricity and gas supply rose 21%.",
+            "All 23 manufacturing industry groups recorded growth against October 2025; motor vehicles, electrical equipment and machinery were among the leading contributors."
+          ],
+          "moreUrl": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160944&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "separator": "— INDIA • BUSINESS, BENEFITS & CONNECTIVITY —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "India business, Bengaluru benefits and transport infrastructure news",
+      "stories": [
+        {
+          "className": "section-lead city-lead",
+          "headlineClass": "section-headline",
+          "source": "The Indian Express",
+          "kicker": "TATA SONS • IPO PLAN",
+          "headline": "TATA SONS BOARD BACKS IPO PATH, REJECTS NOEL TATA’S PRIVATE RESTRUCTURING PLAN",
+          "paragraphs": [
+            "Tata Sons’ board backed steps to comply with the Reserve Bank of India’s listing directive and rejected a reorganisation proposal aimed at keeping the holding company private, according to group sources cited by The Indian Express.",
+            "Noel Tata dissented on both decisions. The board’s actions remain subject to final court orders; a related Bombay High Court hearing is scheduled for January 21."
+          ],
+          "moreUrl": "https://indianexpress.com/article/business/tata-sons-ipo-noel-tata-dissent-chandrasekaran-reappointment-10985196/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/11/noel-tata-1.jpg?w=1024",
+            "alt": "Noel Tata, who dissented at the Tata Sons board meeting on the IPO and restructuring decisions.",
+            "caption": "The board backed an IPO path while rejecting the proposed private restructuring. File photo: The Indian Express."
+          }
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Mirror Now",
+          "kicker": "BENGALURU • WELFARE DISTRIBUTION",
+          "headline": "GBA DISTRIBUTES ₹350 CRORE IN BENEFITS TO 17,771 BENGALURU RESIDENTS",
+          "paragraphs": [
+            "The Greater Bengaluru Authority says it distributed benefits to 17,771 residents through a ₹350-crore initiative at Jana Kalyana Mahotsava. Support included vending vehicles, autorickshaws, mobility aids, vocational training and housing assistance.",
+            "Some recipients reported missing names on collection lists and unexpected fitting charges, according to the report."
+          ],
+          "moreUrl": "https://www.mirrornow.in/bengaluru-news/bengaluru-distributes-rs-350-crore-welfare-benefits-to-residents-article-156590652"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "Press Information Bureau",
-          "kicker": "NEW DELHI • BHUPEN HAZARIKA CENTENARY",
-          "headline": "PM MODI JOINS CLOSING CEREMONY FOR BHUPEN HAZARIKA’S BIRTH CENTENARY",
+          "kicker": "SIKKIM • RAIL CONNECTIVITY",
+          "headline": "EXCAVATION COMPLETE IN ALL 14 TUNNELS ON SIVOK–RANGPO RAIL PROJECT",
           "paragraphs": [
-            "The year-long centenary celebrations for singer-composer Bhupen Hazarika concluded at Bharat Mandapam in New Delhi on Sunday, with Prime Minister Narendra Modi attending the closing ceremony.",
-            "The event marked 100 years since Hazarika’s birth in Assam. Modi paid tribute to his influence on music and the culture of the Northeast."
+            "Indian Railways completed excavation of all 14 tunnels on the 45-km Sivok–Rangpo line after a breakthrough in its longest tunnel, a 5.3-km passage, on November 27.",
+            "The line runs through West Bengal into Sikkim and is intended to give the state its first rail connection. Tunnel excavation is complete; the railway is not yet operational."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343595&lang=2&reg=48"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "ThePrint (PTI)",
-          "kicker": "MANIPUR • NARCOTICS ENFORCEMENT",
-          "headline": "SECURITY TEAMS DESTROY ILLEGAL POPPY CROPS ACROSS 19 ACRES IN MANIPUR",
-          "paragraphs": [
-            "Joint teams destroyed poppy plantations across about 19 acres in Manipur’s Senapati and Tamenglong districts, police said Sunday. Teams collected samples during one of the operations.",
-            "The drives involved police, forest staff and central security personnel. Authorities said the cultivation was illegal."
-          ],
-          "moreUrl": "https://theprint.in/india/manipur-illegal-poppy-plantations-on-19-acres-destroyed/3112173/"
+          "moreUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343068&lang=2&reg=48"
         }
       ]
     },
     {
-      "separator": "— INDIA • RAIL, AIR TRAVEL & CITY BENEFITS —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "India rail, air travel and public benefits news",
-      "stories": [
-        {
-          "className": "section-lead city-lead",
-          "headlineClass": "section-headline",
-          "source": "The Tribune",
-          "kicker": "AIR TRAVEL • SAUDI ARABIA",
-          "headline": "AIR INDIA EXTENDS SAUDI FLIGHT SUSPENSIONS THROUGH DECEMBER 31",
-          "paragraphs": [
-            "Air India said flights to and from Jeddah, Dammam and Riyadh will remain suspended until December 31, citing the prevailing regional situation. Air India Express is due to resume Jeddah services on December 2, according to the report.",
-            "Passengers with affected bookings should check the airline’s current rebooking and refund guidance before travelling."
-          ],
-          "moreUrl": "https://www.tribuneindia.com/news/india/air-india-extends-saudi-flight-suspension-till-dec-31-ai-express-to-resume-jeddah-services-on-dec-2/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "INDIAN RAILWAYS • FOOD SAFETY",
-          "headline": "IRCTC FINES VENDOR ₹2 LAKH AFTER PASSENGER FINDS METAL BOLT IN VADA",
-          "paragraphs": [
-            "IRCTC fined catering contractor Express Food Services ₹2 lakh after a passenger reported finding a metal bolt in a vada served on the Bengaluru–Belagavi Vande Bharat train.",
-            "The corporation said it had taken action against the contractor. The complaint prompted a wider discussion about onboard food checks."
-          ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/irctc-imposes-fine-on-catering-firm-after-passenger-complains-about-metal-bolt-in-vande-bharat-food-101795973619842-amp.html"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "BENGALURU • WELFARE BENEFITS",
-          "headline": "GBA SCHEDULES ₹352.81-CRORE WELFARE DISTRIBUTION FOR 17,771 BENEFICIARIES",
-          "paragraphs": [
-            "The Greater Bengaluru Authority is scheduled to distribute benefits under ten welfare schemes to 17,771 selected beneficiaries at Bengaluru Palace Grounds on Monday.",
-            "The programme includes support for livelihoods, education, mobility and housing. The figure is a programme target; the distribution was still due to take place when this edition was prepared."
-          ],
-          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Nov/29/bengaluru-over-17000-to-benefit-from-gba-schemes-after-a-long-wait"
-        }
-      ]
-    },
-    {
-      "separator": "— SPORT • CHESS, HOCKEY & CRICKET —",
+      "separator": "— SPORT • SNOOKER, CRICKET & HOCKEY —",
       "className": "news-section sports-section",
       "ariaLabel": "Indian sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "Hockey India",
-          "kicker": "INDIA • WOMEN’S ASIAN CHAMPIONS TROPHY",
-          "headline": "INDIA FIGHT BACK TO BEAT CHINA 3–1 AND CLAIM RECORD FOURTH HOCKEY TITLE",
+          "source": "The New Indian Express",
+          "kicker": "INDIA • WORLD CUP OF SNOOKER",
+          "headline": "ADVANI AND MEHTA EDGE PAKISTAN 3–2 TO WIN WORLD CUP OF SNOOKER",
           "paragraphs": [
-            "India came from behind to beat China 3–1 in Saturday’s final in Bhopal, winning the Women’s Asian Champions Trophy for a record fourth time and a third consecutive edition.",
-            "Deepika scored twice from penalty corners and Ishika added a field goal in a decisive third-quarter spell."
+            "India A, represented by Pankaj Advani and Aditya Mehta, beat Pakistan B 3–2 in the final in Muscat on Sunday to win the World Cup of Snooker team title.",
+            "Mehta won the deciding frame after the teams traded frames in a tense final. India had also beaten defending champions Pakistan A in the semifinals."
           ],
-          "moreUrl": "https://www.hockeyindia.org/news/indian-womens-hockey-team-crowns-historic-year-with-record-fourth-asian-champions-trophy-title-in-bhopal"
+          "moreUrl": "https://www.newindianexpress.com/sport/sports-news/2026/Nov/29/world-cup-of-snooker-india-a-edge-out-pakistan-b-in-title-clash"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "International Cricket Council",
+          "source": "Hindustan Times",
           "kicker": "CHRISTCHURCH • INDIA–NEW ZEALAND TEST",
-          "headline": "JUREL’S 88 NOT ENOUGH AS NEW ZEALAND BUILD 243-RUN LEAD IN SECOND TEST",
+          "headline": "INDIA FACE 303-RUN CHASE ON FINAL DAY AS RAIN THREATENS SECOND TEST",
           "paragraphs": [
-            "Dhruv Jurel made 88 as India were dismissed for 246 on Day 3 in Christchurch. New Zealand reached 133 for three in its second innings, leading by 243 at stumps.",
-            "India’s bowlers took three wickets late in the day, but New Zealand closed with seven still in hand."
+            "India were 115 for one at stumps on Day 4, chasing 418 against New Zealand in Christchurch. The final day began with KL Rahul and Devdutt Padikkal at the crease.",
+            "Rain interruptions threatened to curtail the decider; the match was still in progress when this edition was prepared."
           ],
-          "moreUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-tighten-grip-on-christchurch-test"
+          "moreUrl": "https://www.hindustantimes.com/cricket/india-vs-new-zealand-live-score-2nd-test-day-5-ind-vs-nz-updates-match-scorecard-christchurch-today-december-1-101796021138246-amp.html"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "The Week (PTI)",
-          "kicker": "BADMINTON • SYED MODI INTERNATIONAL",
-          "headline": "TANVI SHARMA AND TREESA–GAYATRI FALL SHORT IN SYED MODI FINALS",
+          "source": "Hockey India",
+          "kicker": "INDIA • MEN’S HOCKEY",
+          "headline": "INDIA FINISHES NEW ZEALAND TOUR UNBEATEN TO CLAIM CENTENARY SERIES",
           "paragraphs": [
-            "Teenager Tanvi Sharma finished runner-up in women’s singles after losing to Thailand’s Supanida Katethong. Defending doubles champions Treesa Jolly and Gayatri Gopichand also lost their final in Lucknow.",
-            "The results ended India’s hopes of a home double at the Super 300 tournament."
+            "India completed its three-match men’s hockey tour of New Zealand unbeaten, with one win and two draws, to take the 2026 Century of Sporting Unity Series 1–0.",
+            "The final match in Auckland ended 2–2 on November 22, sealing the series for India."
           ],
-          "moreUrl": "https://www.theweek.in/wire-updates/sports/2026/11/29/treesa-gayatri-tanvi-lose-syed-modi-finals.amp.html"
+          "moreUrl": "https://hockeyindia.org/index.php/news/indian-mens-hockey-team-finishes-2026-india-new-zealand-century-of-sporting-unity-series-unbeaten"
         }
       ]
     }
