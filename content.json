@@ -5,18 +5,26 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 16–28°C. No weather warning in force.",
+    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 17–29°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, TUESDAY, DECEMBER 1, 2026",
+    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 2, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "Bengaluru & Karnataka",
+      "India & Parliament",
+      "Nation"
+    ],
+    [
+      "Bengaluru & Space Tech",
+      "City"
+    ],
+    [
+      "Bengaluru & Civic Life",
       "City"
     ],
     [
@@ -30,231 +38,213 @@
     [
       "India & Sport",
       "Sport"
-    ],
-    [
-      "Bengaluru & Civic Life",
-      "City"
-    ],
-    [
-      "India & Infrastructure",
-      "Nation"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies in Bengaluru. Temperatures: 16–28°C; no weather warning is in force.",
+    "text": "Fog or mist is likely in some Bengaluru areas early morning. Temperatures: 17–29°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "International Chess Federation (FIDE)",
-    "kicker": "INDIA • WORLD CHESS CHAMPIONSHIP",
-    "headline": "SINDAROV BEATS GUKESH AGAIN, TAKES COMMANDING 4–2 MATCH LEAD",
-    "deck": "The challenger won with Black in 25 moves after a striking exchange sacrifice, leaving defending champion D Gukesh two points behind after six of 14 games.",
+    "source": "The Associated Press",
+    "kicker": "INDIA • WOMEN’S REPRESENTATION & DELIMITATION",
+    "headline": "LOK SABHA PASSES BILL TO EXPAND HOUSE TO UP TO 850 SEATS, RESERVE ONE-THIRD FOR WOMEN",
+    "deck": "The constitutional amendment cleared the lower house 363–166. It still needs Rajya Sabha approval and presidential assent to become law.",
     "paragraphs": [
-      "Javokhir Sindarov defeated D Gukesh in Game 6 of the world championship match on Monday, resigning the Indian with the black pieces after 25 moves. It is the second consecutive win for the 20-year-old challenger.",
-      "Sindarov’s Hyper-Accelerated Dragon led to a sharp attack, capped by an exchange sacrifice on move 13. He now leads 4–2 in the 14-game match; Tuesday is a rest day before play resumes."
+      "The Lok Sabha passed a constitutional amendment proposing to expand the lower house from 543 seats to as many as 850 and reserve 33% of seats for women. The vote was 363–166, clearing the required two-thirds threshold.",
+      "The legislation must now pass the Rajya Sabha and receive presidential assent. Opposition parties backed greater women’s representation but raised concerns that redrawing constituencies could alter political influence between states."
     ],
-    "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/",
-    "image": {
-      "src": "https://www.fide.com/wp-content/uploads/WCM-2026-D06-Presser.jpg",
-      "alt": "Javokhir Sindarov speaks after defeating D Gukesh in Game 6 of the world championship match.",
-      "caption": "Sindarov has won two games in a row and leads 4–2. Photo: FIDE / Michal Walusza."
-    }
+    "moreUrl": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Associated Press",
-    "kicker": "MADHYA PRADESH • HIGHWAY CRASH",
-    "headline": "26 KILLED, 12 INJURED AFTER TRUCK CRUSHES PASSENGER BUS IN SATNA",
-    "subhead": "The collision happened on a highway in Madhya Pradesh; officials said the truck overturned on impact.",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • SPACE STARTUP",
+    "headline": "BENGALURU ROCKET STARTUP ASTROBASE RAISES ₹700 CRORE FOR REUSABLE LAUNCHERS",
+    "subhead": "The Series A will fund rocket-engine testing and a larger Bengaluru factory; the company is targeting its first orbital launch in 2029.",
     "paragraphs": [
-      "At least 26 people were killed and 12 injured when a truck collided with a passenger bus in Satna district, Madhya Pradesh, on Monday, authorities said. The truck overturned on impact, crushing the bus.",
-      "Prime Minister Narendra Modi offered condolences and announced financial assistance for the victims’ families. Officials said the injured were receiving treatment."
+      "Astrobase Space Technologies raised $75 million (about ₹700 crore) in a Series A led by Peak XV Partners, with participation from a subsidiary of the Abu Dhabi Investment Authority and other investors.",
+      "Founded by former ISRO propulsion scientist Devakumar Thammisetty and CoinDCX co-founder Neeraj Khandelwal, the company plans to expand its Bengaluru factory and develop reusable rockets."
     ],
-    "moreUrl": "https://apnews.com/article/india-bus-accident-madhya-pradesh-5e012228acc54aad25981718f8219163"
+    "moreUrl": "https://timesofindia.indiatimes.com/business/india-business/astrobase-raises-75-mn-valued-at-400-500-mn/articleshow/136303481.cms",
+    "image": {
+      "src": "https://static.toiimg.com/thumb/msid-136303480,imgsize-178290,width-400,height-225,resizemode-4/whatsapp-image-2026-11-30-at-091633jpeg.jpg",
+      "alt": "Astrobase co-founders Devakumar Thammisetty and Neeraj Khandelwal.",
+      "caption": "Astrobase plans to build reusable launch vehicles and expand its Bengaluru operations. Photo: TOI."
+    }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • SAFETY, CIVIC LIFE & COURTS —",
+      "separator": "— BENGALURU & KARNATAKA • CITY, CONNECTIVITY & WILDLIFE —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru safety, civic life and court news",
+      "ariaLabel": "Bengaluru and Karnataka city, connectivity and wildlife news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • PAYING GUEST SAFETY",
-          "headline": "POLICE ISSUE 22 NOTICES TO PG OWNERS OVER MISSING CCTV CAMERAS",
+          "source": "BLR Today, citing Vijaya Karnataka",
+          "kicker": "BENGALURU • POWER SUPPLY",
+          "headline": "BESCOM SCHEDULES FIVE-HOUR OUTAGE IN SOUTH BENGALURU AREAS TODAY",
           "paragraphs": [
-            "Police in Bengaluru’s northeast division issued 22 notices to paying-guest accommodation owners after inspections across Yelahanka, Devanahalli, Chikkajala and Bagalur found establishments without required CCTV cameras.",
-            "Teams also checked resident records, licences, locks, guards and fire extinguishers. The notices were issued under the Karnataka Public Safety (Measures) Enforcement Act."
+            "Emergency maintenance at the Subramanyapura sub-centre is scheduled to interrupt power from 11 am to 4 pm on December 2.",
+            "Areas listed include Uttarahalli, Kumaraswamy Layout, Vasantapura, Bikasipura and Gubbalalu, along with nearby neighbourhoods."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-police-issue-22-notices-to-pg-owners-for-missing-cctv-during-inspections-in-northeast-division/articleshow/136303871.cms",
-          "image": {
-            "src": "https://static.toiimg.com/thumb/msid-136303870,imgsize-360212,width-400,height-225,resizemode-75/img-20261130-wa0013jpg.jpg",
-            "alt": "A Bengaluru police officer questions a paying guest accommodation employee during an inspection.",
-            "caption": "Police checked safety and record-keeping at PG accommodations in the northeast division. Photo: TOI."
-          }
+          "moreUrl": "https://inblr.today/news/bengaluru-bescom-announces-power-cut-multiple-neighborhoods-december-2"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • WARD NAMES",
-          "headline": "HIGH COURT UPHOLDS STATE’S RENAMING OF HEMMIGEPURA WARD AS KENGERI KOTE",
+          "source": "The New Indian Express",
+          "kicker": "KARNATAKA • HUMAN–ELEPHANT CONFLICT",
+          "headline": "PREGNANT ELEPHANTS DELAY KARNATAKA’S OPERATION GAJA BY SIX MONTHS",
           "paragraphs": [
-            "The Karnataka High Court dismissed a public-interest petition challenging the state’s decision to rename Hemmigepura ward as Kengeri Kote. The petitioners had also contested the renaming of Mylasandra and Kengeri wards.",
-            "The division bench said the state acted within its legal powers and that the petitioners had not established standing to challenge the policy decision."
+            "The planned drive to move a herd from Belur in Hassan and Mudigere in Chikkamagaluru has been delayed because two of the 15 elephants in Mudigere are pregnant and cannot be disturbed.",
+            "The state says the operation will be extended by six months as officials work on the relocation plan and safeguards for nearby villages."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-high-court-dismisses-pil-petition-challenging-renaming-of-hemmigepura-ward-to-kengeri-kote-in-bengaluru/amp_articleshow/136303887.cms"
+          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/01/two-cow-elephants-pregnant-operation-gaja-further-delayed"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "BENGALURU • CYBERCRIME",
-          "headline": "WOMAN FILES COMPLAINT AFTER PRIVATE VIDEOS ALLEGEDLY APPEAR ON PORN SITES",
+          "source": "Moneycontrol",
+          "kicker": "BENGALURU • ORR METRO CONNECTIVITY",
+          "headline": "TECH PARK FIRMS SHOW INTEREST IN PROPOSED 3.5-KM ORR SKYWALK",
           "paragraphs": [
-            "A 26-year-old Bengaluru software professional told police that friends alerted her to intimate videos on pornographic websites. She alleges her former live-in partner retained the recordings after saying they had been deleted.",
-            "The complainant supplied links to investigators, who said the material had been taken down and that they were examining who uploaded it. Police are treating the case as an allegation under investigation."
+            "Prestige, Embassy and Bagmane have expressed interest in partnering with BMRCL on an elevated pedestrian corridor beneath the upcoming Blue Line along the Outer Ring Road.",
+            "The proposed route would link metro stations with nearby technology parks. Officials are discussing the idea; it is not yet an approved or completed project."
           ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/bengaluru-woman-accuses-ex-partner-of-circulating-recordings-of-intimate-moments-on-porn-sites-101796012680095.html"
+          "moreUrl": "https://www.moneycontrol.com/news/business/bengaluru-metro-prestige-embassy-bagmane-show-interest-in-3-5-km-orr-skywalk-says-krishna-byre-gowda-14093123.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • COURTS, WORK & PUBLIC POLICY —",
+      "separator": "— INDIA • COURTS, CULTURE & ENERGY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India court, work and public policy news",
+      "ariaLabel": "India court, culture and energy news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "SUPREME COURT • NATIONAL SONG",
-          "headline": "SUPREME COURT DECLINES TO STAY CENTRE’S SIX-STANZA VANDE MATARAM GUIDELINE",
+          "source": "The New Indian Express",
+          "kicker": "MUMBAI • FUGITIVE ECONOMIC OFFENDER ACT",
+          "headline": "MUMBAI PMLA COURT DECLARES ZAKIR NAIK A FUGITIVE ECONOMIC OFFENDER",
           "paragraphs": [
-            "The Supreme Court declined interim relief against the Centre’s protocol for singing or playing all six stanzas of Vande Mataram before the National Anthem when both are performed together.",
-            "The bench said the challenge required a response from the state before it could rule on the merits. It reiterated that people who do not recite the song cannot be penalised under its earlier clarification."
+            "A special court declared Islamic preacher Zakir Naik a fugitive economic offender under the 2018 law, on a petition filed by the Enforcement Directorate. The declaration allows authorities to seek confiscation of assets under the Act.",
+            "The court will hear the separate application on property confiscation on January 19. The ED says it has attached assets worth ₹50.49 crore; allegations in the case remain allegations, not a criminal conviction."
           ],
-          "moreUrl": "https://indianexpress.com/article/legal-news/supreme-court-refuses-pause-centres-vande-mataram-six-stanza-order-national-song-10984407/"
+          "moreUrl": "https://www.newindianexpress.com/states/maharashtra/2026/Dec/01/pmla-court-declares-zakir-naik-fugitive-economic-offender"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "KERALA • WORKPLACE SAFETY",
-          "headline": "KERALA BILL WOULD ALLOW WOMEN’S NIGHT SHIFTS WITH TRANSPORT AND SECURITY SAFEGUARDS",
+          "source": "President of India",
+          "kicker": "NAGALAND • HORNBILL FESTIVAL",
+          "headline": "PRESIDENT MURMU OPENS NAGALAND’S 10-DAY HORNBILL FESTIVAL",
           "paragraphs": [
-            "The Kerala government moved an amendment bill covering women employed between 9 pm and 6 am in shops and commercial establishments. It would permit night work while requiring safety arrangements.",
-            "The proposal includes transport and security measures and is intended to widen women’s access to night-shift jobs."
+            "President Droupadi Murmu inaugurated the 27th Hornbill Festival at Kisama’s Naga Heritage Village on December 1.",
+            "The annual cultural festival brings together Nagaland’s communities and traditions for a 10-day programme."
           ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/keralam-moves-bill-to-ease-night-shift-work-for-women-mandates-transport-security-101796047522447.html"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "Ministry of Statistics and Programme Implementation",
-          "kicker": "INDIA • INDUSTRIAL OUTPUT",
-          "headline": "INDUSTRIAL PRODUCTION GROWS 13.2% IN OCTOBER, LED BY MANUFACTURING",
-          "paragraphs": [
-            "India’s Index of Industrial Production rose 13.2% year on year in October, according to the government’s release. Manufacturing output increased 14.3%, while electricity and gas supply rose 21%.",
-            "All 23 manufacturing industry groups recorded growth against October 2025; motor vehicles, electrical equipment and machinery were among the leading contributors."
-          ],
-          "moreUrl": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160944&lang=2&reg=48"
-        }
-      ]
-    },
-    {
-      "separator": "— INDIA • BUSINESS, BENEFITS & CONNECTIVITY —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "India business, Bengaluru benefits and transport infrastructure news",
-      "stories": [
-        {
-          "className": "section-lead city-lead",
-          "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "TATA SONS • IPO PLAN",
-          "headline": "TATA SONS BOARD BACKS IPO PATH, REJECTS NOEL TATA’S PRIVATE RESTRUCTURING PLAN",
-          "paragraphs": [
-            "Tata Sons’ board backed steps to comply with the Reserve Bank of India’s listing directive and rejected a reorganisation proposal aimed at keeping the holding company private, according to group sources cited by The Indian Express.",
-            "Noel Tata dissented on both decisions. The board’s actions remain subject to final court orders; a related Bombay High Court hearing is scheduled for January 21."
-          ],
-          "moreUrl": "https://indianexpress.com/article/business/tata-sons-ipo-noel-tata-dissent-chandrasekaran-reappointment-10985196/",
-          "image": {
-            "src": "https://images.indianexpress.com/2026/11/noel-tata-1.jpg?w=1024",
-            "alt": "Noel Tata, who dissented at the Tata Sons board meeting on the IPO and restructuring decisions.",
-            "caption": "The board backed an IPO path while rejecting the proposed private restructuring. File photo: The Indian Express."
-          }
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "Mirror Now",
-          "kicker": "BENGALURU • WELFARE DISTRIBUTION",
-          "headline": "GBA DISTRIBUTES ₹350 CRORE IN BENEFITS TO 17,771 BENGALURU RESIDENTS",
-          "paragraphs": [
-            "The Greater Bengaluru Authority says it distributed benefits to 17,771 residents through a ₹350-crore initiative at Jana Kalyana Mahotsava. Support included vending vehicles, autorickshaws, mobility aids, vocational training and housing assistance.",
-            "Some recipients reported missing names on collection lists and unexpected fitting charges, according to the report."
-          ],
-          "moreUrl": "https://www.mirrornow.in/bengaluru-news/bengaluru-distributes-rs-350-crore-welfare-benefits-to-residents-article-156590652"
+          "moreUrl": "https://www.presidentofindia.gov.in/press_releases/president-india-graces-inaugural-ceremony-27th-hornbill-festival-kisama-nagaland"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "Press Information Bureau",
-          "kicker": "SIKKIM • RAIL CONNECTIVITY",
-          "headline": "EXCAVATION COMPLETE IN ALL 14 TUNNELS ON SIVOK–RANGPO RAIL PROJECT",
+          "kicker": "RAJASTHAN • INDIGENOUS NUCLEAR POWER",
+          "headline": "INDIA’S 700-MW RAPP-8 REACTOR REACHES FIRST CRITICALITY",
           "paragraphs": [
-            "Indian Railways completed excavation of all 14 tunnels on the 45-km Sivok–Rangpo line after a breakthrough in its longest tunnel, a 5.3-km passage, on November 27.",
-            "The line runs through West Bengal into Sikkim and is intended to give the state its first rail connection. Tunnel excavation is complete; the railway is not yet operational."
+            "RAPP-8 at Rawatbhata, Rajasthan, attained first criticality after clearance from the Atomic Energy Regulatory Board, the Prime Minister’s Office said.",
+            "The milestone begins a test and commissioning phase; it does not mean the reactor has entered commercial operation."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343068&lang=2&reg=48"
+          "moreUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2344068&lang=2&reg=48"
         }
       ]
     },
     {
-      "separator": "— SPORT • SNOOKER, CRICKET & HOCKEY —",
+      "separator": "— INDIA • ECONOMY, CURRENCY & HOUSEHOLD COSTS —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "India economy, currency and household cost news",
+      "stories": [
+        {
+          "className": "section-lead city-lead",
+          "headlineClass": "section-headline",
+          "source": "Ministry of Statistics and Programme Implementation",
+          "kicker": "INDIA • GDP ESTIMATES",
+          "headline": "INDIA’S ECONOMY GROWS 7.9% IN JULY–SEPTEMBER QUARTER",
+          "paragraphs": [
+            "Real GDP grew 7.9% year on year in the second quarter of FY 2026–27, according to estimates released by the Ministry of Statistics and Programme Implementation. Growth in the first half of the fiscal year was also estimated at 7.9%.",
+            "The ministry said the secondary and services sectors led the quarter’s growth. The estimate is a national output measure and does not indicate that every household or sector shared equally in the expansion."
+          ],
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Economic Times, citing Reuters",
+          "kicker": "CURRENCY • RUPEE & RBI",
+          "headline": "RUPEE CLOSES AT 92.50 AFTER EARLY SESSION GAINS",
+          "paragraphs": [
+            "The rupee touched 91.56 against the US dollar during trading on December 1 before closing at 92.50, after the Reserve Bank asked oil companies to meet part of their dollar demand in the market.",
+            "The currency’s daily movement followed a November recovery; exchange rates can change during the trading day."
+          ],
+          "moreUrl": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Business Standard",
+          "kicker": "CONSUMER COSTS • COMMERCIAL LPG",
+          "headline": "COMMERCIAL LPG CYLINDER PRICE RISES ₹20 FROM DECEMBER 1",
+          "paragraphs": [
+            "Oil marketing companies raised the price of a 19-kg commercial LPG cylinder by ₹20 in Delhi to ₹2,840 from December 1. Rates vary by city.",
+            "The revision applies to commercial cylinders used by hotels, restaurants and other businesses; domestic 14.2-kg cylinder prices were unchanged."
+          ],
+          "moreUrl": "https://www.business-standard.com/economy/news/commercial-cylinder-prices-hiked-from-december-1-check-rates-in-your-city-126120100160_1.html"
+        }
+      ]
+    },
+    {
+      "separator": "— SPORT • TEST CRICKET, WOMEN’S U19 & TABLE TENNIS —",
       "className": "news-section sports-section",
       "ariaLabel": "Indian sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The New Indian Express",
-          "kicker": "INDIA • WORLD CUP OF SNOOKER",
-          "headline": "ADVANI AND MEHTA EDGE PAKISTAN 3–2 TO WIN WORLD CUP OF SNOOKER",
+          "source": "The Indian Express",
+          "kicker": "CHRISTCHURCH • INDIA–NEW ZEALAND TEST",
+          "headline": "RAIN WASHES OUT FINAL DAY AS INDIA–NEW ZEALAND TEST ENDS IN A DRAW",
           "paragraphs": [
-            "India A, represented by Pankaj Advani and Aditya Mehta, beat Pakistan B 3–2 in the final in Muscat on Sunday to win the World Cup of Snooker team title.",
-            "Mehta won the deciding frame after the teams traded frames in a tense final. India had also beaten defending champions Pakistan A in the semifinals."
+            "Persistent rain prevented play on the fifth day of the second Test at Christchurch, ending India’s chase at 150 for one while pursuing a target of 418. The match was drawn and the two-Test series finished 0–0.",
+            "The result left India fourth in the 2025–27 World Test Championship table, with its points percentage falling to 48.72."
           ],
-          "moreUrl": "https://www.newindianexpress.com/sport/sports-news/2026/Nov/29/world-cup-of-snooker-india-a-edge-out-pakistan-b-in-title-clash"
+          "moreUrl": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-draw-series-day-5-washed-out-rain-wtc-final-chances-dented-10985805/lite/"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "CHRISTCHURCH • INDIA–NEW ZEALAND TEST",
-          "headline": "INDIA FACE 303-RUN CHASE ON FINAL DAY AS RAIN THREATENS SECOND TEST",
+          "source": "Board of Control for Cricket in India",
+          "kicker": "SURAT • WOMEN’S UNDER-19 T20",
+          "headline": "INDIA U19 WOMEN BEAT ENGLAND BY 76 RUNS",
           "paragraphs": [
-            "India were 115 for one at stumps on Day 4, chasing 418 against New Zealand in Christchurch. The final day began with KL Rahul and Devdutt Padikkal at the crease.",
-            "Rain interruptions threatened to curtail the decider; the match was still in progress when this edition was prepared."
+            "India Under-19 Women defeated England by 76 runs in the third Youth T20I in Surat on December 1.",
+            "The result gives India a 2–1 lead in the five-match series; the fourth match is scheduled for December 3."
           ],
-          "moreUrl": "https://www.hindustantimes.com/cricket/india-vs-new-zealand-live-score-2nd-test-day-5-ind-vs-nz-updates-match-scorecard-christchurch-today-december-1-101796021138246-amp.html"
+          "moreUrl": "https://www.bcci.tv/matches/1755a0cf-77f3-4ac7-ab0b-fc950f4115b8/india-under-19s-women-vs-england-under-19s-women/commentary"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Hockey India",
-          "kicker": "INDIA • MEN’S HOCKEY",
-          "headline": "INDIA FINISHES NEW ZEALAND TOUR UNBEATEN TO CLAIM CENTENARY SERIES",
+          "source": "The Hindu",
+          "kicker": "CHENGDU • ITTF MIXED TEAM WORLD CUP",
+          "headline": "INDIA TABLE TENNIS TEAM CLAIMS FIRST WORLD CUP WIN",
           "paragraphs": [
-            "India completed its three-match men’s hockey tour of New Zealand unbeaten, with one win and two draws, to take the 2026 Century of Sporting Unity Series 1–0.",
-            "The final match in Auckland ended 2–2 on November 22, sealing the series for India."
+            "India recorded its first win at the ITTF Mixed Team World Cup in Chengdu, beating Singapore 8–3 in a Stage 1 Group 1 tie.",
+            "India had lost 8–4 to France earlier in the group stage."
           ],
-          "moreUrl": "https://hockeyindia.org/index.php/news/indian-mens-hockey-team-finishes-2026-india-new-zealand-century-of-sporting-unity-series-unbeaten"
+          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.01_12_2026.pdf"
         }
       ]
     }
