@@ -5,26 +5,26 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 17–29°C. No weather warning in force.",
+    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 18–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 2, 2026",
+    "dateline": "BENGALURU, THURSDAY, DECEMBER 3, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "India & Parliament",
-      "Nation"
-    ],
-    [
-      "Bengaluru & Space Tech",
+      "Bengaluru & Crypto Enforcement",
       "City"
     ],
     [
-      "Bengaluru & Civic Life",
+      "Bengaluru & Metro",
+      "City"
+    ],
+    [
+      "Bengaluru & Karnataka",
       "City"
     ],
     [
@@ -42,209 +42,214 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Fog or mist is likely in some Bengaluru areas early morning. Temperatures: 17–29°C; no weather warning is in force.",
+    "text": "Fog or mist likely early morning in Bengaluru. 18–28°C; no weather warning in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The Associated Press",
-    "kicker": "INDIA • WOMEN’S REPRESENTATION & DELIMITATION",
-    "headline": "LOK SABHA PASSES BILL TO EXPAND HOUSE TO UP TO 850 SEATS, RESERVE ONE-THIRD FOR WOMEN",
-    "deck": "The constitutional amendment cleared the lower house 363–166. It still needs Rajya Sabha approval and presidential assent to become law.",
+    "source": "The Indian Express",
+    "kicker": "BENGALURU • ENFORCEMENT DIRECTORATE",
+    "headline": "ED SEARCHES BENGALURU FIRMS IN ALLEGED ₹4,000-CRORE CRYPTO REMITTANCE TRAIL",
+    "deck": "The agency says it is investigating suspected cross-border transfers through crypto and stablecoins. The searches are part of an ongoing FEMA inquiry; allegations are not findings.",
     "paragraphs": [
-      "The Lok Sabha passed a constitutional amendment proposing to expand the lower house from 543 seats to as many as 850 and reserve 33% of seats for women. The vote was 363–166, clearing the required two-thirds threshold.",
-      "The legislation must now pass the Rajya Sabha and receive presidential assent. Opposition parties backed greater women’s representation but raised concerns that redrawing constituencies could alter political influence between states."
+      "The Enforcement Directorate searched four premises in Bengaluru on December 2 in an investigation into alleged unauthorised cross-border transactions using cryptocurrencies and stablecoins. The agency estimates the remittances under examination at about ₹4,000 crore.",
+      "The ED alleges payment and crypto entities used digital assets and paper companies. Aspora said the searches concern an ongoing civil FEMA investigation; allegations remain under investigation."
     ],
-    "moreUrl": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4"
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/rs-4000-crore-crypto-trail-ed-raids-firms-in-bengaluru-no-office-shell-entities-flagged-10987503/",
+    "image": {
+      "src": "https://images.indianexpress.com/2026/12/Untitled-design-31_20261201235105.jpg?w=1024",
+      "alt": "Image accompanying a report on the ED's Bengaluru crypto investigation.",
+      "caption": "The ED searched Bengaluru premises in an ongoing FEMA investigation. Photo: The Indian Express."
+    }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Times of India",
-    "kicker": "BENGALURU • SPACE STARTUP",
-    "headline": "BENGALURU ROCKET STARTUP ASTROBASE RAISES ₹700 CRORE FOR REUSABLE LAUNCHERS",
-    "subhead": "The Series A will fund rocket-engine testing and a larger Bengaluru factory; the company is targeting its first orbital launch in 2029.",
+    "source": "Moneycontrol",
+    "kicker": "BENGALURU • NAMMA METRO",
+    "headline": "DRIVERLESS METRO TRIALS ON BENGALURU’S YELLOW AND PINK LINES TARGET 2028",
+    "subhead": "Trial phases are planned for 2028; platform screen doors and approvals remain prerequisites for driverless operations.",
     "paragraphs": [
-      "Astrobase Space Technologies raised $75 million (about ₹700 crore) in a Series A led by Peak XV Partners, with participation from a subsidiary of the Abu Dhabi Investment Authority and other investors.",
-      "Founded by former ISRO propulsion scientist Devakumar Thammisetty and CoinDCX co-founder Neeraj Khandelwal, the company plans to expand its Bengaluru factory and develop reusable rockets."
+      "BMRCL plans GoA4 driverless trials on the Yellow Line in the first half of 2028 and Pink Line in the second half.",
+      "Commercial service would require platform screen doors. BMRCL proposed them at 177 stations for an estimated ₹1,274 crore; the proposal awaits central approval. Trains currently operate with a driver."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/business/india-business/astrobase-raises-75-mn-valued-at-400-500-mn/articleshow/136303481.cms",
+    "moreUrl": "https://www.moneycontrol.com/news/india/bengaluru-metro-to-conduct-driverless-trial-runs-on-yellow-pink-lines-in-2028-14092507.html",
     "image": {
-      "src": "https://static.toiimg.com/thumb/msid-136303480,imgsize-178290,width-400,height-225,resizemode-4/whatsapp-image-2026-11-30-at-091633jpeg.jpg",
-      "alt": "Astrobase co-founders Devakumar Thammisetty and Neeraj Khandelwal.",
-      "caption": "Astrobase plans to build reusable launch vehicles and expand its Bengaluru operations. Photo: TOI."
+      "src": "https://images.moneycontrol.com/static-mcnews/2025/09/20250902091024_bengaluru-metro.jpg?height=431&impolicy=website&width=770",
+      "alt": "Bengaluru Metro train at a station.",
+      "caption": "BMRCL plans driverless trial runs on the Yellow and Pink lines. Photo: Moneycontrol."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • CITY, CONNECTIVITY & WILDLIFE —",
+      "separator": "— BENGALURU & KARNATAKA • CITY, INSTITUTIONS & PUBLIC SAFETY —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru and Karnataka city, connectivity and wildlife news",
+      "ariaLabel": "Bengaluru and Karnataka city, institutions and public safety news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "BLR Today, citing Vijaya Karnataka",
-          "kicker": "BENGALURU • POWER SUPPLY",
-          "headline": "BESCOM SCHEDULES FIVE-HOUR OUTAGE IN SOUTH BENGALURU AREAS TODAY",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • IISc ADMISSIONS",
+          "headline": "IISc files police complaint over alleged entrance test impersonation",
           "paragraphs": [
-            "Emergency maintenance at the Subramanyapura sub-centre is scheduled to interrupt power from 11 am to 4 pm on December 2.",
-            "Areas listed include Uttarahalli, Kumaraswamy Layout, Vasantapura, Bikasipura and Gubbalalu, along with nearby neighbourhoods."
+            "The Indian Institute of Science complained to police after finding the person who wrote an entrance test was allegedly not the person who later joined.",
+            "The suspected impersonation is under investigation; no court finding has been made."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-bescom-announces-power-cut-multiple-neighborhoods-december-2"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/gautam-who-wrote-test-wasnt-the-gautam-who-joined-iisc-files-police-complaint-10987142/"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
           "source": "The New Indian Express",
-          "kicker": "KARNATAKA • HUMAN–ELEPHANT CONFLICT",
-          "headline": "PREGNANT ELEPHANTS DELAY KARNATAKA’S OPERATION GAJA BY SIX MONTHS",
+          "kicker": "KARNATAKA • WINTER SESSION",
+          "headline": "Karnataka winter session opens amid debate over law repeals",
           "paragraphs": [
-            "The planned drive to move a herd from Belur in Hassan and Mudigere in Chikkamagaluru has been delayed because two of the 15 elephants in Mudigere are pregnant and cannot be disturbed.",
-            "The state says the operation will be extended by six months as officials work on the relocation plan and safeguards for nearby villages."
+            "The legislature’s winter session began in Belagavi with debate expected on repealing the state’s anti-conversion and cattle-preservation laws.",
+            "North Karnataka development and state funding are also on the agenda."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/01/two-cow-elephants-pregnant-operation-gaja-further-delayed"
+          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/02/winter-session-begins-fiery-showdown-looms-over-law-repeals-north-karnataka-neglect"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Moneycontrol",
-          "kicker": "BENGALURU • ORR METRO CONNECTIVITY",
-          "headline": "TECH PARK FIRMS SHOW INTEREST IN PROPOSED 3.5-KM ORR SKYWALK",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • POLICE",
+          "headline": "Two arrested after patient dies at Bengaluru de-addiction centre",
           "paragraphs": [
-            "Prestige, Embassy and Bagmane have expressed interest in partnering with BMRCL on an elevated pedestrian corridor beneath the upcoming Blue Line along the Outer Ring Road.",
-            "The proposed route would link metro stations with nearby technology parks. Officials are discussing the idea; it is not yet an approved or completed project."
+            "Police arrested two inmates on suspicion of assaulting a fellow patient, who died November 27.",
+            "Investigators say the suspects allegedly believed the patient had informed staff about an escape attempt. The case remains under investigation."
           ],
-          "moreUrl": "https://www.moneycontrol.com/news/business/bengaluru-metro-prestige-embassy-bagmane-show-interest-in-3-5-km-orr-skywalk-says-krishna-byre-gowda-14093123.html"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-de-addiction-centre-murder-two-inmates-arrested-10986020/"
         }
       ]
     },
     {
-      "separator": "— INDIA • COURTS, CULTURE & ENERGY —",
+      "separator": "— INDIA • DEVELOPMENT, BANKING & PUBLIC AFFAIRS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India court, culture and energy news",
+      "ariaLabel": "India development, banking and public affairs news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The New Indian Express",
-          "kicker": "MUMBAI • FUGITIVE ECONOMIC OFFENDER ACT",
-          "headline": "MUMBAI PMLA COURT DECLARES ZAKIR NAIK A FUGITIVE ECONOMIC OFFENDER",
+          "source": "United Nations Development Programme",
+          "kicker": "INDIA • HUMAN DEVELOPMENT",
+          "headline": "India enters high human development category for first time",
           "paragraphs": [
-            "A special court declared Islamic preacher Zakir Naik a fugitive economic offender under the 2018 law, on a petition filed by the Enforcement Directorate. The declaration allows authorities to seek confiscation of assets under the Act.",
-            "The court will hear the separate application on property confiscation on January 19. The ED says it has attached assets worth ₹50.49 crore; allegations in the case remain allegations, not a criminal conviction."
+            "India’s HDI value reached 0.700, placing the country in the high human development category for the first time, according to the 2026 Human Development Report.",
+            "The report ranks India 127th among 193 countries and territories. The index combines health, education and income measures."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/maharashtra/2026/Dec/01/pmla-court-declares-zakir-naik-fugitive-economic-offender"
+          "moreUrl": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "President of India",
-          "kicker": "NAGALAND • HORNBILL FESTIVAL",
-          "headline": "PRESIDENT MURMU OPENS NAGALAND’S 10-DAY HORNBILL FESTIVAL",
+          "source": "AIBEA; bank notices",
+          "kicker": "INDIA • BANKING",
+          "headline": "Bank unions call nationwide strike for Thursday",
           "paragraphs": [
-            "President Droupadi Murmu inaugurated the 27th Hornbill Festival at Kisama’s Naga Heritage Village on December 1.",
-            "The annual cultural festival brings together Nagaland’s communities and traditions for a 10-day programme."
+            "AIBEA, AIBOA and BEFI called a one-day bank strike for December 3, opposing the proposed sale of IDBI Bank.",
+            "Service impact can vary by bank and location; customers should check local branch arrangements."
           ],
-          "moreUrl": "https://www.presidentofindia.gov.in/press_releases/president-india-graces-inaugural-ceremony-27th-hornbill-festival-kisama-nagaland"
+          "moreUrl": "https://aibea.in/wp-content/uploads/2026/11/AIBEA-AIBOA-BEFI-press-release-dt-19-11-26.pdf"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau",
-          "kicker": "RAJASTHAN • INDIGENOUS NUCLEAR POWER",
-          "headline": "INDIA’S 700-MW RAPP-8 REACTOR REACHES FIRST CRITICALITY",
+          "source": "Reserve Bank of India",
+          "kicker": "BANKING • CUSTOMER COMPLAINTS",
+          "headline": "RBI banking ombudsman complaints rise 24% in FY26",
           "paragraphs": [
-            "RAPP-8 at Rawatbhata, Rajasthan, attained first criticality after clearance from the Atomic Energy Regulatory Board, the Prime Minister’s Office said.",
-            "The milestone begins a test and commissioning phase; it does not mean the reactor has entered commercial operation."
+            "Complaints handled under the RBI Integrated Ombudsman Scheme rose 24.14% in FY26 to 367,855 from 296,321 a year earlier.",
+            "Loans and advances were the largest category, followed by cards and deposits, the RBI report said."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2344068&lang=2&reg=48"
+          "moreUrl": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64104"
         }
       ]
     },
     {
-      "separator": "— INDIA • ECONOMY, CURRENCY & HOUSEHOLD COSTS —",
+      "separator": "— INDIA • TAX, TRADE & BENGALURU INFRASTRUCTURE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India economy, currency and household cost news",
+      "ariaLabel": "India tax, trade and Bengaluru airport infrastructure news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Ministry of Statistics and Programme Implementation",
-          "kicker": "INDIA • GDP ESTIMATES",
-          "headline": "INDIA’S ECONOMY GROWS 7.9% IN JULY–SEPTEMBER QUARTER",
+          "source": "Press Information Bureau",
+          "kicker": "INDIA • GST REVENUE",
+          "headline": "November GST collections jump 27% to ₹2.16 lakh crore",
           "paragraphs": [
-            "Real GDP grew 7.9% year on year in the second quarter of FY 2026–27, according to estimates released by the Ministry of Statistics and Programme Implementation. Growth in the first half of the fiscal year was also estimated at 7.9%.",
-            "The ministry said the secondary and services sectors led the quarter’s growth. The estimate is a national output measure and does not indicate that every household or sector shared equally in the expansion."
+            "Gross GST collections reached ₹2.16 lakh crore in November, up 27.2% from a year earlier, government data released December 1 showed.",
+            "Net GST revenue increased 16.8%. Monthly collections reflect activity, imports, refunds and compliance."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48"
+          "moreUrl": "https://ddnews.gov.in/en/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Economic Times, citing Reuters",
-          "kicker": "CURRENCY • RUPEE & RBI",
-          "headline": "RUPEE CLOSES AT 92.50 AFTER EARLY SESSION GAINS",
+          "source": "Reserve Bank of India",
+          "kicker": "INDIA • EXTERNAL ACCOUNTS",
+          "headline": "Current account deficit at 2% of GDP in July–September",
           "paragraphs": [
-            "The rupee touched 91.56 against the US dollar during trading on December 1 before closing at 92.50, after the Reserve Bank asked oil companies to meet part of their dollar demand in the market.",
-            "The currency’s daily movement followed a November recovery; exchange rates can change during the trading day."
+            "India recorded a current account deficit of $19.2 billion, or 2.0% of GDP, in Q2 FY27, the RBI said.",
+            "A year earlier it was $18.8 billion, or 2.1% of GDP."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms"
+          "moreUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Business Standard",
-          "kicker": "CONSUMER COSTS • COMMERCIAL LPG",
-          "headline": "COMMERCIAL LPG CYLINDER PRICE RISES ₹20 FROM DECEMBER 1",
+          "source": "Larsen & Toubro",
+          "kicker": "BENGALURU • KEMPEGOWDA INTERNATIONAL AIRPORT",
+          "headline": "L&T WINS MAJOR ORDER FOR BENGALURU AIRPORT TERMINAL 2 EXPANSION",
           "paragraphs": [
-            "Oil marketing companies raised the price of a 19-kg commercial LPG cylinder by ₹20 in Delhi to ₹2,840 from December 1. Rates vary by city.",
-            "The revision applies to commercial cylinders used by hotels, restaurants and other businesses; domestic 14.2-kg cylinder prices were unchanged."
+            "Larsen & Toubro said its Public Spaces, Airports & Health business secured an engineering, procurement and construction order for Phase II of Terminal 2 at Kempegowda International Airport.",
+            "The company classified the contract as a major order, a category valued between ₹5,000 crore and ₹10,000 crore."
           ],
-          "moreUrl": "https://www.business-standard.com/economy/news/commercial-cylinder-prices-hiked-from-december-1-check-rates-in-your-city-126120100160_1.html"
+          "moreUrl": "https://nsearchives.nseindia.com/corporate/PAM_02122026112330_PressRelease02122026-1.pdf"
         }
       ]
     },
     {
-      "separator": "— SPORT • TEST CRICKET, WOMEN’S U19 & TABLE TENNIS —",
+      "separator": "— SPORT • CRICKET, WRESTLING & FIXTURES —",
       "className": "news-section sports-section",
       "ariaLabel": "Indian sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "CHRISTCHURCH • INDIA–NEW ZEALAND TEST",
-          "headline": "RAIN WASHES OUT FINAL DAY AS INDIA–NEW ZEALAND TEST ENDS IN A DRAW",
+          "source": "India Today",
+          "kicker": "CRICKET • SYED MUSHTAQ ALI TROPHY",
+          "headline": "Abhishek Sharma hits 140 as Punjab beat Mumbai by 70 runs",
           "paragraphs": [
-            "Persistent rain prevented play on the fifth day of the second Test at Christchurch, ending India’s chase at 150 for one while pursuing a target of 418. The match was drawn and the two-Test series finished 0–0.",
-            "The result left India fourth in the 2025–27 World Test Championship table, with its points percentage falling to 48.72."
+            "Abhishek Sharma struck 140 from 52 balls as Punjab posted 326 for 7 against Mumbai in the Syed Mushtaq Ali Trophy Super League.",
+            "Mumbai made 256 before being bowled out. Punjab’s total was reported as the tournament’s second-highest."
           ],
-          "moreUrl": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-draw-series-day-5-washed-out-rain-wtc-final-chances-dented-10985805/lite/"
+          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-140-punjab-326-mumbai-syed-mushtaq-ali-trophy-2026-3052234-2026-12-02"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "Board of Control for Cricket in India",
-          "kicker": "SURAT • WOMEN’S UNDER-19 T20",
-          "headline": "INDIA U19 WOMEN BEAT ENGLAND BY 76 RUNS",
+          "source": "The Hindu",
+          "kicker": "WRESTLING • PRO WRESTLING LEAGUE",
+          "headline": "Sujeet Kalkal fetches record ₹67 lakh at league auction",
           "paragraphs": [
-            "India Under-19 Women defeated England by 76 runs in the third Youth T20I in Surat on December 1.",
-            "The result gives India a 2–1 lead in the five-match series; the fourth match is scheduled for December 3."
+            "Wrestler Sujeet Kalkal was bought for ₹67 lakh at the Pro Wrestling League auction, a record price for the event, according to coverage.",
+            "The auction took place November 30; the bid is a team purchase price, not athlete take-home pay."
           ],
-          "moreUrl": "https://www.bcci.tv/matches/1755a0cf-77f3-4ac7-ab0b-fc950f4115b8/india-under-19s-women-vs-england-under-19s-women/commentary"
+          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.01_12_2026.pdf"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "The Hindu",
+          "source": "Swedish Table Tennis Association",
           "kicker": "CHENGDU • ITTF MIXED TEAM WORLD CUP",
-          "headline": "INDIA TABLE TENNIS TEAM CLAIMS FIRST WORLD CUP WIN",
+          "headline": "India edge Sweden 8–5 in mixed team table tennis World Cup",
           "paragraphs": [
-            "India recorded its first win at the ITTF Mixed Team World Cup in Chengdu, beating Singapore 8–3 in a Stage 1 Group 1 tie.",
-            "India had lost 8–4 to France earlier in the group stage."
+            "India defeated Sweden 8–5 in a Stage 1 tie at the ITTF Mixed Team World Cup in Chengdu on December 2, according to the Swedish Table Tennis Association.",
+            "The close contest showcased strong Indian doubles play and kept the team in the group-stage fight."
           ],
-          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.01_12_2026.pdf"
+          "moreUrl": "https://sbtf.se/ittf-mixed-team-world-cup/stabil-insats-mot-brasilien-lagen-fanns-i-forlusten-mot-indien/"
         }
       ]
     }
