@@ -5,30 +5,30 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 18–28°C. No weather warning in force.",
+    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 17–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, THURSDAY, DECEMBER 3, 2026",
+    "dateline": "BENGALURU, FRIDAY, DECEMBER 4, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "Bengaluru & Crypto Enforcement",
+      "Bengaluru & Water",
       "City"
     ],
     [
-      "Bengaluru & Metro",
+      "Bengaluru & Rail",
       "City"
     ],
     [
-      "Bengaluru & Karnataka",
-      "City"
+      "Karnataka & Power",
+      "State"
     ],
     [
-      "India & Public Affairs",
+      "India & Public Safety",
       "Nation"
     ],
     [
@@ -42,214 +42,214 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Fog or mist likely early morning in Bengaluru. 18–28°C; no weather warning in force.",
+    "text": "IMD forecasts early-morning fog or mist in Bengaluru. Temperatures: 17–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The Indian Express",
-    "kicker": "BENGALURU • ENFORCEMENT DIRECTORATE",
-    "headline": "ED SEARCHES BENGALURU FIRMS IN ALLEGED ₹4,000-CRORE CRYPTO REMITTANCE TRAIL",
-    "deck": "The agency says it is investigating suspected cross-border transfers through crypto and stablecoins. The searches are part of an ongoing FEMA inquiry; allegations are not findings.",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • CAUVERY WATER SUPPLY",
+    "headline": "BENGALURU WATER SUPPLY OUTLOOK SPARKS DEBATE AS MLA WARNS OF 90-DAY RISK",
+    "deck": "An MLA says usable reservoir stocks may last about 90 days; BWSSB estimates supply for seven months. The estimates use different demand assumptions.",
     "paragraphs": [
-      "The Enforcement Directorate searched four premises in Bengaluru on December 2 in an investigation into alleged unauthorised cross-border transactions using cryptocurrencies and stablecoins. The agency estimates the remittances under examination at about ₹4,000 crore.",
-      "The ED alleges payment and crypto entities used digital assets and paper companies. Aspora said the searches concern an ongoing civil FEMA investigation; allegations remain under investigation."
+      "Malleswaram MLA CN Ashwath Narayan warned that Bengaluru could face a drinking-water crunch within 90 days, citing his estimate that four Cauvery-basin reservoirs have 40.8 TMC of usable stock after dead storage is excluded.",
+      "BWSSB chairperson N Manjula told TOI that 38–39 TMC of usable water could meet the needs of Bengaluru and nearby urban bodies for about seven months, based on a combined monthly requirement of roughly 3 TMC. Reservoirs also serve irrigation and mandated downstream releases, so the two projections reflect different assumptions."
     ],
-    "moreUrl": "https://indianexpress.com/article/cities/bangalore/rs-4000-crore-crypto-trail-ed-raids-firms-in-bengaluru-no-office-shell-entities-flagged-10987503/",
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-may-face-drinking-water-crisis-in-90-days-says-mla-cn-ashwath-narayan/articleshow/136385670.cms",
     "image": {
-      "src": "https://images.indianexpress.com/2026/12/Untitled-design-31_20261201235105.jpg?w=1024",
-      "alt": "Image accompanying a report on the ED's Bengaluru crypto investigation.",
-      "caption": "The ED searched Bengaluru premises in an ongoing FEMA investigation. Photo: The Indian Express."
+      "src": "https://static.toiimg.com/thumb/msid-136385668%2Cimgsize-38500%2Cwidth-400%2Cheight-225%2Cresizemode-75/cn-ashwath-narayanjpg.jpg",
+      "alt": "Karnataka MLA C N Ashwath Narayan, who raised concerns about Bengaluru reservoir levels.",
+      "caption": "MLA C N Ashwath Narayan raised concern over available Cauvery reservoir stocks. Photo: TOI."
     }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "Moneycontrol",
-    "kicker": "BENGALURU • NAMMA METRO",
-    "headline": "DRIVERLESS METRO TRIALS ON BENGALURU’S YELLOW AND PINK LINES TARGET 2028",
-    "subhead": "Trial phases are planned for 2028; platform screen doors and approvals remain prerequisites for driverless operations.",
+    "source": "The Indian Express",
+    "kicker": "BENGALURU–GOA • RAIL TRAVEL",
+    "headline": "NEW INTERMEDIATE TIMINGS FOR BENGALURU–MADGAON VANDE BHARAT TAKE EFFECT TODAY",
+    "subhead": "South Western Railway has revised timings at intermediate stops from December 4; the start and end station timings are unchanged.",
     "paragraphs": [
-      "BMRCL plans GoA4 driverless trials on the Yellow Line in the first half of 2028 and Pink Line in the second half.",
-      "Commercial service would require platform screen doors. BMRCL proposed them at 177 stations for an estimated ₹1,274 crore; the proposal awaits central approval. Trains currently operate with a driver."
+      "Train 26655 leaves Yesvantpur at 7:35 am and reaches Madgaon at 8:55 pm. Revised station timings apply at Shravanabelagola, Hassan, Sakleshpur, Subrahmanya Road and Kabakaputtur.",
+      "The return service, 26656, leaves Madgaon at 8:20 am and reaches Yesvantpur at 9:15 pm, with updated times at several intermediate stations. Travellers should check the current timetable before departure."
     ],
-    "moreUrl": "https://www.moneycontrol.com/news/india/bengaluru-metro-to-conduct-driverless-trial-runs-on-yellow-pink-lines-in-2028-14092507.html",
+    "moreUrl": "https://indianexpress.com/article/india/bengaluru-yesvantpur-madgaon-vande-bharat-express-revised-timings-10989677/",
     "image": {
-      "src": "https://images.moneycontrol.com/static-mcnews/2025/09/20250902091024_bengaluru-metro.jpg?height=431&impolicy=website&width=770",
-      "alt": "Bengaluru Metro train at a station.",
-      "caption": "BMRCL plans driverless trial runs on the Yellow and Pink lines. Photo: Moneycontrol."
+      "src": "https://images.indianexpress.com/2026/12/vande-bharat-express.jpg?w=1024",
+      "alt": "Vande Bharat Express train.",
+      "caption": "Indian Railways revised intermediate timings on the Yesvantpur–Madgaon service. Photo: Narendra Modi/X via The Indian Express."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • CITY, INSTITUTIONS & PUBLIC SAFETY —",
+      "separator": "— BENGALURU & KARNATAKA • ENERGY, TRANSIT & CIVIC COSTS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru and Karnataka city, institutions and public safety news",
+      "ariaLabel": "Bengaluru and Karnataka energy, transit and civic news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • IISc ADMISSIONS",
-          "headline": "IISc files police complaint over alleged entrance test impersonation",
+          "source": "Hindustan Times, citing Karnataka Energy Minister K J George",
+          "kicker": "KARNATAKA • SOLAR POWER",
+          "headline": "Karnataka targets 3,000 MW of KUSUM-C solar capacity by March 2027",
           "paragraphs": [
-            "The Indian Institute of Science complained to police after finding the person who wrote an entrance test was allegedly not the person who later joined.",
-            "The suspected impersonation is under investigation; no court finding has been made."
+            "Karnataka aims to reach 3,000 MW of solar capacity under the KUSUM-C scheme by March 2027 to support agricultural pump sets, Energy Minister K J George told the Assembly.",
+            "Current capacity is about 700 MW, he said. The state has arranged additional power purchases as low reservoir levels and weaker hydro and wind generation weigh on supply."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/gautam-who-wrote-test-wasnt-the-gautam-who-joined-iisc-files-police-complaint-10987142/"
+          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/karnataka-targets-3-000-mw-solar-capacity-under-kusum-c-by-march-2027-minister-george-101796297831884.html"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "KARNATAKA • WINTER SESSION",
-          "headline": "Karnataka winter session opens amid debate over law repeals",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • AIRPORT CONNECTIVITY",
+          "headline": "BMRCL SEEKS STUDIES FOR TWO MORE METRO LINKS TO KEMPEGOWDA AIRPORT",
           "paragraphs": [
-            "The legislature’s winter session began in Belagavi with debate expected on repealing the state’s anti-conversion and cattle-preservation laws.",
-            "North Karnataka development and state funding are also on the agenda."
+            "Bangalore Metro Rail Corporation has invited tenders for feasibility studies on two proposed 25-km airport corridors, from Kattamanallur Gate and from Nagawara via a Pink Line extension.",
+            "Separate detailed project reports are sought for two other proposed corridors. The routes remain proposals under study, not approved construction projects."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/02/winter-session-begins-fiery-showdown-looms-over-law-repeals-north-karnataka-neglect"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/namma-metro-88-km-corridors-two-airport-links-10990308/"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • POLICE",
-          "headline": "Two arrested after patient dies at Bengaluru de-addiction centre",
+          "source": "The Times of India",
+          "kicker": "KARNATAKA • MUNICIPAL WASTE",
+          "headline": "DRAFT KARNATAKA RULES PROPOSE HIGHER WASTE FEES AND FINES",
           "paragraphs": [
-            "Police arrested two inmates on suspicion of assaulting a fellow patient, who died November 27.",
-            "Investigators say the suspects allegedly believed the patient had informed staff about an escape attempt. The case remains under investigation."
+            "A draft state model bylaw proposes revised monthly waste charges and higher penalties for littering, poor segregation, open dumping and plastic-rule violations in municipal corporations outside the Greater Bengaluru Authority.",
+            "The draft is open for objections and suggestions for 30 days. It is not yet in force."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-de-addiction-centre-murder-two-inmates-arrested-10986020/"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/after-hike-in-price-of-milk-and-bus-fares-residents-could-have-to-pay-more-for-waste-collection-with-draft-bill-proposing-hefty-increase-and-steep-fines-for-civic-violations/articleshow/136343798.cms"
         }
       ]
     },
     {
-      "separator": "— INDIA • DEVELOPMENT, BANKING & PUBLIC AFFAIRS —",
+      "separator": "— INDIA • PUBLIC SAFETY, AIR & CULTURE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India development, banking and public affairs news",
+      "ariaLabel": "India public safety, air quality and culture news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "United Nations Development Programme",
-          "kicker": "INDIA • HUMAN DEVELOPMENT",
-          "headline": "India enters high human development category for first time",
+          "source": "The Indian Express",
+          "kicker": "KERALA • FOOD SAFETY",
+          "headline": "266 HOSPITALISED AFTER SUSPECTED FOOD POISONING AT SCHOOL FUNDRAISER",
           "paragraphs": [
-            "India’s HDI value reached 0.700, placing the country in the high human development category for the first time, according to the 2026 Human Development Report.",
-            "The report ranks India 127th among 193 countries and territories. The index combines health, education and income measures."
+            "At least 266 people, including children, teachers and parents, were hospitalised after eating chicken biryani at a fundraiser near Kattakkada in Thiruvananthapuram, Kerala, the report said.",
+            "About 1,500 packets were distributed. Officials said no patient was in serious condition; the food is a suspected source as the inquiry continues. A supplier’s stall was issued a closure notice for operating without a food-safety licence."
           ],
-          "moreUrl": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries"
+          "moreUrl": "https://indianexpress.com/article/india/breaking-news-live-updates-india-3-december-2026-delhi-aqi-today-protests-bangladesh-border-weather-rahul-gandhi-keralam-school-food-poisoning-biriyani-10989231/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "AIBEA; bank notices",
-          "kicker": "INDIA • BANKING",
-          "headline": "Bank unions call nationwide strike for Thursday",
+          "source": "The Indian Express",
+          "kicker": "DELHI • AIR QUALITY",
+          "headline": "DELHI’S AIR QUALITY SLIPS BACK INTO ‘VERY POOR’ CATEGORY",
           "paragraphs": [
-            "AIBEA, AIBOA and BEFI called a one-day bank strike for December 3, opposing the proposed sale of IDBI Bank.",
-            "Service impact can vary by bank and location; customers should check local branch arrangements."
+            "Delhi’s average Air Quality Index rose to 307 on Thursday, placing it in the very poor category, according to the report. Several monitoring stations recorded readings above 300.",
+            "At the airport, shallow fog reduced visibility and runway visual range. Conditions may change through the day."
           ],
-          "moreUrl": "https://aibea.in/wp-content/uploads/2026/11/AIBEA-AIBOA-BEFI-press-release-dt-19-11-26.pdf"
+          "moreUrl": "https://indianexpress.com/article/india/breaking-news-live-updates-india-3-december-2026-delhi-aqi-today-protests-bangladesh-border-weather-rahul-gandhi-keralam-school-food-poisoning-biriyani-10989231/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Reserve Bank of India",
-          "kicker": "BANKING • CUSTOMER COMPLAINTS",
-          "headline": "RBI banking ombudsman complaints rise 24% in FY26",
+          "source": "LiveLaw",
+          "kicker": "NEW DELHI • SUPREME COURT",
+          "headline": "SUPREME COURT DISMISSES PLEA CHALLENGING ‘RAMAYANA’ FILM CERTIFICATION",
           "paragraphs": [
-            "Complaints handled under the RBI Integrated Ombudsman Scheme rose 24.14% in FY26 to 367,855 from 296,321 a year earlier.",
-            "Loans and advances were the largest category, followed by cards and deposits, the RBI report said."
+            "The Supreme Court dismissed a petition seeking suspension or revocation of the film’s certification. The petitioner alleged that parts of the adaptation distorted the epic; those claims were arguments in the plea.",
+            "The ruling leaves the certification in place. The Court’s dismissal was not a judicial finding on the film’s artistic interpretation."
           ],
-          "moreUrl": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64104"
+          "moreUrl": "https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-ban-ramayan-movie-for-alleged-distortion-of-ancient-epic-561039"
         }
       ]
     },
     {
-      "separator": "— INDIA • TAX, TRADE & BENGALURU INFRASTRUCTURE —",
+      "separator": "— INDIA • FARMERS, MARKETS & RAILWAYS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India tax, trade and Bengaluru airport infrastructure news",
+      "ariaLabel": "India farmer, market and rail news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Press Information Bureau",
-          "kicker": "INDIA • GST REVENUE",
-          "headline": "November GST collections jump 27% to ₹2.16 lakh crore",
+          "source": "News on AIR",
+          "kicker": "UTTAR PRADESH • SUGARCANE FARMERS",
+          "headline": "UP RAISES SUGARCANE PRICES BY UP TO ₹50 PER QUINTAL",
           "paragraphs": [
-            "Gross GST collections reached ₹2.16 lakh crore in November, up 27.2% from a year earlier, government data released December 1 showed.",
-            "Net GST revenue increased 16.8%. Monthly collections reflect activity, imports, refunds and compliance."
+            "Uttar Pradesh increased the state-advised price for early-maturing sugarcane to ₹450 per quintal, from ₹400, and the normal variety to ₹430, from ₹390, the government broadcaster reported.",
+            "The state said about 60–65 lakh farmers could benefit and announced a ₹4,500-crore transfer to farmers’ accounts. These are state government figures and announcements."
           ],
-          "moreUrl": "https://ddnews.gov.in/en/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8/"
+          "moreUrl": "https://newsonair.gov.in/up-increase-in-sugarcane-prices-to-benefit-around-65-lakh-farmers-across-the-state/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Reserve Bank of India",
-          "kicker": "INDIA • EXTERNAL ACCOUNTS",
-          "headline": "Current account deficit at 2% of GDP in July–September",
+          "source": "Akashvani News",
+          "kicker": "INDIA • MARKETS",
+          "headline": "SENSEX AND NIFTY CLOSE LOWER FOR A THIRD STRAIGHT SESSION",
           "paragraphs": [
-            "India recorded a current account deficit of $19.2 billion, or 2.0% of GDP, in Q2 FY27, the RBI said.",
-            "A year earlier it was $18.8 billion, or 2.1% of GDP."
+            "Benchmark indices ended lower for a third consecutive session on December 3. The Sensex fell 263 points, or 0.31%, to 83,367, while the Nifty declined 22 points to 25,649.",
+            "These are closing levels reported by Akashvani; daily market moves do not indicate the performance of every listed company."
           ],
-          "moreUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095"
+          "moreUrl": "https://newsonair.gov.in/?cat=national&id=NN15739"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Larsen & Toubro",
-          "kicker": "BENGALURU • KEMPEGOWDA INTERNATIONAL AIRPORT",
-          "headline": "L&T WINS MAJOR ORDER FOR BENGALURU AIRPORT TERMINAL 2 EXPANSION",
+          "source": "The Indian Express, citing Indian Railways data",
+          "kicker": "INDIA • RAILWAYS",
+          "headline": "VARANASI–DELHI VANDE BHARAT SLEEPER LOGS 106.5% AVERAGE OCCUPANCY",
           "paragraphs": [
-            "Larsen & Toubro said its Public Spaces, Airports & Health business secured an engineering, procurement and construction order for Phase II of Terminal 2 at Kempegowda International Airport.",
-            "The company classified the contract as a major order, a category valued between ₹5,000 crore and ₹10,000 crore."
+            "The Varanasi–New Delhi Vande Bharat Sleeper averaged 106.5% occupancy during its first month of operation, according to railway data cited in the report.",
+            "Occupancy can exceed 100% when passengers travel on only part of a route and seats are reused between stops; it does not mean every departure carried more passengers than physical seats."
           ],
-          "moreUrl": "https://nsearchives.nseindia.com/corporate/PAM_02122026112330_PressRelease02122026-1.pdf"
+          "moreUrl": "https://indianexpress.com/article/india/vande-bharat-sleeper-106-5-percent-occupancy-varanasi-delhi-10989742/"
         }
       ]
     },
     {
-      "separator": "— SPORT • CRICKET, WRESTLING & FIXTURES —",
+      "separator": "— SPORT • CHESS, CRICKET & BOXING —",
       "className": "news-section sports-section",
       "ariaLabel": "Indian sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "India Today",
-          "kicker": "CRICKET • SYED MUSHTAQ ALI TROPHY",
-          "headline": "Abhishek Sharma hits 140 as Punjab beat Mumbai by 70 runs",
+          "source": "The Guardian",
+          "kicker": "CHESS • WORLD CHAMPIONSHIP",
+          "headline": "GUKESH AND SINDAROV DRAW GAME EIGHT; CHALLENGER LEADS 5–3",
           "paragraphs": [
-            "Abhishek Sharma struck 140 from 52 balls as Punjab posted 326 for 7 against Mumbai in the Syed Mushtaq Ali Trophy Super League.",
-            "Mumbai made 256 before being bowled out. Punjab’s total was reported as the tournament’s second-highest."
+            "Defending champion D Gukesh drew the eighth game against Javokhir Sindarov after 41 moves in Geneva, leaving the challenger ahead 5–3 in the 14-game match.",
+            "The draw followed an opening surprise but brought no major change to the standings. The match continues through December 12."
           ],
-          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-140-punjab-326-mumbai-syed-mushtaq-ali-trophy-2026-3052234-2026-12-02"
+          "moreUrl": "https://www.theguardian.com/sport/2026/dec/03/world-chess-championship-2026-game-8-gukesh-sindarov-draw"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "The Hindu",
-          "kicker": "WRESTLING • PRO WRESTLING LEAGUE",
-          "headline": "Sujeet Kalkal fetches record ₹67 lakh at league auction",
+          "source": "MaidanBeat match results",
+          "kicker": "CRICKET • INDIA A WOMEN",
+          "headline": "INDIA A WOMEN BEAT ENGLAND A BY 94 RUNS IN SECOND T20",
           "paragraphs": [
-            "Wrestler Sujeet Kalkal was bought for ₹67 lakh at the Pro Wrestling League auction, a record price for the event, according to coverage.",
-            "The auction took place November 30; the bid is a team purchase price, not athlete take-home pay."
+            "India A Women scored 217 for 8 and dismissed England A Women for 123 to win the second T20 by 94 runs on December 3.",
+            "The result came in the England A Women tour of India; the teams are scheduled to meet again on December 5."
           ],
-          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.01_12_2026.pdf"
+          "moreUrl": "https://maidanbeat.com/cricket/today/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Swedish Table Tennis Association",
-          "kicker": "CHENGDU • ITTF MIXED TEAM WORLD CUP",
-          "headline": "India edge Sweden 8–5 in mixed team table tennis World Cup",
+          "source": "Akashvani News",
+          "kicker": "BOXING • WORLD CUP FINALS",
+          "headline": "INDIA FINISH WITH 12 MEDALS AT WORLD BOXING CUP FINALS",
           "paragraphs": [
-            "India defeated Sweden 8–5 in a Stage 1 tie at the ITTF Mixed Team World Cup in Chengdu on December 2, according to the Swedish Table Tennis Association.",
-            "The close contest showcased strong Indian doubles play and kept the team in the group-stage fight."
+            "India ended the season-ending finals in Tashkent with 12 medals: four silver and eight bronze, according to Akashvani.",
+            "Jyoti Gulia, Saneh, Alfiya Pathan and Poonam each won silver after reaching their weight-class finals."
           ],
-          "moreUrl": "https://sbtf.se/ittf-mixed-team-world-cup/stabil-insats-mot-brasilien-lagen-fanns-i-forlusten-mot-indien/"
+          "moreUrl": "https://newsonair.gov.in/findian-women-boxers-clinch-four-silver-medals-at-world-cup-finals/"
         }
       ]
     }
