@@ -5,251 +5,263 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist likely early morning. Bengaluru: 17–28°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 16–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, FRIDAY, DECEMBER 4, 2026",
+    "dateline": "BENGALURU, SATURDAY, DECEMBER 5, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "Bengaluru & Water",
-      "City"
+      [
+        "Bengaluru & Water",
+        "City"
+      ]
     ],
     [
-      "Bengaluru & Rail",
-      "City"
+      [
+        "Bengaluru & Transit",
+        "City"
+      ]
     ],
     [
-      "Karnataka & Power",
-      "State"
+      [
+        "India & Culture",
+        "Nation"
+      ]
     ],
     [
-      "India & Public Safety",
-      "Nation"
+      [
+        "India & Public Safety",
+        "Nation"
+      ]
     ],
     [
-      "India & Economy",
-      "Nation"
+      [
+        "India & Economy",
+        "Nation"
+      ]
     ],
     [
-      "India & Sport",
-      "Sport"
+      [
+        "India & Sport",
+        "Sport"
+      ]
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "IMD forecasts early-morning fog or mist in Bengaluru. Temperatures: 17–28°C; no weather warning is in force.",
+    "text": "Partly cloudy conditions are forecast for Bengaluru. Temperatures: 16–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The Times of India",
-    "kicker": "BENGALURU • CAUVERY WATER SUPPLY",
-    "headline": "BENGALURU WATER SUPPLY OUTLOOK SPARKS DEBATE AS MLA WARNS OF 90-DAY RISK",
-    "deck": "An MLA says usable reservoir stocks may last about 90 days; BWSSB estimates supply for seven months. The estimates use different demand assumptions.",
+    "source": "Reserve Bank of India",
+    "kicker": "INDIA • MONETARY POLICY",
+    "headline": "RBI RAISES REPO RATE BY 50 BASIS POINTS TO 6%",
+    "deck": "The central bank’s Monetary Policy Committee voted to lift its benchmark rate as inflation risks build, a move that could raise borrowing costs for households and businesses.",
     "paragraphs": [
-      "Malleswaram MLA CN Ashwath Narayan warned that Bengaluru could face a drinking-water crunch within 90 days, citing his estimate that four Cauvery-basin reservoirs have 40.8 TMC of usable stock after dead storage is excluded.",
-      "BWSSB chairperson N Manjula told TOI that 38–39 TMC of usable water could meet the needs of Bengaluru and nearby urban bodies for about seven months, based on a combined monthly requirement of roughly 3 TMC. Reservoirs also serve irrigation and mandated downstream releases, so the two projections reflect different assumptions."
+      "The Reserve Bank of India’s Monetary Policy Committee raised the policy repo rate by 50 basis points to 6.00 per cent at its December 2–4 meeting, according to the resolution published on December 4.",
+      "The repo rate influences the cost at which banks borrow from the RBI and can feed through to lending and deposit rates. The eventual effect on a customer depends on the lender, loan benchmark and repricing schedule."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-may-face-drinking-water-crisis-in-90-days-says-mla-cn-ashwath-narayan/articleshow/136385670.cms",
-    "image": {
-      "src": "https://static.toiimg.com/thumb/msid-136385668%2Cimgsize-38500%2Cwidth-400%2Cheight-225%2Cresizemode-75/cn-ashwath-narayanjpg.jpg",
-      "alt": "Karnataka MLA C N Ashwath Narayan, who raised concerns about Bengaluru reservoir levels.",
-      "caption": "MLA C N Ashwath Narayan raised concern over available Cauvery reservoir stocks. Photo: TOI."
-    }
+    "moreUrl": "https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "BENGALURU–GOA • RAIL TRAVEL",
-    "headline": "NEW INTERMEDIATE TIMINGS FOR BENGALURU–MADGAON VANDE BHARAT TAKE EFFECT TODAY",
-    "subhead": "South Western Railway has revised timings at intermediate stops from December 4; the start and end station timings are unchanged.",
+    "source": "Public TV English",
+    "kicker": "BENGALURU • CITY FESTIVAL",
+    "headline": "BENGALURU JATRE OPENS WITH 500 FOLK ARTISTS; CITYWIDE PROGRAMMES RUN TO DECEMBER 13",
+    "subhead": "The 10-day celebration spans neighbourhoods, public spaces and cultural venues, with hundreds of events planned across the city.",
     "paragraphs": [
-      "Train 26655 leaves Yesvantpur at 7:35 am and reaches Madgaon at 8:55 pm. Revised station timings apply at Shravanabelagola, Hassan, Sakleshpur, Subrahmanya Road and Kabakaputtur.",
-      "The return service, 26656, leaves Madgaon at 8:20 am and reaches Yesvantpur at 9:15 pm, with updated times at several intermediate stations. Travellers should check the current timetable before departure."
+      "Bengaluru Jatre began on Friday with a procession along MG Road and Brigade Road. Around 500 folk artists from 20 troupes took part, and more than 100 stalls were set up near the inauguration stage.",
+      "Organisers say programmes are planned across all five city corporation limits through December 13. Freedom Park is scheduled to host cultural events, a children’s fair and a food festival on December 5 and 6."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/bengaluru-yesvantpur-madgaon-vande-bharat-express-revised-timings-10989677/",
+    "moreUrl": "https://english.publictv.in/10-day-bengaluru-jatre-to-be-held-across-city-till-december-13/",
     "image": {
-      "src": "https://images.indianexpress.com/2026/12/vande-bharat-express.jpg?w=1024",
-      "alt": "Vande Bharat Express train.",
-      "caption": "Indian Railways revised intermediate timings on the Yesvantpur–Madgaon service. Photo: Narendra Modi/X via The Indian Express."
+      "src": "https://i0.wp.com/english.publictv.in/wp-content/uploads/2026/12/Bengaluru-Jatre.jpg?resize=800%2C450&ssl=1",
+      "alt": "Artists perform during the Bengaluru Jatre opening procession.",
+      "caption": "The citywide cultural festival opened on December 4 and runs through December 13. Photo: Public TV."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • ENERGY, TRANSIT & CIVIC COSTS —",
+      "separator": "— BENGALURU & KARNATAKA • WATER, TRANSIT & CONNECTIVITY —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru and Karnataka energy, transit and civic news",
+      "ariaLabel": "Bengaluru water, transit and connectivity news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times, citing Karnataka Energy Minister K J George",
-          "kicker": "KARNATAKA • SOLAR POWER",
-          "headline": "Karnataka targets 3,000 MW of KUSUM-C solar capacity by March 2027",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • GROUNDWATER",
+          "headline": "HEBBAL LAKE’S YEAR-LONG DRYING RAISES ALARM OVER FALLING GROUNDWATER",
           "paragraphs": [
-            "Karnataka aims to reach 3,000 MW of solar capacity under the KUSUM-C scheme by March 2027 to support agricultural pump sets, Energy Minister K J George told the Assembly.",
-            "Current capacity is about 700 MW, he said. The state has arranged additional power purchases as low reservoir levels and weaker hydro and wind generation weigh on supply."
+            "A geotechnical survey found groundwater at 2–9 metres near Hebbal in September 2025, but a June 2026 survey found none in boreholes drilled to depths exceeding 25 metres, The New Indian Express reported from documents it reviewed.",
+            "Hebbal Lake was drained for desilting and rejuvenation in January 2026 and is expected to remain dry for at least another year. Experts said restoring its storage capacity before the next monsoon is important; the lake’s drying is a possible, not proven, cause of the decline."
           ],
-          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/karnataka-targets-3-000-mw-solar-capacity-under-kusum-c-by-march-2027-minister-george-101796297831884.html"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/04/bengaluru-a-lake-dries-an-aquifer-fades-as-hebbals-groundwater-depletes",
+          "image": {
+            "src": "https://cf-images.assettype.com/newindianexpress%2F2026-12-04%2F0msjxh3l%2Fhebbal3102639.jpg?auto=format%2Ccompress&fit=max&rect=0%2C0%2C8136%2C4577&w=480",
+            "alt": "Hebbal Lake drained for desilting and rejuvenation in Bengaluru.",
+            "caption": "Hebbal Lake has remained dry since January 2026 during desilting and rejuvenation. Photo: Vinod Kumar T./The New Indian Express."
+          }
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • AIRPORT CONNECTIVITY",
-          "headline": "BMRCL SEEKS STUDIES FOR TWO MORE METRO LINKS TO KEMPEGOWDA AIRPORT",
+          "source": "Moneycontrol",
+          "kicker": "KARNATAKA • RAPID TRANSIT",
+          "headline": "CABINET GIVES IN-PRINCIPLE NOD TO ₹19,101-CRORE BENGALURU–TUMAKURU RAPID TRANSIT PROJECT",
           "paragraphs": [
-            "Bangalore Metro Rail Corporation has invited tenders for feasibility studies on two proposed 25-km airport corridors, from Kattamanallur Gate and from Nagawara via a Pink Line extension.",
-            "Separate detailed project reports are sought for two other proposed corridors. The routes remain proposals under study, not approved construction projects."
+            "Karnataka’s Cabinet gave in-principle approval to a proposed Bengaluru–Tumakuru rapid transit project under a public-private partnership model, with an estimated cost of ₹19,101 crore, Moneycontrol reported.",
+            "The approval is preliminary; it does not mean construction has begun. The proposal still requires further project and implementation decisions."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/namma-metro-88-km-corridors-two-airport-links-10990308/"
+          "moreUrl": "https://www.moneycontrol.com/news/india/karnataka-cabinet-gives-in-principle-approval-for-rs-19-000-crore-tumakuru-metro-days-after-qatari-firm-meets-cm-14095288.html"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "KARNATAKA • MUNICIPAL WASTE",
-          "headline": "DRAFT KARNATAKA RULES PROPOSE HIGHER WASTE FEES AND FINES",
+          "source": "The Hindu",
+          "kicker": "BENGALURU • NAMMA METRO",
+          "headline": "GREEN LINE SERVICES RESTORED AFTER TRAIN FAULT DISRUPTS EVENING COMMUTE",
           "paragraphs": [
-            "A draft state model bylaw proposes revised monthly waste charges and higher penalties for littering, poor segregation, open dumping and plastic-rule violations in municipal corporations outside the Greater Bengaluru Authority.",
-            "The draft is open for objections and suggestions for 30 days. It is not yet in force."
+            "Namma Metro restored services on the Green Line after a train fault caused delays and a roughly two-hour disruption during the evening peak on December 3, according to The Hindu.",
+            "The incident affected passengers travelling between stations on the line. Commuters should check BMRCL service updates for current operating information."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/after-hike-in-price-of-milk-and-bus-fares-residents-could-have-to-pay-more-for-waste-collection-with-draft-bill-proposing-hefty-increase-and-steep-fines-for-civic-violations/articleshow/136343798.cms"
+          "moreUrl": "https://www.vishwavani.news/karnataka/bengaluru-urban/namma-metro-train-services-on-the-green-line-have-been-experiencing-delays-96192.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • PUBLIC SAFETY, AIR & CULTURE —",
+      "separator": "— INDIA • PUBLIC SAFETY, CULTURE & CLIMATE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India public safety, air quality and culture news",
+      "ariaLabel": "India public safety, culture and climate news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "KERALA • FOOD SAFETY",
-          "headline": "266 HOSPITALISED AFTER SUSPECTED FOOD POISONING AT SCHOOL FUNDRAISER",
+          "source": "ThePrint, citing PTI and officials",
+          "kicker": "KERALA • GURUVAYUR BLAST",
+          "headline": "BLAST AT GURUVAYUR APARTMENT KILLS TWO; INVESTIGATORS PROBE SUSPECTED GAS LEAK",
           "paragraphs": [
-            "At least 266 people, including children, teachers and parents, were hospitalised after eating chicken biryani at a fundraiser near Kattakkada in Thiruvananthapuram, Kerala, the report said.",
-            "About 1,500 packets were distributed. Officials said no patient was in serious condition; the food is a suspected source as the inquiry continues. A supplier’s stall was issued a closure notice for operating without a food-safety licence."
+            "Two people were killed and four others injured when an explosion struck a flat at Soorya Madhavam apartment complex near Guruvayur temple in Thrissur district on December 4, officials told PTI.",
+            "Police said a preliminary assessment pointed to a gas leak, but the cause remains under investigation. The blast damaged nearby flats and the lift; residents were asked to leave while officials assessed the building."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/breaking-news-live-updates-india-3-december-2026-delhi-aqi-today-protests-bangladesh-border-weather-rahul-gandhi-keralam-school-food-poisoning-biriyani-10989231/"
+          "moreUrl": "https://theprint.in/india/two-killed-four-injured-in-blast-at-flat-near-guruvayur-temple/3117713/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "DELHI • AIR QUALITY",
-          "headline": "DELHI’S AIR QUALITY SLIPS BACK INTO ‘VERY POOR’ CATEGORY",
+          "source": "Press Information Bureau, Ministry of Culture",
+          "kicker": "INDIA • UNESCO HERITAGE",
+          "headline": "HENNA PRACTICES ADDED TO UNESCO INTANGIBLE CULTURAL HERITAGE LIST",
           "paragraphs": [
-            "Delhi’s average Air Quality Index rose to 307 on Thursday, placing it in the very poor category, according to the report. Several monitoring stations recorded readings above 300.",
-            "At the airport, shallow fog reduced visibility and runway visual range. Conditions may change through the day."
+            "India joined a multinational inscription for “Henna: Rituals, Aesthetic and Social Practices” on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity, the Ministry of Culture said.",
+            "The inscription was adopted on December 3 at a UNESCO committee session in Xiamen, China. India now has 17 elements inscribed on UNESCO’s intangible heritage lists, according to the ministry."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/breaking-news-live-updates-india-3-december-2026-delhi-aqi-today-protests-bangladesh-border-weather-rahul-gandhi-keralam-school-food-poisoning-biriyani-10989231/"
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493&lang=1&reg=3"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "LiveLaw",
-          "kicker": "NEW DELHI • SUPREME COURT",
-          "headline": "SUPREME COURT DISMISSES PLEA CHALLENGING ‘RAMAYANA’ FILM CERTIFICATION",
+          "source": "India Meteorological Department",
+          "kicker": "INDIA • CLIMATE OUTLOOK",
+          "headline": "IMD SEES STRONG EL NIÑO CONDITIONS PERSISTING INTO EARLY 2027",
           "paragraphs": [
-            "The Supreme Court dismissed a petition seeking suspension or revocation of the film’s certification. The petitioner alleged that parts of the adaptation distorted the epic; those claims were arguments in the plea.",
-            "The ruling leaves the certification in place. The Court’s dismissal was not a judicial finding on the film’s artistic interpretation."
+            "The India Meteorological Department’s December outlook says its coupled forecast system indicates a high likelihood of strong to very strong El Niño conditions continuing through January–March 2027.",
+            "El Niño can influence seasonal rainfall, but the strength and local effects of any impact remain uncertain. The outlook also lists regional rainfall forecasts for the coming week."
           ],
-          "moreUrl": "https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-ban-ramayan-movie-for-alleged-distortion-of-ancient-epic-561039"
+          "moreUrl": "https://internal.imd.gov.in/press_release/20261203_pr_5548.pdf"
         }
       ]
     },
     {
-      "separator": "— INDIA • FARMERS, MARKETS & RAILWAYS —",
+      "separator": "— INDIA • MARKETS, DEFENCE & CLIMATE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India farmer, market and rail news",
+      "ariaLabel": "India markets, defence and climate news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "News on AIR",
-          "kicker": "UTTAR PRADESH • SUGARCANE FARMERS",
-          "headline": "UP RAISES SUGARCANE PRICES BY UP TO ₹50 PER QUINTAL",
+          "source": "India Today",
+          "kicker": "INDIA • STOCK MARKETS",
+          "headline": "SENSEX GAINS 429 POINTS AS MARKETS REBOUND AFTER RBI RATE HIKE",
           "paragraphs": [
-            "Uttar Pradesh increased the state-advised price for early-maturing sugarcane to ₹450 per quintal, from ₹400, and the normal variety to ₹430, from ₹390, the government broadcaster reported.",
-            "The state said about 60–65 lakh farmers could benefit and announced a ₹4,500-crore transfer to farmers’ accounts. These are state government figures and announcements."
+            "The Sensex rose about 429 points and the Nifty closed above 25,690 on December 4, ending a three-session losing run even as the RBI raised its repo rate by 50 basis points to 6 per cent, India Today reported.",
+            "Banking stocks led the gains. A single session’s move does not indicate the longer-term direction of the market."
           ],
-          "moreUrl": "https://newsonair.gov.in/up-increase-in-sugarcane-prices-to-benefit-around-65-lakh-farmers-across-the-state/"
+          "moreUrl": "https://www.indiatoday.in/business/market/story/bse-sensex-ends-429-points-higher-nse-nifty-nears-25700-banking-stocks-lead-rally-closing-bell-3053834-2026-12-04"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Akashvani News",
-          "kicker": "INDIA • MARKETS",
-          "headline": "SENSEX AND NIFTY CLOSE LOWER FOR A THIRD STRAIGHT SESSION",
+          "source": "The New Indian Express",
+          "kicker": "DEFENCE • INDIAN ARMY",
+          "headline": "BEML SIGNS ₹767-CRORE DEAL TO MAKE SELF-PROPELLED MINE BURIERS",
           "paragraphs": [
-            "Benchmark indices ended lower for a third consecutive session on December 3. The Sensex fell 263 points, or 0.31%, to 83,367, while the Nifty declined 22 points to 25,649.",
-            "These are closing levels reported by Akashvani; daily market moves do not indicate the performance of every listed company."
+            "The Defence Ministry signed a ₹767-crore contract with state-run BEML for self-propelled mine buriers for the Army, The New Indian Express reported.",
+            "The equipment is designed to lay anti-tank minefields mechanically. BEML is to produce the equipment in India under the agreement."
           ],
-          "moreUrl": "https://newsonair.gov.in/?cat=national&id=NN15739"
+          "moreUrl": "https://www.newindianexpress.com/india/2026/Dec/03/indian-army-to-get-desi-self-propelled-mine-buriers-in-rs-767-cr-deal"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express, citing Indian Railways data",
-          "kicker": "INDIA • RAILWAYS",
-          "headline": "VARANASI–DELHI VANDE BHARAT SLEEPER LOGS 106.5% AVERAGE OCCUPANCY",
+          "source": "The Indian Express, citing the Union Environment Minister",
+          "kicker": "MADHYA PRADESH • PROJECT CHEETAH",
+          "headline": "CHEETAH GIVES BIRTH TO FOUR CUBS AT KUNO; INDIA’S POPULATION RISES TO 66",
           "paragraphs": [
-            "The Varanasi–New Delhi Vande Bharat Sleeper averaged 106.5% occupancy during its first month of operation, according to railway data cited in the report.",
-            "Occupancy can exceed 100% when passengers travel on only part of a route and seats are reused between stops; it does not mean every departure carried more passengers than physical seats."
+            "A 2½-year-old cheetah brought from Botswana gave birth to four cubs at Kuno National Park on December 4, taking India’s cheetah population to 66, the Union Environment Minister announced, The Indian Express reported.",
+            "The minister described the birth as a milestone for Project Cheetah. The total includes 47 cubs born in India, according to the announcement."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/vande-bharat-sleeper-106-5-percent-occupancy-varanasi-delhi-10989742/"
+          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-4-december-2026-indian-seafarer-un-security-council-congress-india-bloc-rbi-mpc-spicejet-rahul-gandhi-uppcs-narendra-modi-delimitation-10990897/lite/"
         }
       ]
     },
     {
-      "separator": "— SPORT • CHESS, CRICKET & BOXING —",
+      "separator": "— SPORT • TENNIS & TABLE TENNIS —",
       "className": "news-section sports-section",
-      "ariaLabel": "Indian sports news",
+      "ariaLabel": "Indian tennis and table tennis news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Guardian",
-          "kicker": "CHESS • WORLD CHAMPIONSHIP",
-          "headline": "GUKESH AND SINDAROV DRAW GAME EIGHT; CHALLENGER LEADS 5–3",
+          "source": "Sportstar",
+          "kicker": "TENNIS • ITF GURUGRAM",
+          "headline": "15-YEAR-OLD JENSI KANABAR STUNS SECOND SEED TO REACH GURUGRAM SEMIFINAL",
           "paragraphs": [
-            "Defending champion D Gukesh drew the eighth game against Javokhir Sindarov after 41 moves in Geneva, leaving the challenger ahead 5–3 in the 14-game match.",
-            "The draw followed an opening surprise but brought no major change to the standings. The match continues through December 12."
+            "India’s Jensi Kanabar beat second seed Ekaterina Yashina 6-1, 6-1 in the quarterfinals of the women’s ITF W15 event in Gurugram on December 4, Sportstar reported.",
+            "The 15-year-old advanced to the semifinals, where she was due to face Thailand’s Kamonwan Yodpetch."
           ],
-          "moreUrl": "https://www.theguardian.com/sport/2026/dec/03/world-chess-championship-2026-game-8-gukesh-sindarov-draw"
+          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "MaidanBeat match results",
-          "kicker": "CRICKET • INDIA A WOMEN",
-          "headline": "INDIA A WOMEN BEAT ENGLAND A BY 94 RUNS IN SECOND T20",
+          "source": "Sportstar",
+          "kicker": "WHEELCHAIR TENNIS • BENGALURU",
+          "headline": "KARNATAKA’S SHEKHAR VEERASWAMY WINS TABEBUIA OPEN SINGLES TITLE",
           "paragraphs": [
-            "India A Women scored 217 for 8 and dismissed England A Women for 123 to win the second T20 by 94 runs on December 3.",
-            "The result came in the England A Women tour of India; the teams are scheduled to meet again on December 5."
+            "Shekhar Veeraswamy defeated fellow Karnataka player K Karunakaran 6-0, 7-5 to win the men’s singles title at the Tabebuia Open wheelchair tennis tournament in Bengaluru on December 4, Sportstar reported.",
+            "The 13th AITA National Ranking Wheelchair Tennis Tournament carried a total prize purse of ₹3.5 lakh."
           ],
-          "moreUrl": "https://maidanbeat.com/cricket/today/"
+          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Akashvani News",
-          "kicker": "BOXING • WORLD CUP FINALS",
-          "headline": "INDIA FINISH WITH 12 MEDALS AT WORLD BOXING CUP FINALS",
+          "source": "Sportstar",
+          "kicker": "TABLE TENNIS • NATIONAL RANKING",
+          "headline": "MISHIKA GOVINDARAJU AND REHANS SINGHVI UPSET TOP SEEDS TO REACH U-11 SEMIS",
           "paragraphs": [
-            "India ended the season-ending finals in Tashkent with 12 medals: four silver and eight bronze, according to Akashvani.",
-            "Jyoti Gulia, Saneh, Alfiya Pathan and Poonam each won silver after reaching their weight-class finals."
+            "Sri Mishika Govindaraju and Rehansh Singhvi advanced to the Under-11 semifinals at the National Ranking Table Tennis Championships in Ahmedabad after defeating higher-seeded opponents on December 4, Sportstar reported.",
+            "The fourth edition of the championships is being held at Vastral Sports Complex."
           ],
-          "moreUrl": "https://newsonair.gov.in/findian-women-boxers-clinch-four-silver-medals-at-world-cup-finals/"
+          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
         }
       ]
     }
