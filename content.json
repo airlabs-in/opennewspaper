@@ -5,263 +5,251 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 16–28°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 18–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, SATURDAY, DECEMBER 5, 2026",
+    "dateline": "BENGALURU, SUNDAY, DECEMBER 6, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      [
-        "Bengaluru & Water",
-        "City"
-      ]
+      "Bengaluru & Parks",
+      "City"
     ],
     [
-      [
-        "Bengaluru & Transit",
-        "City"
-      ]
+      "Bengaluru & Transit",
+      "City"
     ],
     [
-      [
-        "India & Culture",
-        "Nation"
-      ]
+      "India & Diplomacy",
+      "Nation"
     ],
     [
-      [
-        "India & Public Safety",
-        "Nation"
-      ]
+      "India & Technology",
+      "Nation"
     ],
     [
-      [
-        "India & Economy",
-        "Nation"
-      ]
+      "India & Economy",
+      "Nation"
     ],
     [
-      [
-        "India & Sport",
-        "Sport"
-      ]
+      "India & Sport",
+      "Sport"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy conditions are forecast for Bengaluru. Temperatures: 16–28°C; no weather warning is in force.",
+    "text": "Partly cloudy conditions are forecast for Bengaluru. Temperatures: 18–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "Reserve Bank of India",
-    "kicker": "INDIA • MONETARY POLICY",
-    "headline": "RBI RAISES REPO RATE BY 50 BASIS POINTS TO 6%",
-    "deck": "The central bank’s Monetary Policy Committee voted to lift its benchmark rate as inflation risks build, a move that could raise borrowing costs for households and businesses.",
+    "source": "The New Indian Express",
+    "kicker": "BENGALURU • PUBLIC SPACES",
+    "headline": "KARNATAKA PLANS 10 PARKS ON 1,000 ACRES ACROSS BENGALURU",
+    "deck": "The Chief Minister says the state will develop parks on Forest Department land at multiple locations, a major proposed addition to the Garden City’s public spaces.",
     "paragraphs": [
-      "The Reserve Bank of India’s Monetary Policy Committee raised the policy repo rate by 50 basis points to 6.00 per cent at its December 2–4 meeting, according to the resolution published on December 4.",
-      "The repo rate influences the cost at which banks borrow from the RBI and can feed through to lending and deposit rates. The eventual effect on a customer depends on the lender, loan benchmark and repricing schedule."
+      "Karnataka Chief Minister D K Shivakumar said the government plans to create 10 parks across Bengaluru on about 1,000 acres of Forest Department land, The New Indian Express reported on Saturday.",
+      "The announcement was made at the Bengaluru Jatre inauguration. The report described the projects as planned for the coming days; it did not provide a construction schedule or identify the sites."
     ],
-    "moreUrl": "https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116"
+    "moreUrl": "https://www.newindianexpress.com/amp/story/states/karnataka/2026/Dec/05/karnataka-to-get-10-parks-in-1k-acres-across-bengaluru-cm-dks"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "Public TV English",
-    "kicker": "BENGALURU • CITY FESTIVAL",
-    "headline": "BENGALURU JATRE OPENS WITH 500 FOLK ARTISTS; CITYWIDE PROGRAMMES RUN TO DECEMBER 13",
-    "subhead": "The 10-day celebration spans neighbourhoods, public spaces and cultural venues, with hundreds of events planned across the city.",
+    "source": "ProKerala; Public TV",
+    "kicker": "BENGALURU • BASAVANAGUDI",
+    "headline": "KADALEKAI PARISHE DRAWS CROWDS AS BENGALURU’S GROUNDNUT FAIR RETURNS",
+    "subhead": "The four-day fair around Basavanagudi’s Bull Temple runs from December 5 to 8, with the main Karthika Monday celebration on December 7.",
     "paragraphs": [
-      "Bengaluru Jatre began on Friday with a procession along MG Road and Brigade Road. Around 500 folk artists from 20 troupes took part, and more than 100 stalls were set up near the inauguration stage.",
-      "Organisers say programmes are planned across all five city corporation limits through December 13. Freedom Park is scheduled to host cultural events, a children’s fair and a food festival on December 5 and 6."
+      "Visitors browsed groundnut stalls at the Basavanagudi Kadalekai Parishe on Saturday, December 5, according to a photo report from the fair.",
+      "The annual festival welcomes the season’s groundnut harvest. This year’s event is scheduled to run through December 8."
     ],
-    "moreUrl": "https://english.publictv.in/10-day-bengaluru-jatre-to-be-held-across-city-till-december-13/",
+    "moreUrl": "https://www.prokerala.com/news/photos/basavanagudi-groundnut-fair-draws-crowds-3781659.html",
     "image": {
-      "src": "https://i0.wp.com/english.publictv.in/wp-content/uploads/2026/12/Bengaluru-Jatre.jpg?resize=800%2C450&ssl=1",
-      "alt": "Artists perform during the Bengaluru Jatre opening procession.",
-      "caption": "The citywide cultural festival opened on December 4 and runs through December 13. Photo: Public TV."
+      "src": "https://files.prokerala.com/news/photos/imgs/1024/basavanagudi-groundnut-fair-draws-crowds-2142078.jpg",
+      "alt": "Visitors browse groundnut stalls at the Basavanagudi Kadalekai Parishe on December 5, 2026.",
+      "caption": "People explore groundnut stalls at the Basavanagudi fair. Photo: ProKerala."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU & KARNATAKA • WATER, TRANSIT & CONNECTIVITY —",
+      "separator": "— BENGALURU • PARKS, METRO & ROADWORKS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru water, transit and connectivity news",
+      "ariaLabel": "Bengaluru parks, Metro and traffic news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "BENGALURU • GROUNDWATER",
-          "headline": "HEBBAL LAKE’S YEAR-LONG DRYING RAISES ALARM OVER FALLING GROUNDWATER",
+          "source": "ThePrint, citing PTI and BMRCL",
+          "kicker": "BENGALURU • NAMMA METRO",
+          "headline": "TRIAL RUNS BEGIN ON THE PINK LINE’S UNDERGROUND SECTION",
           "paragraphs": [
-            "A geotechnical survey found groundwater at 2–9 metres near Hebbal in September 2025, but a June 2026 survey found none in boreholes drilled to depths exceeding 25 metres, The New Indian Express reported from documents it reviewed.",
-            "Hebbal Lake was drained for desilting and rejuvenation in January 2026 and is expected to remain dry for at least another year. Experts said restoring its storage capacity before the next monsoon is important; the lake’s drying is a possible, not proven, cause of the decline."
+            "A train ran from S G Palya to Shivajinagar on Saturday as trial runs began on the underground section of Namma Metro’s Pink Line, officials said.",
+            "The 13.76-km underground segment is being tested in phases before statutory safety approvals. BMRCL says the full 21.26-km corridor between Kalena Agrahara and Nagawara will have 18 stations."
           ],
-          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/04/bengaluru-a-lake-dries-an-aquifer-fades-as-hebbals-groundwater-depletes",
-          "image": {
-            "src": "https://cf-images.assettype.com/newindianexpress%2F2026-12-04%2F0msjxh3l%2Fhebbal3102639.jpg?auto=format%2Ccompress&fit=max&rect=0%2C0%2C8136%2C4577&w=480",
-            "alt": "Hebbal Lake drained for desilting and rejuvenation in Bengaluru.",
-            "caption": "Hebbal Lake has remained dry since January 2026 during desilting and rejuvenation. Photo: Vinod Kumar T./The New Indian Express."
-          }
+          "moreUrl": "https://theprint.in/india/trial-runs-begin-on-underground-section-of-bengaluru-metros-pink-line/3118770/"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "Moneycontrol",
-          "kicker": "KARNATAKA • RAPID TRANSIT",
-          "headline": "CABINET GIVES IN-PRINCIPLE NOD TO ₹19,101-CRORE BENGALURU–TUMAKURU RAPID TRANSIT PROJECT",
+          "source": "BLR Today, citing Deccan Herald",
+          "kicker": "BENGALURU • ACCESSIBILITY",
+          "headline": "KEMPEGOWDA AIRPORT WINS NATIONAL AWARD FOR ACCESSIBILITY INITIATIVES",
           "paragraphs": [
-            "Karnataka’s Cabinet gave in-principle approval to a proposed Bengaluru–Tumakuru rapid transit project under a public-private partnership model, with an estimated cost of ₹19,101 crore, Moneycontrol reported.",
-            "The approval is preliminary; it does not mean construction has begun. The proposal still requires further project and implementation decisions."
+            "Bengaluru International Airport Limited, which operates Kempegowda International Airport, received the National Award for the Empowerment of Persons with Disabilities 2026.",
+            "The award recognised accessibility and inclusion measures at the airport. BIAL managing director Hari Marar received it from President Droupadi Murmu on December 3."
           ],
-          "moreUrl": "https://www.moneycontrol.com/news/india/karnataka-cabinet-gives-in-principle-approval-for-rs-19-000-crore-tumakuru-metro-days-after-qatari-firm-meets-cm-14095288.html"
+          "moreUrl": "https://inblr.today/news/bengaluru-kia-wins-national-award-accessibility-initiatives",
+          "image": {
+            "src": "https://cf-images.assettype.com/deccanherald/2026-12-04/6neultd2/file88r6n5991hy1an59j11z8.jpeg",
+            "alt": "Kempegowda International Airport, recognised for accessibility initiatives.",
+            "caption": "Bengaluru’s KIA won the 2026 national disability empowerment award. Photo: Deccan Herald."
+          }
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Hindu",
-          "kicker": "BENGALURU • NAMMA METRO",
-          "headline": "GREEN LINE SERVICES RESTORED AFTER TRAIN FAULT DISRUPTS EVENING COMMUTE",
+          "source": "Bangalore Mirror",
+          "kicker": "BENGALURU • TRAFFIC ADVISORY",
+          "headline": "WATER TANK JUNCTION TO SEE WEEK-LONG TRAFFIC RESTRICTIONS FROM DECEMBER 7",
           "paragraphs": [
-            "Namma Metro restored services on the Green Line after a train fault caused delays and a roughly two-hour disruption during the evening peak on December 3, according to The Hindu.",
-            "The incident affected passengers travelling between stations on the line. Commuters should check BMRCL service updates for current operating information."
+            "Traffic at Water Tank Junction, where Koramangala 100 Feet Road meets Sarjapur Road, will be restricted for a week from Monday as Ejipura flyover construction continues.",
+            "Diversions will route vehicles through BDA Junction, 7th Cross and 16th Main, with separate detours for traffic heading towards Hosur Road and Madiwala. Commuters should follow signs and police directions."
           ],
-          "moreUrl": "https://www.vishwavani.news/karnataka/bengaluru-urban/namma-metro-train-services-on-the-green-line-have-been-experiencing-delays-96192.html"
+          "moreUrl": "https://bangaloremirror.indiatimes.com/bangalore/others/your-traffic-roadmap-today/articleshow/136468492.cms"
         }
       ]
     },
     {
-      "separator": "— INDIA • PUBLIC SAFETY, CULTURE & CLIMATE —",
+      "separator": "— INDIA • DIPLOMACY, DEMOCRACY & TECHNOLOGY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India public safety, culture and climate news",
+      "ariaLabel": "India diplomacy, election law and technology news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "ThePrint, citing PTI and officials",
-          "kicker": "KERALA • GURUVAYUR BLAST",
-          "headline": "BLAST AT GURUVAYUR APARTMENT KILLS TWO; INVESTIGATORS PROBE SUSPECTED GAS LEAK",
+          "source": "Prime Minister of Canada’s Office",
+          "kicker": "INDIA–CANADA • DIPLOMACY",
+          "headline": "MODI TO VISIT CANADA ON DECEMBER 11–12 AS BOTH SIDES SEEK TRADE PACT",
           "paragraphs": [
-            "Two people were killed and four others injured when an explosion struck a flat at Soorya Madhavam apartment complex near Guruvayur temple in Thrissur district on December 4, officials told PTI.",
-            "Police said a preliminary assessment pointed to a gas leak, but the cause remains under investigation. The blast damaged nearby flats and the lift; residents were asked to leave while officials assessed the building."
+            "Canadian Prime Minister Mark Carney announced that Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, the first bilateral visit to Canada by an Indian prime minister since 2015.",
+            "The two leaders are expected to advance a proposed comprehensive economic partnership agreement and cooperation in trade, energy, artificial intelligence and defence, according to the Canadian Prime Minister’s Office."
           ],
-          "moreUrl": "https://theprint.in/india/two-killed-four-injured-in-blast-at-flat-near-guruvayur-temple/3117713/"
+          "moreUrl": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau, Ministry of Culture",
-          "kicker": "INDIA • UNESCO HERITAGE",
-          "headline": "HENNA PRACTICES ADDED TO UNESCO INTANGIBLE CULTURAL HERITAGE LIST",
+          "source": "Hindustan Times",
+          "kicker": "NEW DELHI • SUPREME COURT",
+          "headline": "FIVE-JUDGE BENCH TO HEAR CHALLENGE TO ELECTION COMMISSIONERS’ APPOINTMENT LAW",
           "paragraphs": [
-            "India joined a multinational inscription for “Henna: Rituals, Aesthetic and Social Practices” on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity, the Ministry of Culture said.",
-            "The inscription was adopted on December 3 at a UNESCO committee session in Xiamen, China. India now has 17 elements inscribed on UNESCO’s intangible heritage lists, according to the ministry."
+            "The Supreme Court constituted a five-judge Constitution Bench to examine the validity of the 2023 law governing appointments of the Chief Election Commissioner and other Election Commissioners.",
+            "The hearing is scheduled to begin on December 8. Petitioners argue that replacing the Chief Justice of India on the selection panel with a Cabinet minister nominated by the Prime Minister weakens the Election Commission’s independence."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493&lang=1&reg=3"
+          "moreUrl": "https://www.hindustantimes.com/india-news/sc-forms-5-judge-bench-to-examine-law-governing-appointment-of-election-commissioners-101796410593920.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "India Meteorological Department",
-          "kicker": "INDIA • CLIMATE OUTLOOK",
-          "headline": "IMD SEES STRONG EL NIÑO CONDITIONS PERSISTING INTO EARLY 2027",
+          "source": "Indian Space Research Organisation",
+          "kicker": "INDIA • NAVIGATION",
+          "headline": "ISRO OPERATIONALISES NVS-03, RESTORING NAVIC POSITIONING SERVICE",
           "paragraphs": [
-            "The India Meteorological Department’s December outlook says its coupled forecast system indicates a high likelihood of strong to very strong El Niño conditions continuing through January–March 2027.",
-            "El Niño can influence seasonal rainfall, but the strength and local effects of any impact remain uncertain. The outlook also lists regional rainfall forecasts for the coming week."
+            "ISRO said NVS-03 completed in-orbit testing, its satellite health and atomic clocks were normal, and it was operational from December 3.",
+            "With NVS-03, NavIC’s position, navigation and timing service has been restored using four operational satellites, the agency said."
           ],
-          "moreUrl": "https://internal.imd.gov.in/press_release/20261203_pr_5548.pdf"
+          "moreUrl": "https://www.isro.gov.in/ISRO_EN/Update_on_GSLV_F18_NVS_03.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • MARKETS, DEFENCE & CLIMATE —",
+      "separator": "— INDIA • MARKETS, COMMODITIES & AVIATION —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India markets, defence and climate news",
+      "ariaLabel": "India markets, food prices and aviation news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "India Today",
-          "kicker": "INDIA • STOCK MARKETS",
-          "headline": "SENSEX GAINS 429 POINTS AS MARKETS REBOUND AFTER RBI RATE HIKE",
+          "source": "Moneycontrol, citing Directorate of Revenue Intelligence data",
+          "kicker": "INDIA • GOLD SMUGGLING",
+          "headline": "DRI SEIZES MORE GOLD IN SIX MONTHS THAN IN ALL OF LAST FINANCIAL YEAR",
           "paragraphs": [
-            "The Sensex rose about 429 points and the Nifty closed above 25,690 on December 4, ending a three-session losing run even as the RBI raised its repo rate by 50 basis points to 6 per cent, India Today reported.",
-            "Banking stocks led the gains. A single session’s move does not indicate the longer-term direction of the market."
+            "The Directorate of Revenue Intelligence seized 387 kg of smuggled gold between April and September 2026, already above the 315.82 kg seized during the whole of FY26, Moneycontrol reported.",
+            "The agency’s figures show seizures rising after three years of decline. Seizure totals reflect enforcement activity and do not measure the full volume of smuggling."
           ],
-          "moreUrl": "https://www.indiatoday.in/business/market/story/bse-sensex-ends-429-points-higher-nse-nifty-nears-25700-banking-stocks-lead-rally-closing-bell-3053834-2026-12-04"
+          "moreUrl": "https://www.moneycontrol.com/news/india/gold-smuggling-seizures-rise-again-first-half-of-fy27-surpasses-entire-fy26-tally-14096581.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "DEFENCE • INDIAN ARMY",
-          "headline": "BEML SIGNS ₹767-CRORE DEAL TO MAKE SELF-PROPELLED MINE BURIERS",
+          "source": "The Hindu",
+          "kicker": "INDIA • FOOD PRICES",
+          "headline": "ALL-INDIA ONION RETAIL AVERAGE REACHES ₹50.95 A KILOGRAM",
           "paragraphs": [
-            "The Defence Ministry signed a ₹767-crore contract with state-run BEML for self-propelled mine buriers for the Army, The New Indian Express reported.",
-            "The equipment is designed to lay anti-tank minefields mechanically. BEML is to produce the equipment in India under the agreement."
+            "The all-India average retail price of onions was ₹50.95 per kilogram on December 4, compared with ₹26.53 a year earlier, according to figures cited by The Hindu.",
+            "The Consumer Affairs Department said wholesale prices had trended down over the previous month in major cities as new-season arrivals increased. Retail prices vary by market and location."
           ],
-          "moreUrl": "https://www.newindianexpress.com/india/2026/Dec/03/indian-army-to-get-desi-self-propelled-mine-buriers-in-rs-767-cr-deal"
+          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.05_12_2026.pdf#page=5"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express, citing the Union Environment Minister",
-          "kicker": "MADHYA PRADESH • PROJECT CHEETAH",
-          "headline": "CHEETAH GIVES BIRTH TO FOUR CUBS AT KUNO; INDIA’S POPULATION RISES TO 66",
+          "source": "Moneycontrol",
+          "kicker": "AVIATION • SPICEJET",
+          "headline": "UK COURT RULES AGAINST SPICEJET IN $129-MILLION AIRCRAFT LEASING DISPUTE",
           "paragraphs": [
-            "A 2½-year-old cheetah brought from Botswana gave birth to four cubs at Kuno National Park on December 4, taking India’s cheetah population to 66, the Union Environment Minister announced, The Indian Express reported.",
-            "The minister described the birth as a milestone for Project Cheetah. The total includes 47 cubs born in India, according to the announcement."
+            "A UK High Court ruled for four aircraft lessors in a dispute over unpaid rentals and maintenance for seven Boeing 737 aircraft, finding SpiceJet liable for claims totalling about $129.47 million, excluding interest.",
+            "The December 2 judgment rejected the airline’s main defences relating to the pandemic, the 737 MAX grounding and engine problems. A final amount is to be determined, Moneycontrol reported."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-4-december-2026-indian-seafarer-un-security-council-congress-india-bloc-rbi-mpc-spicejet-rahul-gandhi-uppcs-narendra-modi-delimitation-10990897/lite/"
+          "moreUrl": "https://www.moneycontrol.com/news/india/spicejet-ordered-to-pay-over-129-million-by-uk-court-in-aircraft-leasing-dispute-14096715.html/amp"
         }
       ]
     },
     {
-      "separator": "— SPORT • TENNIS & TABLE TENNIS —",
+      "separator": "— SPORT • CRICKET, FOOTBALL & TABLE TENNIS —",
       "className": "news-section sports-section",
-      "ariaLabel": "Indian tennis and table tennis news",
+      "ariaLabel": "Indian cricket, football and table tennis news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "Sportstar",
-          "kicker": "TENNIS • ITF GURUGRAM",
-          "headline": "15-YEAR-OLD JENSI KANABAR STUNS SECOND SEED TO REACH GURUGRAM SEMIFINAL",
+          "source": "England and Wales Cricket Board",
+          "kicker": "CRICKET • INDIA A WOMEN",
+          "headline": "INDIA A WOMEN COMPLETE 3–0 T20 SWEEP OF ENGLAND A",
           "paragraphs": [
-            "India’s Jensi Kanabar beat second seed Ekaterina Yashina 6-1, 6-1 in the quarterfinals of the women’s ITF W15 event in Gurugram on December 4, Sportstar reported.",
-            "The 15-year-old advanced to the semifinals, where she was due to face Thailand’s Kamonwan Yodpetch."
+            "India A Women chased England A’s 195 for 5 with 196 for 2 in 16.2 overs, winning the third unofficial T20 by eight wickets in Pune on Saturday, according to the ECB scorecard.",
+            "The win completed a 3–0 sweep in the T20 series. India’s next leg of the tour is a three-match one-day series beginning December 8."
           ],
-          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
+          "moreUrl": "https://www.ecb.co.uk/matches/113422/"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "Sportstar",
-          "kicker": "WHEELCHAIR TENNIS • BENGALURU",
-          "headline": "KARNATAKA’S SHEKHAR VEERASWAMY WINS TABEBUIA OPEN SINGLES TITLE",
+          "source": "The Hindu, citing the match report",
+          "kicker": "FOOTBALL • BENGALURU FC",
+          "headline": "BENGALURU FC STAYS UNBEATEN AFTER 2–1 WIN OVER ODISHA",
           "paragraphs": [
-            "Shekhar Veeraswamy defeated fellow Karnataka player K Karunakaran 6-0, 7-5 to win the men’s singles title at the Tabebuia Open wheelchair tennis tournament in Bengaluru on December 4, Sportstar reported.",
-            "The 13th AITA National Ranking Wheelchair Tennis Tournament carried a total prize purse of ₹3.5 lakh."
+            "Borja Martinez scored twice in the opening 10 minutes as Bengaluru FC beat Odisha FC 2–1 in Bhubaneswar on Friday, maintaining its unbeaten start to the Indian Super League season.",
+            "Everton scored Odisha’s goal in the 15th minute. Bengaluru FC’s result was reported in Saturday’s sports coverage."
           ],
-          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
+          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.05_12_2026.pdf#page=15"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Sportstar",
-          "kicker": "TABLE TENNIS • NATIONAL RANKING",
-          "headline": "MISHIKA GOVINDARAJU AND REHANS SINGHVI UPSET TOP SEEDS TO REACH U-11 SEMIS",
+          "source": "Table Tennis API, Mixed Team World Cup results",
+          "kicker": "TABLE TENNIS • CHENGDU",
+          "headline": "INDIA LOSES 2–3 TO SWEDEN AT MIXED TEAM WORLD CUP",
           "paragraphs": [
-            "Sri Mishika Govindaraju and Rehansh Singhvi advanced to the Under-11 semifinals at the National Ranking Table Tennis Championships in Ahmedabad after defeating higher-seeded opponents on December 4, Sportstar reported.",
-            "The fourth edition of the championships is being held at Vastral Sports Complex."
+            "India lost to Sweden in the Mixed Team World Cup in Chengdu on December 5, with Sweden winning three of the five individual matches.",
+            "The tie score was 14–10 in Sweden’s favour, according to the tournament results."
           ],
-          "moreUrl": "https://cricketliveline.app/news/indian-sports-wrap-december-4-teenager-jensi-kanabar-beats-yashina-reaches-b9dc3276e8da3bbf"
+          "moreUrl": "https://tabletennisapi.com/results"
         }
       ]
     }
