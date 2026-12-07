@@ -5,34 +5,34 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 18–28°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy and dry. Bengaluru: 17–29°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, SUNDAY, DECEMBER 6, 2026",
+    "dateline": "BENGALURU, MONDAY, DECEMBER 7, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "Bengaluru & Parks",
+      "Bengaluru & Policing",
       "City"
     ],
     [
-      "Bengaluru & Transit",
+      "Bengaluru & Civic Life",
       "City"
     ],
     [
-      "India & Diplomacy",
+      "India & Elections",
       "Nation"
     ],
     [
-      "India & Technology",
+      "India & Railways",
       "Nation"
     ],
     [
-      "India & Economy",
+      "India & Public Health",
       "Nation"
     ],
     [
@@ -42,214 +42,209 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy conditions are forecast for Bengaluru. Temperatures: 18–28°C; no weather warning is in force.",
+    "text": "Partly cloudy, dry conditions are forecast for Bengaluru. Temperatures: 17–29°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The New Indian Express",
-    "kicker": "BENGALURU • PUBLIC SPACES",
-    "headline": "KARNATAKA PLANS 10 PARKS ON 1,000 ACRES ACROSS BENGALURU",
-    "deck": "The Chief Minister says the state will develop parks on Forest Department land at multiple locations, a major proposed addition to the Garden City’s public spaces.",
+    "source": "The Indian Express",
+    "kicker": "BENGALURU • POLICE INVESTIGATION",
+    "headline": "COURT REMANDS INFLUENCER SONU SHETTY TO 14 DAYS’ JUDICIAL CUSTODY",
+    "deck": "A Bengaluru court ordered judicial custody in cases involving alleged bank property damage and assault on police; the investigation is continuing.",
     "paragraphs": [
-      "Karnataka Chief Minister D K Shivakumar said the government plans to create 10 parks across Bengaluru on about 1,000 acres of Forest Department land, The New Indian Express reported on Saturday.",
-      "The announcement was made at the Bengaluru Jatre inauguration. The report described the projects as planned for the coming days; it did not provide a construction schedule or identify the sites."
+      "A Bengaluru court remanded social media influencer Shweta, known as Sonu Shetty, to 14 days of judicial custody on Sunday in connection with complaints arising from a December 3 disturbance at a bank in AECS Layout, The Indian Express reported.",
+      "Police say the cases concern alleged damage to bank property and assault or obstruction of officers. The report says the Assistant Sub-Inspector’s suspension was revoked after a preliminary inquiry; further investigation is underway. The allegations have not been adjudicated by a court."
     ],
-    "moreUrl": "https://www.newindianexpress.com/amp/story/states/karnataka/2026/Dec/05/karnataka-to-get-10-parks-in-1k-acres-across-bengaluru-cm-dks"
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/influencer-sonu-shetty-arrested-bengaluru-bank-ruckus-police-assault-10993235/",
+    "image": {
+      "src": "https://images.indianexpress.com/2026/12/sonu-shetty.jpg?w=1024",
+      "alt": "Bengaluru influencer Sonu Shetty, pictured in an Indian Express report about the police investigation.",
+      "caption": "Sonu Shetty is being questioned in connection with complaints, the report said. Photo: The Indian Express."
+    }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "ProKerala; Public TV",
-    "kicker": "BENGALURU • BASAVANAGUDI",
-    "headline": "KADALEKAI PARISHE DRAWS CROWDS AS BENGALURU’S GROUNDNUT FAIR RETURNS",
-    "subhead": "The four-day fair around Basavanagudi’s Bull Temple runs from December 5 to 8, with the main Karthika Monday celebration on December 7.",
+    "source": "The Indian Express",
+    "kicker": "BENGALURU • POLITICS & JUSTICE",
+    "headline": "FIR FILED AGAINST BJP MLA AFTER DOCTOR’S HARASSMENT COMPLAINT",
+    "subhead": "Jayanagar legislator C K Ramamurthy denies the allegations and has said he will file a defamation case, the report says.",
     "paragraphs": [
-      "Visitors browsed groundnut stalls at the Basavanagudi Kadalekai Parishe on Saturday, December 5, according to a photo report from the fair.",
-      "The annual festival welcomes the season’s groundnut harvest. This year’s event is scheduled to run through December 8."
+      "Bengaluru police registered a case after a 50-year-old woman doctor alleged sexual harassment and intimidation by BJP MLA C K Ramamurthy, The Indian Express reported on Sunday.",
+      "The complaint alleges incidents between October and November. Ramamurthy rejected the charges as politically motivated. Police have issued a notice as the investigation proceeds; the allegations remain unproven."
     ],
-    "moreUrl": "https://www.prokerala.com/news/photos/basavanagudi-groundnut-fair-draws-crowds-3781659.html",
-    "image": {
-      "src": "https://files.prokerala.com/news/photos/imgs/1024/basavanagudi-groundnut-fair-draws-crowds-2142078.jpg",
-      "alt": "Visitors browse groundnut stalls at the Basavanagudi Kadalekai Parishe on December 5, 2026.",
-      "caption": "People explore groundnut stalls at the Basavanagudi fair. Photo: ProKerala."
-    }
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-doctor-sexual-harassment-complaint-bjp-mla-ck-ramamurthy-denies-10993859/"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • PARKS, METRO & ROADWORKS —",
+      "separator": "— BENGALURU • CIVIC LIFE, SERVICES & ROADS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru parks, Metro and traffic news",
+      "ariaLabel": "Bengaluru civic life, wastewater and road news",
       "stories": [
-        {
-          "className": "lower-column",
-          "headlineClass": "lower-headline",
-          "source": "ThePrint, citing PTI and BMRCL",
-          "kicker": "BENGALURU • NAMMA METRO",
-          "headline": "TRIAL RUNS BEGIN ON THE PINK LINE’S UNDERGROUND SECTION",
-          "paragraphs": [
-            "A train ran from S G Palya to Shivajinagar on Saturday as trial runs began on the underground section of Namma Metro’s Pink Line, officials said.",
-            "The 13.76-km underground segment is being tested in phases before statutory safety approvals. BMRCL says the full 21.26-km corridor between Kalena Agrahara and Nagawara will have 18 stations."
-          ],
-          "moreUrl": "https://theprint.in/india/trial-runs-begin-on-underground-section-of-bengaluru-metros-pink-line/3118770/"
-        },
-        {
-          "className": "lower-column center-border",
-          "headlineClass": "lower-headline",
-          "source": "BLR Today, citing Deccan Herald",
-          "kicker": "BENGALURU • ACCESSIBILITY",
-          "headline": "KEMPEGOWDA AIRPORT WINS NATIONAL AWARD FOR ACCESSIBILITY INITIATIVES",
-          "paragraphs": [
-            "Bengaluru International Airport Limited, which operates Kempegowda International Airport, received the National Award for the Empowerment of Persons with Disabilities 2026.",
-            "The award recognised accessibility and inclusion measures at the airport. BIAL managing director Hari Marar received it from President Droupadi Murmu on December 3."
-          ],
-          "moreUrl": "https://inblr.today/news/bengaluru-kia-wins-national-award-accessibility-initiatives",
-          "image": {
-            "src": "https://cf-images.assettype.com/deccanherald/2026-12-04/6neultd2/file88r6n5991hy1an59j11z8.jpeg",
-            "alt": "Kempegowda International Airport, recognised for accessibility initiatives.",
-            "caption": "Bengaluru’s KIA won the 2026 national disability empowerment award. Photo: Deccan Herald."
-          }
-        },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
           "source": "Bangalore Mirror",
-          "kicker": "BENGALURU • TRAFFIC ADVISORY",
-          "headline": "WATER TANK JUNCTION TO SEE WEEK-LONG TRAFFIC RESTRICTIONS FROM DECEMBER 7",
+          "kicker": "BENGALURU • WASTEWATER",
+          "headline": "BWSSB PLANS NINE SEWAGE TREATMENT PLANTS IN ₹2,071-CRORE EXPANSION",
           "paragraphs": [
-            "Traffic at Water Tank Junction, where Koramangala 100 Feet Road meets Sarjapur Road, will be restricted for a week from Monday as Ejipura flyover construction continues.",
-            "Diversions will route vehicles through BDA Junction, 7th Cross and 16th Main, with separate detours for traffic heading towards Hosur Road and Madiwala. Commuters should follow signs and police directions."
+            "The Bangalore Water Supply and Sewerage Board plans nine new sewage treatment plants with a combined capacity of 475 million litres a day, Bangalore Mirror reported.",
+            "The proposed projects are estimated at ₹2,071.21 crore. The board currently operates 37 plants with capacity of about 1,364.5 MLD, while the report says Bengaluru generates nearly 2,500 MLD of sewage daily."
           ],
-          "moreUrl": "https://bangaloremirror.indiatimes.com/bangalore/others/your-traffic-roadmap-today/articleshow/136468492.cms"
+          "moreUrl": "https://bangaloremirror.indiatimes.com/bangalore/civic/nine-new-stps-to-tackle-bengalurus-sewage-crisis/amp_articleshow/136491375.cms"
+        },
+        {
+          "className": "lower-column center-border",
+          "headlineClass": "lower-headline",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • ROADS & CIVIC ACCOUNTABILITY",
+          "headline": "RESIDENTS WALK BROKEN ROADS TO PROTEST REPEATED EXCAVATIONS",
+          "paragraphs": [
+            "About 40 residents of Cambridge Layout, Someshwara Layout and Jogupalya walked damaged and poorly patched road stretches on Sunday in a protest organised by the civic group Civic, The Times of India reported.",
+            "Participants called for coordination between civic agencies and accountability for unfinished work. Residents said some stretches had remained unsafe for nearly a year."
+          ],
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/residents-walk-broken-roads-in-jogupalya-cambridge-rd-demand-accountability/amp_articleshow/136502832.cms"
+        },
+        {
+          "className": "lower-column",
+          "headlineClass": "lower-headline",
+          "source": "Bengaluru Jatre organisers; News9 Kannada",
+          "kicker": "BENGALURU • FESTIVAL & COMMUTING",
+          "headline": "JATRE EVENTS BRING TRAFFIC CHANGES TO CENTRAL BENGALURU",
+          "paragraphs": [
+            "The Bengaluru Jatre cultural festival is running across the city from December 4 to 13, with traffic restrictions and parking changes around MG Road, Brigade Road and Kamaraj Road reported during the event.",
+            "BMRCL has arranged additional Metro services based on passenger demand. Commuters should check current police advisories before travelling through the event area."
+          ],
+          "moreUrl": "https://www.youtube.com/watch?v=ihKzWmxjioQ"
         }
       ]
     },
     {
-      "separator": "— INDIA • DIPLOMACY, DEMOCRACY & TECHNOLOGY —",
+      "separator": "— INDIA • ELECTIONS, TRANSPORT & CONNECTIVITY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India diplomacy, election law and technology news",
+      "ariaLabel": "India election results, rail travel and freight connectivity news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "Prime Minister of Canada’s Office",
-          "kicker": "INDIA–CANADA • DIPLOMACY",
-          "headline": "MODI TO VISIT CANADA ON DECEMBER 11–12 AS BOTH SIDES SEEK TRADE PACT",
+          "source": "The New Indian Express",
+          "kicker": "LADAKH • LOCAL ELECTIONS",
+          "headline": "CONGRESS WINS 50 SEATS IN LADAKH HILL COUNCIL POLLS",
           "paragraphs": [
-            "Canadian Prime Minister Mark Carney announced that Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, the first bilateral visit to Canada by an Indian prime minister since 2015.",
-            "The two leaders are expected to advance a proposed comprehensive economic partnership agreement and cooperation in trade, energy, artificial intelligence and defence, according to the Canadian Prime Minister’s Office."
+            "Congress won 50 of 97 declared seats and five of Ladakh’s eight Autonomous Hill Development Councils in the region’s first council elections since it became a Union Territory, The New Indian Express reported.",
+            "The BJP won 20 seats, while Independents won 23. The results followed voting across 100 constituencies on December 4."
           ],
-          "moreUrl": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+          "moreUrl": "https://www.newindianexpress.com/india/2026/Dec/06/ladakh-hill-council-polls-major-blow-to-bjp-as-congress-bags-50-seats-sweeps-5-out-of-8-councils-2"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "NEW DELHI • SUPREME COURT",
-          "headline": "FIVE-JUDGE BENCH TO HEAR CHALLENGE TO ELECTION COMMISSIONERS’ APPOINTMENT LAW",
+          "source": "The Indian Express",
+          "kicker": "INDIAN RAILWAYS • Vande Bharat",
+          "headline": "MEALS TO BECOME DEFAULT CHARGE ON 39 SELECT Vande Bharat SERVICES",
           "paragraphs": [
-            "The Supreme Court constituted a five-judge Constitution Bench to examine the validity of the 2023 law governing appointments of the Chief Election Commissioner and other Election Commissioners.",
-            "The hearing is scheduled to begin on December 8. Petitioners argue that replacing the Chief Justice of India on the selection panel with a Cabinet minister nominated by the Prime Minister weakens the Election Commission’s independence."
+            "Indian Railways plans to make onboard catering a default opt-in service on 39 selected Vande Bharat trains, meaning passengers will be charged for meals unless they opt out, The Indian Express reported.",
+            "Railways said advance planning is needed to arrange food and said the proposed trial is intended to support meal quality and service."
           ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/sc-forms-5-judge-bench-to-examine-law-governing-appointment-of-election-commissioners-101796410593920.html"
+          "moreUrl": "https://indianexpress.com/article/india/indian-railways-vande-bharat-catering-rules-advance-planning-10994335/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Indian Space Research Organisation",
-          "kicker": "INDIA • NAVIGATION",
-          "headline": "ISRO OPERATIONALISES NVS-03, RESTORING NAVIC POSITIONING SERVICE",
+          "source": "The Indian Express",
+          "kicker": "NORTHEAST • RAIL FREIGHT",
+          "headline": "RAILWAYS RUNS NORTHEAST’S FIRST ROLL-ON/ROLL-OFF FREIGHT TRIAL",
           "paragraphs": [
-            "ISRO said NVS-03 completed in-orbit testing, its satellite health and atomic clocks were normal, and it was operational from December 3.",
-            "With NVS-03, NavIC’s position, navigation and timing service has been restored using four operational satellites, the agency said."
+            "Indian Railways conducted its first roll-on/roll-off freight train trial in the Northeast between Assam and Manipur, enabling loaded trucks to travel by rail, The Indian Express reported.",
+            "The service is expected to support goods movement and reduce road travel on the route."
           ],
-          "moreUrl": "https://www.isro.gov.in/ISRO_EN/Update_on_GSLV_F18_NVS_03.html"
+          "moreUrl": "https://indianexpress.com/article/india/indian-railways-first-ro-ro-train-trial-northeast-manipur-10994147/"
         }
       ]
     },
     {
-      "separator": "— INDIA • MARKETS, COMMODITIES & AVIATION —",
+      "separator": "— INDIA • HEALTH, EDUCATION & PUBLIC SAFETY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India markets, food prices and aviation news",
+      "ariaLabel": "India public health, education and safety news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Moneycontrol, citing Directorate of Revenue Intelligence data",
-          "kicker": "INDIA • GOLD SMUGGLING",
-          "headline": "DRI SEIZES MORE GOLD IN SIX MONTHS THAN IN ALL OF LAST FINANCIAL YEAR",
+          "source": "The Indian Express",
+          "kicker": "ODISHA • PUBLIC HEALTH & SAFETY",
+          "headline": "ODISHA ILLICIT LIQUOR DEATHS SPARK QUESTIONS OVER LOCAL TRADE NETWORK",
           "paragraphs": [
-            "The Directorate of Revenue Intelligence seized 387 kg of smuggled gold between April and September 2026, already above the 315.82 kg seized during the whole of FY26, Moneycontrol reported.",
-            "The agency’s figures show seizures rising after three years of decline. Seizure totals reflect enforcement activity and do not measure the full volume of smuggling."
+            "An Indian Express investigation examined how an alleged illicit-liquor operation in Odisha’s Balasore and Bhadrak districts was linked to a tragedy that left 35 people dead.",
+            "Around 150 people remained hospitalised, according to the report, as bereaved families sought answers and authorities faced questions about enforcement."
           ],
-          "moreUrl": "https://www.moneycontrol.com/news/india/gold-smuggling-seizures-rise-again-first-half-of-fy27-surpasses-entire-fy26-tally-14096581.html"
+          "moreUrl": "https://indianexpress.com/article/india/how-a-local-trader-built-an-alleged-liquor-empire-that-left-35-dead-in-odisha-10993631/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Hindu",
-          "kicker": "INDIA • FOOD PRICES",
-          "headline": "ALL-INDIA ONION RETAIL AVERAGE REACHES ₹50.95 A KILOGRAM",
+          "source": "The Indian Express",
+          "kicker": "MAHARASHTRA • CANCER PREVENTION",
+          "headline": "FEWER THAN 1 IN 10 ELIGIBLE GIRLS TAKE FREE CANCER VACCINE IN MAHARASHTRA",
           "paragraphs": [
-            "The all-India average retail price of onions was ₹50.95 per kilogram on December 4, compared with ₹26.53 a year earlier, according to figures cited by The Hindu.",
-            "The Consumer Affairs Department said wholesale prices had trended down over the previous month in major cities as new-season arrivals increased. Retail prices vary by market and location."
+            "Eight months into India’s free cervical cancer vaccination drive, Maharashtra had vaccinated 86,859 of 9.38 lakh eligible girls, the largest shortfall among states, The Indian Express reported.",
+            "The report examined barriers across three districts, including awareness and access to the programme."
           ],
-          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.05_12_2026.pdf#page=5"
+          "moreUrl": "https://indianexpress.com/article/india/a-free-cancer-vaccine-but-9-in-10-maharashtra-girls-havent-taken-it-why-10993776/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Moneycontrol",
-          "kicker": "AVIATION • SPICEJET",
-          "headline": "UK COURT RULES AGAINST SPICEJET IN $129-MILLION AIRCRAFT LEASING DISPUTE",
+          "source": "The Indian Express, citing a parliamentary panel",
+          "kicker": "EDUCATION • STUDENT LOANS",
+          "headline": "PARLIAMENTARY PANEL FLAGS FALL IN EDUCATION LOANS AS COSTS RISE",
           "paragraphs": [
-            "A UK High Court ruled for four aircraft lessors in a dispute over unpaid rentals and maintenance for seven Boeing 737 aircraft, finding SpiceJet liable for claims totalling about $129.47 million, excluding interest.",
-            "The December 2 judgment rejected the airline’s main defences relating to the pandemic, the 737 MAX grounding and engine problems. A final amount is to be determined, Moneycontrol reported."
+            "A parliamentary committee flagged a decline in education loans despite rising education costs, citing complex applications, branch-level rejections, limited awareness and collateral requirements as possible factors.",
+            "The panel called for action to improve student access to financing, The Indian Express reported."
           ],
-          "moreUrl": "https://www.moneycontrol.com/news/india/spicejet-ordered-to-pay-over-129-million-by-uk-court-in-aircraft-leasing-dispute-14096715.html/amp"
+          "moreUrl": "https://indianexpress.com/article/india/house-panel-flags-education-loan-drop-despite-rising-costs-10993613/"
         }
       ]
     },
     {
-      "separator": "— SPORT • CRICKET, FOOTBALL & TABLE TENNIS —",
+      "separator": "— SPORT • CRICKET & WORLD CHESS —",
       "className": "news-section sports-section",
-      "ariaLabel": "Indian cricket, football and table tennis news",
+      "ariaLabel": "Indian cricket and world chess news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "England and Wales Cricket Board",
-          "kicker": "CRICKET • INDIA A WOMEN",
-          "headline": "INDIA A WOMEN COMPLETE 3–0 T20 SWEEP OF ENGLAND A",
+          "source": "All India Radio News; BCCI Domestic",
+          "kicker": "CRICKET • SYED MUSHTAQ ALI TROPHY",
+          "headline": "RASIKH SALAM’S 67 POWERS BARODA TO THIRD SMAT TITLE",
           "paragraphs": [
-            "India A Women chased England A’s 195 for 5 with 196 for 2 in 16.2 overs, winning the third unofficial T20 by eight wickets in Pune on Saturday, according to the ECB scorecard.",
-            "The win completed a 3–0 sweep in the T20 series. India’s next leg of the tour is a three-match one-day series beginning December 8."
+            "Baroda beat Andhra by seven wickets in Nagpur on Sunday to win the Syed Mushtaq Ali Trophy, its third title in the competition.",
+            "Rasikh Salam Dar hit an unbeaten 67 from 36 balls and took two wickets as Baroda chased 151 in 17 overs, according to the scorecard and All India Radio."
           ],
-          "moreUrl": "https://www.ecb.co.uk/matches/113422/"
+          "moreUrl": "https://newsonair.gov.in/cricket-baroda-lift-syed-mushtaq-ali-trophy-beating-andhra-pradesh-in-final/"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "The Hindu, citing the match report",
-          "kicker": "FOOTBALL • BENGALURU FC",
-          "headline": "BENGALURU FC STAYS UNBEATEN AFTER 2–1 WIN OVER ODISHA",
+          "source": "FIDE",
+          "kicker": "CHESS • WORLD CHAMPIONSHIP",
+          "headline": "GUKESH AND SINDAROV DRAW GAME 10; CHALLENGER LEADS 6–4",
           "paragraphs": [
-            "Borja Martinez scored twice in the opening 10 minutes as Bengaluru FC beat Odisha FC 2–1 in Bhubaneswar on Friday, maintaining its unbeaten start to the Indian Super League season.",
-            "Everton scored Odisha’s goal in the 15th minute. Bengaluru FC’s result was reported in Saturday’s sports coverage."
+            "World champion D Gukesh and challenger Javokhir Sindarov drew their 10th game in Geneva after 43 moves on Sunday, FIDE reported.",
+            "Sindarov leads the 14-game match 6–4. Game 11 is scheduled for Monday, December 7."
           ],
-          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.05_12_2026.pdf#page=15"
+          "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Table Tennis API, Mixed Team World Cup results",
-          "kicker": "TABLE TENNIS • CHENGDU",
-          "headline": "INDIA LOSES 2–3 TO SWEDEN AT MIXED TEAM WORLD CUP",
+          "source": "The Print, citing PTI",
+          "kicker": "CRICKET • INDIA U-19 WOMEN",
+          "headline": "INDIA U-19 WOMEN COMPLETE 5–0 T20 SWEEP OF ENGLAND",
           "paragraphs": [
-            "India lost to Sweden in the Mixed Team World Cup in Chengdu on December 5, with Sweden winning three of the five individual matches.",
-            "The tie score was 14–10 in Sweden’s favour, according to the tournament results."
+            "India Under-19 women defeated England by seven wickets in the final T20 in Surat on Sunday, completing a 5–0 series sweep, PTI reported.",
+            "The team made a strong statement ahead of the 2027 ICC Under-19 Women’s T20 World Cup."
           ],
-          "moreUrl": "https://tabletennisapi.com/results"
+          "moreUrl": "https://theprint.in/sport/india-u-19-women-sweep-england-5-0-with-seven-wicket-win-in-final-t20/3119165/"
         }
       ]
     }
