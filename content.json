@@ -5,251 +5,243 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 17–28°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 15–30°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, TUESDAY, DECEMBER 8, 2026",
+    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 9, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
   "newsIndex": [
     [
-      "Bengaluru & Road Safety",
+      "Bengaluru & Civic Affairs",
       "City"
     ],
     [
-      "Karnataka & Wildlife",
-      "State"
-    ],
-    [
-      "India & Culture",
+      "India & Public Safety",
       "Nation"
     ],
     [
-      "India & Policy",
+      "India & Policy, Economy & Weather",
       "Nation"
     ],
     [
-      "India & Economy",
-      "Nation"
-    ],
-    [
-      "India & Sport",
+      "World Chess & Indian Sport",
       "Sport"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast for Bengaluru. Temperatures: 17–28°C; no weather warning is in force.",
+    "text": "Partly cloudy skies are forecast for Bengaluru. Temperatures: 15–30°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "Hindustan Times, citing PTI and Bengaluru Police",
-    "kicker": "BENGALURU • ROAD SAFETY",
-    "headline": "DRUNK-DRIVING PILE-UP ON MYSURU ROAD KILLS PILLION RIDER",
-    "deck": "A speeding lorry struck five vehicles near the Satellite Bus Stand, police said; the motorcyclist was seriously injured and the driver was taken into custody.",
+    "source": "The Indian Express",
+    "kicker": "ODISHA • PUBLIC HEALTH",
+    "headline": "METHANOL CONFIRMED IN LIQUOR LINKED TO 37 DEATHS",
+    "deck": "Autopsy and laboratory reports confirmed toxic contamination in country liquor; the death toll in the Odisha tragedy rose to 38, officials said.",
     "paragraphs": [
-      "A 29-year-old pillion passenger was killed and the motorcycle rider seriously injured when a lorry struck five vehicles near Bengaluru’s Satellite Bus Stand on Mysuru Road on Sunday night, police told PTI.",
-      "Police said an alcohol test confirmed the lorry driver was intoxicated. A case has been registered under the Bharatiya Nyaya Sanhita and Motor Vehicles Act, and the driver has been taken into custody. The collision also involved a minibus, autorickshaw, private bus and car."
+      "Autopsy reports and testing by the State Forensic Science Laboratory confirmed methanol in country liquor linked to at least 37 deaths in Odisha’s Balasore and Bhadrak districts, The Indian Express reported Tuesday.",
+      "The toxic alcohol can cause severe damage to vision and other organs. Seventy-one patients remained under treatment, while investigators issued a lookout circular for a trader suspected of supplying the liquor. The state announced a judicial inquiry."
     ],
-    "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/bengaluru-pillion-rider-killed-motorcyclist-injured-as-drunk-driver-rams-lorry-into-vehicles-101796628500268.html"
+    "moreUrl": "https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/lite/",
+    "image": {
+      "caption": "Officials demolished illegal liquor units as investigators probed the methanol poisoning. Photo: PTI/The Indian Express.",
+      "alt": "Police personnel beside a smouldering pile of wood during demolition of illegal liquor units in Balasore, Odisha, December 8, 2026.",
+      "src": "https://images.indianexpress.com/2026/12/Untitled-Design-4-1.jpg?w=640"
+    }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "KARNATAKA • HUMAN–ELEPHANT CONFLICT",
-    "headline": "KARNATAKA PAUSES ELEPHANT CAPTURE DRIVE AFTER PUBLIC OUTCRY",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • AIRPORT METRO",
+    "headline": "BLUE LINE TO GIVE DIRECT METRO ACCESS TO KEMPEGOWDA AIRPORT TERMINAL 2",
     "subhead": "The government says selective capture may still be considered in serious conflict cases, alongside plans for conservation zones.",
     "paragraphs": [
-      "Karnataka’s Forest Department has paused its broad elephant relocation drive near Belur after capturing three animals and facing opposition from conservationists and residents, The Indian Express reported.",
-      "The state says it will continue monitoring conflict areas and may selectively capture elephants involved in serious incidents. Officials also announced plans for dedicated elephant conservation zones."
+      "Bengaluru’s 58.2-km Blue Line will link Silk Board to Kempegowda International Airport, with the airport Metro station connected directly to Terminal 2, The Times of India reported.",
+      "Terminal 1 passengers will use a footbridge with travelators. Planned station facilities include baggage screening and drop-off, while BMRCL and BIAL said power, drainage and site-restoration work remain pending."
     ],
-    "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-pauses-elephant-capture-drive-10995343/lite/",
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-metro-blue-line-to-connect-kia-terminal-2-directly-heres-how-passengers-will-reach-terminal-1-facilities-planned-at-airport-metro-station-and-route-details/photostory/136554094.cms",
     "image": {
-      "alt": "Elephant herd in Karnataka; the image is identified as a representational file photo.",
-      "caption": "Forest officials say they are monitoring conflict-prone areas. File photo: The Indian Express.",
-      "src": "https://images.indianexpress.com/2026/12/elephants-herd-file.webp?w=640"
+      "src": "https://static.toiimg.com/thumb/136555203.jpg?height=335&imgsize=1437703&photoid=136555203&resizemode=75&width=600",
+      "caption": "The report covers the airport Metro station and Terminal 1 and 2 access. Image: The Times of India.",
+      "alt": "Image accompanying a report on Bengaluru Metro’s Blue Line connection to Kempegowda International Airport."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU • PUBLIC SAFETY, TRAFFIC & IDENTITY —",
+      "separator": "— BENGALURU • BUILDINGS, TREES & CITY CRIME —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru road safety, traffic and state identity news",
+      "ariaLabel": "Bengaluru building inspections, tree works and crime news",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Bangalore Mirror",
-          "kicker": "BENGALURU • DRUGS & PUBLIC SAFETY",
-          "headline": "DRUG CASES IN BENGALURU JUMP 263% IN TWO YEARS, ASSEMBLY DATA SHOW",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • URBAN TREES",
+          "headline": "NORTH BENGALURU BODY SEEKS TO TRANSLOCATE 200 TREES FOR ROAD WORKS",
           "paragraphs": [
-            "NDPS cases in Bengaluru city and district rose from 545 in 2024 to 1,977 in 2026, figures presented in the Karnataka Assembly show, Bangalore Mirror reported.",
-            "Arrests increased from 777 in 2024 to 5,406 in 2026. Home Minister Priyank Kharge said drug forms and distribution methods are changing; the figures cover reported cases and arrests."
+            "The Bengaluru North City Corporation has sought permission to move 200 trees near Nitte Meenakshi Institute for road improvements ahead of Aero India 2027, The Times of India reported.",
+            "Officials proposed translocating 20 to 30 trees a day over a week. The request is under review by the city’s tree officer; the proposal has raised questions about survival and road expansion."
           ],
-          "moreUrl": "https://bangaloremirror.indiatimes.com/bangalore/crime/drug-cases-in-bengaluru-jump-263-in-two-years-5406-arrested/articleshow/136511850.cms"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/north-corporation-plans-to-translocate-200-trees-for-road-works/articleshow/136538070.cms"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "Deccan Herald, via News Karnataka",
-          "kicker": "BENGALURU • TRAFFIC SAFETY",
-          "headline": "CITY’S IDENTIFIED ACCIDENT BLACKSPOTS RISE TO 102; NORTH HAS 63",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • BUILDING SAFETY",
+          "headline": "THREE CITY CORPORATIONS REPORTED ZERO BUILDING INSPECTIONS IN THREE YEARS",
           "paragraphs": [
-            "Bengaluru Traffic Police has identified 102 accident-prone locations, up from about 64 identified between 2023 and 2025, according to figures reported by Deccan Herald.",
-            "North Bengaluru accounts for 63 locations, or about 62% of the total. Officials cite high-speed corridors, heavy vehicles, poor lighting and junction design among the safety challenges."
+            "The Greater Bengaluru Authority conducted 403 inspections to detect unauthorised construction and building-plan violations over three financial years, a state minister told the Legislative Council.",
+            "Bengaluru North accounted for 402 inspections and South for one; Central, East and West reported none, The New Indian Express reported. The figures cover 2024–25 through December 2026."
           ],
-          "moreUrl": "https://newskarnataka.com/bengaluru/bengaluru-traffic-blackspots-rise-to-102-north-accounts-for-63-locations/07122026/"
+          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/07/bengaluru-building-violations-soar-as-three-corporations-draw-a-blank"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "KARNATAKA • STATE SYMBOLS",
-          "headline": "KARNATAKA DRAFTS BILL TO PROTECT STATE FLAG, EMBLEM AND SONG",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • CRIME",
+          "headline": "DINNER ARGUMENT ENDS IN FATAL STABBING; FRIEND HELD",
           "paragraphs": [
-            "The state Cabinet was expected to consider a Bill setting out rules for the official use of Karnataka’s flag and emblem and the performance of its state song, The Indian Express reported.",
-            "The draft proposes penalties for misuse while preserving customary and cultural use of the yellow-and-red flag. The Bill is slated for introduction in the state legislature."
+            "A 20-year-old man from Assam was stabbed to death after an argument with a friend during dinner in Bilekahalli, Bengaluru, police said, The Times of India reported.",
+            "The accused was arrested and police registered a murder case. Investigators are examining the sequence of events and statements from people at the scene."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-state-symbols-bill-2026-flag-emblem-anthem-10995512/"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/argument-at-dinner-turns-fatal-assam-man-stabbed-to-death-by-friend-in-bengaluru/amp_articleshow/136567267.cms"
         }
       ]
     },
     {
-      "separator": "— INDIA • CULTURE, COURTS & DEMOCRACY —",
+      "separator": "— INDIA • PUBLIC HEALTH, SAFETY & COURTS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India culture, higher education and constitutional news",
+      "ariaLabel": "India public health, disaster and constitutional court news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "Press Information Bureau",
-          "kicker": "NEW DELHI • ART & CULTURE",
-          "headline": "MODI OPENS 108-DAY INDIA BIENNALE ACROSS DELHI",
+          "source": "The New Indian Express",
+          "kicker": "BIHAR • RIVER DISASTER",
+          "headline": "NINE, INCLUDING SIX CHILDREN, DIE AS BOAT CAPSIZES IN BIHAR",
           "paragraphs": [
-            "Prime Minister Narendra Modi inaugurated the India Biennale ’26 at Purana Qila on Monday. The 108-day programme runs through March 21, 2027, across more than 20 venues in Delhi, the government said.",
-            "The showcase brings art, architecture and design exhibitions and performances to historic sites and public spaces, under the theme Tat Tvam Asi — You Are That."
+            "Nine people, including six children, drowned after a country boat capsized in the Sone river in Rohtas district, Bihar, on Tuesday, The New Indian Express reported.",
+            "The passengers were crossing to attend a pre-wedding ceremony. Rescuers recovered the bodies near Chainpur village; a survivor alleged deep sand-mining pits may have contributed to the accident."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346802&lang=1&reg=3"
+          "moreUrl": "https://www.newindianexpress.com/states/bihar/2026/Dec/08/nine-killed-including-six-children-as-boat-capsizes-in-bihars-sone-river"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Bar and Bench",
-          "kicker": "HIGHER EDUCATION • SUPREME COURT",
-          "headline": "UGC SETS UP PANEL TO REVIEW 2026 EQUITY RULES",
+          "source": "The New Indian Express",
+          "kicker": "TELANGANA • NIPAH ALERT",
+          "headline": "NIPAH CONCERNS PROMPT WEEK-LONG TODDY BAN IN TWO DISTRICTS",
           "paragraphs": [
-            "The University Grants Commission has formed a committee to revisit its 2026 regulations intended to address caste discrimination in higher education, the Centre told the Supreme Court.",
-            "The Court asked the panel to report within eight weeks and said the 2012 regulations remain in force for now. A stakeholder suggestions portal is also planned."
+            "Telangana authorities raised alerts in Jagtial and Karimnagar after suspected Nipah infections and deaths; officials ordered quarantine preparations and a temporary ban on toddy, The New Indian Express reported.",
+            "The week-long order covers collection, transport, sale and consumption. Authorities described the cases as suspected and said health teams were preparing isolation facilities and monitoring contacts."
           ],
-          "moreUrl": "https://www.barandbench.com/news/litigation/panel-set-up-to-revisit-ugc-2026-equity-regulations-on-caste-discrimination-centre-tells-supreme-court",
-          "image": {
-            "alt": "Supreme Court of India building, accompanying a report on the Court hearing a challenge to UGC equity rules.",
-            "src": "https://cf-images.assettype.com/barandbench%2F2026-01-28%2Frsyatzc9%2FSUPREME-COURT-OF-INDIA-WEB-PAGE-1600x900-Copy-Recovered-copy.jpg?auto=format%2Ccompress&fit=max&w=480",
-            "caption": "The Supreme Court directed a review panel to report within eight weeks. File photo: Bar and Bench."
-          }
+          "moreUrl": "https://www.newindianexpress.com/amp/story/states/telangana/2026/Dec/08/nipah-virus-scare-telangana-on-high-alert-quarantine-wards-set-up-in-jagtial-karimnagar-districts"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "WOMEN’S REPRESENTATION • STATE RATIFICATION",
-          "headline": "FIVE STATES RATIFY WOMEN’S QUOTA AND DELIMITATION AMENDMENT",
+          "source": "Hindustan Times",
+          "kicker": "SUPREME COURT • ELECTION COMMISSION",
+          "headline": "SC SETS JANUARY HEARING ON LAW FOR APPOINTING ELECTION COMMISSIONERS",
           "paragraphs": [
-            "Andhra Pradesh, Bihar, Assam, Manipur and Madhya Pradesh ratified the Constitution (132nd Amendment) Bill in special Assembly sessions on Monday, The Indian Express reported.",
-            "The measure links a one-third women’s quota in legislatures with constituency redrawing. The Bill needs ratification by at least half the states before it can be sent for presidential assent."
+            "The Supreme Court rejected applications seeking recall of its order referring petitions on the 2023 Election Commissioners appointment law to a five-judge bench, Hindustan Times reported.",
+            "The court agreed to begin day-to-day hearings on January 19. The challenge concerns the law that replaced the Chief Justice of India on the selection panel with a Union minister."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/bihar-assam-madhya-pradesh-andhra-pradesh-manipur-ratify-delimitation-women-reservation-bill-10995935/"
+          "moreUrl": "https://www.hindustantimes.com/india-news/sc-rejects-challenge-to-constitution-of-larger-bench-to-examine-validity-of-cec-ec-appointment-law-101796725155516.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • ECONOMY, DIPLOMACY & WEATHER —",
+      "separator": "— INDIA • BORROWERS, DIPLOMACY & WEATHER —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India economy, diplomacy and weather outlook news",
+      "ariaLabel": "India banking, international energy and weather news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "The Economic Times",
-          "kicker": "INDIA • ECONOMY",
-          "headline": "S&P RAISES INDIA’S FY28 GROWTH FORECAST TO 7.2%",
+          "source": "The Indian Express",
+          "kicker": "BANKING • LOAN DISCLOSURES",
+          "headline": "RBI PROPOSES CLEARER DISCLOSURE OF INTEREST RATES ON BANK LOANS",
           "paragraphs": [
-            "S&P Global Ratings raised its India growth forecast for fiscal 2028 to 7.2%, citing continuing momentum after the economy expanded 7.9% in the July–September quarter, The Economic Times reported.",
-            "The revision is a projection; the agency cited infrastructure spending and steady services exports as supports."
+            "The Reserve Bank of India proposed draft rules requiring banks to clearly communicate the applicable interest rate to borrowers, including for fixed-rate loans.",
+            "The proposal is part of draft amendments to responsible-business-conduct directions. The RBI invited comments from banks, customers and other stakeholders through December 29."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/economy/indicators/india-gdp-growth-sp-raises-fy28-forecast-to-7-2-inflation-global-pressures/articleshow/136515226.cms"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The Economic Times",
-          "kicker": "DIPLOMACY • PRIME MINISTER’S VISIT",
-          "headline": "MODI TO BEGIN FOUR-NATION TOUR ON DECEMBER 10",
-          "paragraphs": [
-            "Prime Minister Narendra Modi is scheduled to visit the Czech Republic, Canada, the United States and Belgium from December 10 to 17, the Ministry of External Affairs said, according to The Economic Times.",
-            "The first leg will be an official visit to Prague on December 10 and 11, the first by an Indian Prime Minister to the Czech Republic; the tour also includes Canada, the G20 summit in Miami and Belgium."
-          ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/india/pm-modi-to-embark-on-four-nation-visit-from-december-10-17/articleshow/136541062.cms"
+          "moreUrl": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "India Meteorological Department",
-          "kicker": "WEATHER • BAY OF BENGAL SYSTEM",
-          "headline": "IMD SAYS DEPRESSION MAY STRENGTHEN INTO CYCLONIC STORM",
+          "kicker": "WEATHER • INDIAN OCEAN SYSTEM",
+          "headline": "DEEP DEPRESSION MAY INTENSIFY INTO CYCLONIC STORM, IMD SAYS",
           "paragraphs": [
-            "A depression over the East Equatorial Indian Ocean and adjoining southwest Bay of Bengal is expected to intensify further and may become a cyclonic storm around December 9, the IMD said on Monday.",
-            "The agency said no heavy-rain warning was then expected over the Indian region from this system. Conditions at sea were forecast to worsen; coastal residents should follow updated official bulletins."
+            "A deep depression over the East Equatorial Indian Ocean and southwest Bay of Bengal was forecast to intensify into a cyclonic storm on December 9, the India Meteorological Department said Tuesday.",
+            "The system was moving west-southwest, hundreds of kilometres southeast of India and Sri Lanka. The IMD warned of squally to gale-force winds over surrounding seas; coastal residents should follow fresh bulletins."
           ],
-          "moreUrl": "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/2__National_Bulletin_No_2-07Dec2026_0830IST.pdf#page=1"
+          "moreUrl": "https://internal.imd.gov.in/press_release/20261208_pr_5558.pdf#page=1"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Press Information Bureau",
+          "kicker": "INDIA–CANADA • ENERGY",
+          "headline": "INDIA AND CANADA RESTART MINISTERIAL ENERGY DIALOGUE",
+          "paragraphs": [
+            "India’s Petroleum and Natural Gas Minister Hardeep Singh Puri and Canada’s energy minister co-chaired the first meeting of the renewed Ministerial Energy Dialogue, the government said Monday.",
+            "The ministers reaffirmed energy cooperation as a pillar of the bilateral partnership and discussed how Canada’s resources could complement India’s growing energy needs, according to the ministry."
+          ],
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346741&lang=1&reg=48"
         }
       ]
     },
     {
-      "separator": "— SPORT • CHESS, BADMINTON & ROWING —",
+      "separator": "— SPORT • CHESS, SHOOTING & FOOTBALL —",
       "className": "news-section sports-section",
-      "ariaLabel": "Indian chess, badminton and rowing results",
+      "ariaLabel": "Indian chess, shooting and football achievements",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Times of India",
+          "source": "International Chess Federation",
           "kicker": "CHESS • WORLD CHAMPIONSHIP",
-          "headline": "GUKESH WINS GAME 11 TO CUT SINDAROV’S LEAD TO 6–5",
+          "headline": "SINDAROV BEATS GUKESH IN GAME 12, MOVES WITHIN A DRAW OF TITLE",
           "paragraphs": [
-            "D Gukesh defeated Javokhir Sindarov in a 68-move game in Geneva on Monday, keeping his world title defence alive, The Times of India reported.",
-            "The defending champion scored his first win of the match and narrowed the challenger’s lead to 6–5, with three classical games remaining."
+            "Javokhir Sindarov defeated defending champion D Gukesh in 33 moves in Game 12 of the World Chess Championship, the International Chess Federation reported.",
+            "The challenger leads 7–5 and is half a point from the title. Gukesh must win one of the final two games to keep his defence alive."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-beats-javokhir-sindarov-in-68-move-thriller-to-keep-world-championship-title-hopes-alive/articleshow/136541279.cms"
+          "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "The Week, citing PTI",
-          "kicker": "BADMINTON • GUWAHATI MASTERS",
-          "headline": "ISHARANI BARUAH WINS MAIDEN SUPER 100 TITLE AT HOME",
+          "source": "The Indian Express",
+          "kicker": "SHOOTING • ISSF WORLD CUP FINAL",
+          "headline": "SIMRANPREET BRAR TAKES SILVER IN WOMEN’S 25M PISTOL",
           "paragraphs": [
-            "Assam’s Isharani Baruah beat top seed Tanvi Sharma in straight games to win the women’s singles title at the Guwahati Masters on Sunday, PTI reported.",
-            "Baruah won 21–15, 21–12 for her first BWF Super 100 crown, in front of the home crowd."
+            "India’s Simranpreet Kaur Brar won silver in the women’s 25-metre pistol at the ISSF World Cup Final in Rome, The Indian Express reported.",
+            "She finished second in the season-ending final after beating several leading rivals in the elimination rounds. It was her second consecutive medal at the World Cup Final."
           ],
-          "moreUrl": "https://www.theweek.in/wire-updates/sports/2026/12/06/isharani-clinches-maiden-super-100-crown-rounak-signs-off-as-runner-up-at-guwahati-masters0.amp.html"
+          "moreUrl": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau",
-          "kicker": "ROWING • ASIAN U-19 & U-23 CHAMPIONSHIPS",
-          "headline": "INDIA TAKES 15 MEDALS AT PUNE ASIAN ROWING CHAMPIONSHIPS",
+          "source": "All India Football Federation",
+          "kicker": "FOOTBALL • AFC AWARDS",
+          "headline": "INDIA’S NIVETHA RAMADOSS NAMED AFC WOMEN’S YOUTH COACH OF THE YEAR",
           "paragraphs": [
-            "India finished fifth overall with 15 medals — two gold, seven silver and six bronze — at the U-19 and U-23 Asian Rowing Championships in Pune, which concluded Monday, the government said.",
-            "The seven-day event ran from December 1 to 7 at the Army Rowing Node in Pimpri. India finished fifth overall and had the second-highest medal tally, the government said."
+            "Indian coach Nivetha Ramadoss received the Asian Football Confederation’s Youth Coach of the Year award in the women’s category at its 2026 Special Awards.",
+            "The awards were presented during the AFC Women’s Football Conference in Kuala Lumpur on December 8, the All India Football Federation said."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346724&lang=2&reg=48"
+          "moreUrl": "https://www.the-aiff.com/index.php/article/nivetha-ramadoss-named-afc-womens-youth-coach-of-the-year"
         }
       ]
     }
