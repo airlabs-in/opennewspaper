@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 15–30°C. No weather warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 14–29°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 9, 2026",
+    "dateline": "BENGALURU, THURSDAY, DECEMBER 10, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -20,228 +20,273 @@
       "City"
     ],
     [
-      "India & Public Safety",
+      "Karnataka & State Economy",
+      "State"
+    ],
+    [
+      "India & Weather, Policy and Diplomacy",
       "Nation"
     ],
     [
-      "India & Policy, Economy & Weather",
-      "Nation"
-    ],
-    [
-      "World Chess & Indian Sport",
+      "India & Sport",
       "Sport"
     ]
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast for Bengaluru. Temperatures: 15–30°C; no weather warning is in force.",
+    "text": "Partly cloudy skies are forecast for Bengaluru. Temperatures: 14–29°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
     "source": "The Indian Express",
-    "kicker": "ODISHA • PUBLIC HEALTH",
-    "headline": "METHANOL CONFIRMED IN LIQUOR LINKED TO 37 DEATHS",
-    "deck": "Autopsy and laboratory reports confirmed toxic contamination in country liquor; the death toll in the Odisha tragedy rose to 38, officials said.",
+    "kicker": "BENGALURU • ARTIFICIAL INTELLIGENCE & EDUCATION",
+    "headline": "KARNATAKA CLEARS BILL FOR INDIA’S FIRST AI UNIVERSITY IN BENGALURU",
+    "deck": "The legislature has passed a bill for a dedicated AI university, with a Rs 200-crore initial grant and plans for research, degrees and industry partnerships.",
     "paragraphs": [
-      "Autopsy reports and testing by the State Forensic Science Laboratory confirmed methanol in country liquor linked to at least 37 deaths in Odisha’s Balasore and Bhadrak districts, The Indian Express reported Tuesday.",
-      "The toxic alcohol can cause severe damage to vision and other organs. Seventy-one patients remained under treatment, while investigators issued a lookout circular for a trader suspected of supplying the liquor. The state announced a judicial inquiry."
+      "Karnataka’s legislature cleared the way for the country’s first dedicated artificial intelligence university after the Legislative Council passed the Karnataka Artificial Intelligence University Bill, 2026, The Indian Express reported Wednesday.",
+      "The Bengaluru-based institution will focus on AI, machine learning, data science and robotics, and offer undergraduate, postgraduate and doctoral programmes. The state has earmarked Rs 200 crore for its foundation grant, excluding land costs."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/lite/",
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-ai-university-bill-indias-first-ai-university-10998700/",
     "image": {
-      "caption": "Officials demolished illegal liquor units as investigators probed the methanol poisoning. Photo: PTI/The Indian Express.",
-      "alt": "Police personnel beside a smouldering pile of wood during demolition of illegal liquor units in Balasore, Odisha, December 8, 2026.",
-      "src": "https://images.indianexpress.com/2026/12/Untitled-Design-4-1.jpg?w=640"
+      "caption": "The Legislature passed a bill to establish a dedicated AI university in Bengaluru. File photo: The Indian Express.",
+      "alt": "Karnataka IT Minister Priyank Kharge, pictured in a file photo, whose department sponsored the AI university bill.",
+      "src": "https://images.indianexpress.com/2026/12/priyank-kharge-file-photo-1.webp?w=1024"
     }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Times of India",
-    "kicker": "BENGALURU • AIRPORT METRO",
-    "headline": "BLUE LINE TO GIVE DIRECT METRO ACCESS TO KEMPEGOWDA AIRPORT TERMINAL 2",
+    "source": "The Associated Press",
+    "kicker": "CHENNAI • WILDLIFE SEARCH",
+    "headline": "HUNDREDS JOIN FIVE-DAY SEARCH FOR TIGER THAT ESCAPED VANDALUR ZOO",
     "subhead": "The government says selective capture may still be considered in serious conflict cases, alongside plans for conservation zones.",
     "paragraphs": [
-      "Bengaluru’s 58.2-km Blue Line will link Silk Board to Kempegowda International Airport, with the airport Metro station connected directly to Terminal 2, The Times of India reported.",
-      "Terminal 1 passengers will use a footbridge with travelators. Planned station facilities include baggage screening and drop-off, while BMRCL and BIAL said power, drainage and site-restoration work remain pending."
+      "More than 300 personnel, including wildlife trackers and National Security Guard commandos, are searching the forest around Chennai’s Vandalur Zoo for a 12-year-old tiger that escaped on December 5, The Associated Press reported.",
+      "Rescuers are using drones, camera traps, bait and trained elephants. A court said officials must try to tranquilise the animal before considering lethal force; no injuries had been reported by Wednesday."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-metro-blue-line-to-connect-kia-terminal-2-directly-heres-how-passengers-will-reach-terminal-1-facilities-planned-at-airport-metro-station-and-route-details/photostory/136554094.cms",
+    "moreUrl": "https://apnews.com/article/india-tiger-wildlife-tamil-nadu-40b91b247e632cf1b57a2335dbd8fa03",
     "image": {
-      "src": "https://static.toiimg.com/thumb/136555203.jpg?height=335&imgsize=1437703&photoid=136555203&resizemode=75&width=600",
-      "caption": "The report covers the airport Metro station and Terminal 1 and 2 access. Image: The Times of India.",
-      "alt": "Image accompanying a report on Bengaluru Metro’s Blue Line connection to Kempegowda International Airport."
+      "caption": "Forest teams are searching for the escaped tiger near Chennai. Image: Tamil Nadu Forest Department via AP.",
+      "src": "https://dims.apnews.com/dims4/default/a6b9a62/2147483647/strip/true/crop/2000x1299%2B0%2B0/resize/599x389%21/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F70%2Fdc%2F12a1a54d78afdab4ad1d30e7db48%2Fe437cba337fe44e684089eba090051cb",
+      "alt": "Screengrab of the 12-year-old male tiger that escaped from Vandalur Zoo in Chennai."
     }
   },
   "groups": [
     {
-      "separator": "— BENGALURU • BUILDINGS, TREES & CITY CRIME —",
+      "separator": "— BENGALURU • CIVIC POWERS, FLYOVER & WATER —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru building inspections, tree works and crime news",
+      "ariaLabel": "Bengaluru civic governance, flyover construction and water supply stories",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • URBAN TREES",
-          "headline": "NORTH BENGALURU BODY SEEKS TO TRANSLOCATE 200 TREES FOR ROAD WORKS",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • CIVIC GOVERNANCE",
+          "headline": "ASSEMBLY PASSES BILL GIVING CITY CORPORATIONS NEW POWERS",
           "paragraphs": [
-            "The Bengaluru North City Corporation has sought permission to move 200 trees near Nitte Meenakshi Institute for road improvements ahead of Aero India 2027, The Times of India reported.",
-            "Officials proposed translocating 20 to 30 trees a day over a week. The request is under review by the city’s tree officer; the proposal has raised questions about survival and road expansion."
+            "The Karnataka Assembly unanimously passed the Greater Bengaluru Governance (Amendment) Bill, 2026, to address implementation problems in the city’s 2025 governance law.",
+            "The amendment lets commissioners order owners to demolish buildings deemed unsafe and enables common model building bylaws across the city corporations, The New Indian Express reported."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/north-corporation-plans-to-translocate-200-trees-for-road-works/articleshow/136538070.cms"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/09/legislative-assembly-unanimously-passes-greater-bengaluru-governance-amendment-bill-2026",
+          "image": {
+            "src": "https://cf-images.assettype.com/newindianexpress%2F2026-12-09%2Fijb6tr6e%2F1002733112080345.jpg?auto=format%2Ccompress&fit=max&w=480",
+            "alt": "Bengaluru Development Minister Krishna Byre Gowda speaking during the Assembly session in Belagavi.",
+            "caption": "The Assembly passed amendments to the Greater Bengaluru Governance Act. Photo: The New Indian Express."
+          }
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
           "source": "The New Indian Express",
-          "kicker": "BENGALURU • BUILDING SAFETY",
-          "headline": "THREE CITY CORPORATIONS REPORTED ZERO BUILDING INSPECTIONS IN THREE YEARS",
+          "kicker": "BENGALURU • TRAFFIC & CONSTRUCTION",
+          "headline": "₹436-CRORE IOC JUNCTION FLYOVER WORK BEGINS; MOTORISTS FACE TWO YEARS OF DISRUPTION",
           "paragraphs": [
-            "The Greater Bengaluru Authority conducted 403 inspections to detect unauthorised construction and building-plan violations over three financial years, a state minister told the Legislative Council.",
-            "Bengaluru North accounted for 402 inspections and South for one; Central, East and West reported none, The New Indian Express reported. The figures cover 2024–25 through December 2026."
+            "Construction of a four-lane elevated rotary flyover has begun at Banaswadi’s IOC Junction, replacing a roughly 20-year-old structure, The New Indian Express reported.",
+            "The project is intended to ease traffic towards Indiranagar, Fraser Town and Kammanahalli, but diversions and possible road closures may slow travel for up to two years."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/07/bengaluru-building-violations-soar-as-three-corporations-draw-a-blank"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/09/work-on-rs-436-crore-four-lane-flyover-begins-at-ioc-junction",
+          "image": {
+            "src": "https://cf-images.assettype.com/newindianexpress%2F2026-12-09%2Fxme4srkj%2Fflyover3110225.jpg?auto=format%2Ccompress&fit=max&w=480",
+            "alt": "The old flyover at IOC Junction being demolished for the new elevated rotary flyover.",
+            "caption": "Demolition began at IOC Junction as the replacement flyover project got underway. Photo: The New Indian Express."
+          }
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • CRIME",
-          "headline": "DINNER ARGUMENT ENDS IN FATAL STABBING; FRIEND HELD",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • WATER SUPPLY & TECHNOLOGY",
+          "headline": "BWSSB STARTS SIX-MONTH AI PILOT TO FIND WATER LEAKS IN V V PURAM",
           "paragraphs": [
-            "A 20-year-old man from Assam was stabbed to death after an argument with a friend during dinner in Bilekahalli, Bengaluru, police said, The Times of India reported.",
-            "The accused was arrested and police registered a murder case. Investigators are examining the sequence of events and statements from people at the scene."
+            "The Bengaluru Water Supply and Sewerage Board has begun a six-month leak-detection pilot in selected parts of V V Puram using an AI platform and flow, pressure and sound sensors.",
+            "Hyderabad-based Milvian AI is bearing the project’s cost, with no purchase commitment for the water board. The system will flag unusual readings for engineers to inspect and repair."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/argument-at-dinner-turns-fatal-assam-man-stabbed-to-death-by-friend-in-bengaluru/amp_articleshow/136567267.cms"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/09/ai-pilot-project-to-prevent-water-leakage-in-bengaluru"
         }
       ]
     },
     {
-      "separator": "— INDIA • PUBLIC HEALTH, SAFETY & COURTS —",
+      "separator": "— KARNATAKA • FARM RELIEF, GROWTH & LEGISLATION —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India public health, disaster and constitutional court news",
+      "ariaLabel": "Karnataka drought, state economy and new legislative proposals",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The New Indian Express",
-          "kicker": "BIHAR • RIVER DISASTER",
-          "headline": "NINE, INCLUDING SIX CHILDREN, DIE AS BOAT CAPSIZES IN BIHAR",
+          "source": "The Indian Express",
+          "kicker": "KARNATAKA • DROUGHT & FARMERS",
+          "headline": "CROP DAMAGE TOPS ₹62,000 CRORE; KARNATAKA SAYS CENTRAL RELIEF HAS NOT ARRIVED",
           "paragraphs": [
-            "Nine people, including six children, drowned after a country boat capsized in the Sone river in Rohtas district, Bihar, on Tuesday, The New Indian Express reported.",
-            "The passengers were crossing to attend a pre-wedding ceremony. Rescuers recovered the bodies near Chainpur village; a survivor alleged deep sand-mining pits may have contributed to the accident."
+            "Karnataka has estimated crop damage of Rs 62,481 crore across 57.93 lakh hectares and has received no central relief despite three memoranda, Deputy Chief Minister G Parameshwara told the Assembly.",
+            "He called it the state’s worst drought in a century; 226 of 240 taluks were declared drought-affected and parts of North Karnataka reported heavy Rabi crop losses, The Indian Express reported."
           ],
-          "moreUrl": "https://www.newindianexpress.com/states/bihar/2026/Dec/08/nine-killed-including-six-children-as-boat-capsizes-in-bihars-sone-river"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-crop-loss-62000-crore-drought-relief-centre-10998776/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/09/g-parameshwara-1.jpg?w=1024",
+            "alt": "Karnataka Deputy Chief Minister G Parameshwara, who told the Assembly that the state had received no central drought relief.",
+            "caption": "Parameshwara cited crop losses across nearly 58 lakh hectares. File photo: The Indian Express."
+          }
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "TELANGANA • NIPAH ALERT",
-          "headline": "NIPAH CONCERNS PROMPT WEEK-LONG TODDY BAN IN TWO DISTRICTS",
+          "source": "The Indian Express",
+          "kicker": "KARNATAKA • STATE ECONOMY",
+          "headline": "KARNATAKA’S GSDP GREW 8.1%; GST REVENUE ROSE 17% IN HALF-YEAR",
           "paragraphs": [
-            "Telangana authorities raised alerts in Jagtial and Karimnagar after suspected Nipah infections and deaths; officials ordered quarantine preparations and a temporary ban on toddy, The New Indian Express reported.",
-            "The week-long order covers collection, transport, sale and consumption. Authorities described the cases as suspected and said health teams were preparing isolation facilities and monitoring contacts."
+            "Karnataka’s real gross state domestic product grew 8.1% in 2025–26, and state GST collections rose 17% year-on-year in the first half of 2026–27, a mid-year review tabled in the Assembly showed.",
+            "At current prices, GSDP reached Rs 32.81 lakh crore and the state accounted for 9.2% of India’s GDP. Mineral-rights tax collections remained at zero against a Rs 3,000-crore budget estimate, The Indian Express reported."
           ],
-          "moreUrl": "https://www.newindianexpress.com/amp/story/states/telangana/2026/Dec/08/nipah-virus-scare-telangana-on-high-alert-quarantine-wards-set-up-in-jagtial-karimnagar-districts"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-economy-growth-gsdp-revenue-gst-collections-2026-10998774/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "SUPREME COURT • ELECTION COMMISSION",
-          "headline": "SC SETS JANUARY HEARING ON LAW FOR APPOINTING ELECTION COMMISSIONERS",
+          "source": "The Indian Express",
+          "kicker": "KARNATAKA • RELIGION & PUBLIC SPACE",
+          "headline": "KARNATAKA TABLES BILLS TO REPEAL ANTI-CONVERSION LAW, REGULATE PUBLIC GATHERINGS",
           "paragraphs": [
-            "The Supreme Court rejected applications seeking recall of its order referring petitions on the 2023 Election Commissioners appointment law to a five-judge bench, Hindustan Times reported.",
-            "The court agreed to begin day-to-day hearings on January 19. The challenge concerns the law that replaced the Chief Justice of India on the selection panel with a Union minister."
+            "The state government tabled bills to repeal Karnataka’s 2022 anti-conversion law and introduce a permit system for activities involving more than 20 people on public property.",
+            "The proposed rules would require written approval for meetings, processions and other gatherings. The repeal bill says the earlier law restricted voluntary religious choices, The Indian Express reported."
           ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/sc-rejects-challenge-to-constitution-of-larger-bench-to-examine-validity-of-cec-ec-appointment-law-101796725155516.html"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-bills-2026-anti-conversion-law-public-place-rules-10998645/lite/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/12/Karnataka-Vidhan-Soudha-file.webp?w=640",
+            "alt": "Karnataka’s Vidhana Soudha, where legislators considered bills on religious conversion and use of public spaces.",
+            "caption": "The bills were tabled during the winter session in Belagavi. File photo: The Indian Express."
+          }
         }
       ]
     },
     {
-      "separator": "— INDIA • BORROWERS, DIPLOMACY & WEATHER —",
+      "separator": "— INDIA • CYCLONE, MARITIME INVESTMENT & DIPLOMACY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India banking, international energy and weather news",
+      "ariaLabel": "India cyclone, port development and foreign affairs news",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
           "source": "The Indian Express",
-          "kicker": "BANKING • LOAN DISCLOSURES",
-          "headline": "RBI PROPOSES CLEARER DISCLOSURE OF INTEREST RATES ON BANK LOANS",
+          "kicker": "SUPREME COURT • RESERVATION",
+          "headline": "SC SAYS 10% EWS QUOTA MUST COME FROM UNRESERVED 50% POOL",
           "paragraphs": [
-            "The Reserve Bank of India proposed draft rules requiring banks to clearly communicate the applicable interest rate to borrowers, including for fixed-rate loans.",
-            "The proposal is part of draft amendments to responsible-business-conduct directions. The RBI invited comments from banks, customers and other stakeholders through December 29."
+            "The Supreme Court reiterated that the 10% reservation for Economically Weaker Sections must be carved out of the 50% unreserved or general category, and not added to existing quotas.",
+            "The bench set aside a Patna High Court judgment and sent the case back for fresh review, saying communities already covered by SC, ST and OBC reservations cannot claim an additional EWS quota."
           ],
-          "moreUrl": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "India Meteorological Department",
-          "kicker": "WEATHER • INDIAN OCEAN SYSTEM",
-          "headline": "DEEP DEPRESSION MAY INTENSIFY INTO CYCLONIC STORM, IMD SAYS",
-          "paragraphs": [
-            "A deep depression over the East Equatorial Indian Ocean and southwest Bay of Bengal was forecast to intensify into a cyclonic storm on December 9, the India Meteorological Department said Tuesday.",
-            "The system was moving west-southwest, hundreds of kilometres southeast of India and Sri Lanka. The IMD warned of squally to gale-force winds over surrounding seas; coastal residents should follow fresh bulletins."
-          ],
-          "moreUrl": "https://internal.imd.gov.in/press_release/20261208_pr_5558.pdf#page=1"
+          "moreUrl": "https://indianexpress.com/article/legal-news/supreme-court-10-ews-quota-general-category-10998966/",
+          "image": {
+            "src": "https://images.indianexpress.com/2026/12/supreme-court.jpg?w=1024",
+            "alt": "The Supreme Court of India building.",
+            "caption": "The Court clarified how the 10% EWS quota is to be counted. File photo: The Indian Express."
+          }
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "Press Information Bureau",
-          "kicker": "INDIA–CANADA • ENERGY",
-          "headline": "INDIA AND CANADA RESTART MINISTERIAL ENERGY DIALOGUE",
+          "kicker": "INDIA • PORTS & INFRASTRUCTURE",
+          "headline": "CABINET CLEARS ₹8,873-CRORE SAGARMALA 2.0 PROGRAMME",
           "paragraphs": [
-            "India’s Petroleum and Natural Gas Minister Hardeep Singh Puri and Canada’s energy minister co-chaired the first meeting of the renewed Ministerial Energy Dialogue, the government said Monday.",
-            "The ministers reaffirmed energy cooperation as a pillar of the bilateral partnership and discussed how Canada’s resources could complement India’s growing energy needs, according to the ministry."
+            "The Union Cabinet approved Sagarmala 2.0, a ten-year programme with an outlay of Rs 8,872.85 crore for port-led development, island infrastructure and coastal shipping.",
+            "The scheme will support state and port projects, add capacity and improve road and rail connections. It is scheduled to run from FY 2026–27 through FY 2035–36, the government said."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346741&lang=1&reg=48"
+          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347430&lang=1&reg=1"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Indian Express",
+          "kicker": "INDIA • FOREIGN AFFAIRS",
+          "headline": "DEPUTY NSA PAVAN KAPOOR TO SUCCEED VIKRAM MISRI AS FOREIGN SECRETARY",
+          "paragraphs": [
+            "The government appointed Deputy National Security Adviser Pavan Kapoor as India’s next Foreign Secretary, with the 1990-batch diplomat due to take charge on December 30.",
+            "Kapoor will serve first as an Officer on Special Duty in the Ministry of External Affairs. The government also extended his service through December 2028, The Indian Express reported."
+          ],
+          "moreUrl": "https://indianexpress.com/article/india/deputy-nsa-pavan-kapoor-next-foreign-secretary-10998906/",
+          "image": {
+            "alt": "Indian diplomat Pavan Kapoor, who is set to become Foreign Secretary.",
+            "src": "https://images.indianexpress.com/2026/12/pavan-kapoor.jpg?w=1024",
+            "caption": "Kapoor will succeed Vikram Misri as Foreign Secretary on December 30. File photo: The Indian Express."
+          }
         }
       ]
     },
     {
-      "separator": "— SPORT • CHESS, SHOOTING & FOOTBALL —",
+      "separator": "— SPORT • BADMINTON, SHOOTING & YOUTH GAMES —",
       "className": "news-section sports-section",
-      "ariaLabel": "Indian chess, shooting and football achievements",
+      "ariaLabel": "Indian badminton, shooting and youth sports news",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "International Chess Federation",
-          "kicker": "CHESS • WORLD CHAMPIONSHIP",
-          "headline": "SINDAROV BEATS GUKESH IN GAME 12, MOVES WITHIN A DRAW OF TITLE",
+          "source": "India Today",
+          "kicker": "BADMINTON • BWF WORLD TOUR FINALS",
+          "headline": "LAKSHYA SEN STUNS WORLD NO. 1; PV SINDHU LOSES OPENING MATCH",
           "paragraphs": [
-            "Javokhir Sindarov defeated defending champion D Gukesh in 33 moves in Game 12 of the World Chess Championship, the International Chess Federation reported.",
-            "The challenger leads 7–5 and is half a point from the title. Gukesh must win one of the final two games to keep his defence alive."
+            "Lakshya Sen opened his BWF World Tour Finals campaign with a 21–10, 21–12 win over world No. 1 Kunlavut Vitidsarn in Hangzhou.",
+            "PV Sindhu lost 19–21, 18–21 to Chen Yufei in her opening group match. The top two players from each group advance to the semifinals, India Today reported."
           ],
-          "moreUrl": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
+          "moreUrl": "https://www.indiatoday.in/sports/badminton/story/bwf-world-tour-finals-lakshya-sen-beats-kunlavut-pv-sindhu-loses-chen-yufei-3057641-2026-12-09",
+          "image": {
+            "caption": "Sen began the Finals with a straight-games win over world No. 1 Kunlavut Vitidsarn. Photo: PTI/India Today.",
+            "src": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/lakshya-sen-091817624-16x9_0.sfczowdoswq7hl7xbfbneihpqsovsvyqe8tfmomguea?VersionId=23opFDT7RMud6amdDFdphQKsMp8ibCom&size=690%3A388",
+            "alt": "Indian badminton player Lakshya Sen competing at the BWF World Tour Finals."
+          }
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "SHOOTING • ISSF WORLD CUP FINAL",
-          "headline": "SIMRANPREET BRAR TAKES SILVER IN WOMEN’S 25M PISTOL",
+          "source": "International Shooting Sport Federation",
+          "kicker": "SHOOTING • ISSF AWARDS",
+          "headline": "ESHA SINGH WINS ISSF WOMEN’S PISTOL ATHLETE OF THE YEAR AND PEOPLE’S CHOICE",
           "paragraphs": [
-            "India’s Simranpreet Kaur Brar won silver in the women’s 25-metre pistol at the ISSF World Cup Final in Rome, The Indian Express reported.",
-            "She finished second in the season-ending final after beating several leading rivals in the elimination rounds. It was her second consecutive medal at the World Cup Final."
+            "India’s Esha Singh received the ISSF Athlete of the Year award in the women’s pistol category and the People’s Choice Women title at the federation’s annual ceremony in Rome.",
+            "The 21-year-old’s 2026 season included multiple international gold medals and a world-record performance, the ISSF said."
           ],
-          "moreUrl": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/"
+          "moreUrl": "https://www.issf-sports.org/news/5383",
+          "image": {
+            "caption": "Singh received both the women’s pistol athlete award and the women’s People’s Choice award. Photo: ISSF.",
+            "src": "https://backoffice.issf-sports.org/media/images/articles/2026/5383/hlimg_83aa1dbe.jpg",
+            "alt": "India’s Esha Singh at the ISSF Athlete of the Year awards ceremony."
+          }
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "All India Football Federation",
-          "kicker": "FOOTBALL • AFC AWARDS",
-          "headline": "INDIA’S NIVETHA RAMADOSS NAMED AFC WOMEN’S YOUTH COACH OF THE YEAR",
+          "source": "Press Information Bureau",
+          "kicker": "YOUTH SPORT • KHELO INDIA",
+          "headline": "5,914 ATHLETES TO COMPETE IN KHELO INDIA YOUTH GAMES ACROSS TELANGANA",
           "paragraphs": [
-            "Indian coach Nivetha Ramadoss received the Asian Football Confederation’s Youth Coach of the Year award in the women’s category at its 2026 Special Awards.",
-            "The awards were presented during the AFC Women’s Football Conference in Kuala Lumpur on December 8, the All India Football Federation said."
+            "The eighth Khelo India Youth Games are set to open in Hyderabad on December 11, with about 5,914 athletes competing across 29 sports in six Telangana cities.",
+            "Softball will make its debut as a competitive event, while sailing and the Telangana martial art Karra Samu are demonstration sports, the Ministry of Youth Affairs and Sports said."
           ],
-          "moreUrl": "https://www.the-aiff.com/index.php/article/nivetha-ramadoss-named-afc-womens-youth-coach-of-the-year"
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347383&lang=2&reg=48",
+          "image": {
+            "alt": "Image accompanying the Ministry of Youth Affairs and Sports announcement for Khelo India Youth Games 2026.",
+            "src": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261209143830_eadf92.jpg",
+            "caption": "The 2026 Youth Games will run December 11–22 across six host cities in Telangana. Image: PIB."
+          }
         }
       ]
     }
