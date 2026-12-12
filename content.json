@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 14–29°C. No weather warning in force.",
+    "weatherSummary": "Fog or mist early. Bengaluru: 15–28°C. No weather warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, FRIDAY, DECEMBER 11, 2026",
+    "dateline": "BENGALURU, SATURDAY, DECEMBER 12, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,203 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast for Bengaluru. Temperatures: 14–29°C; no weather warning is in force.",
+    "text": "Fog or mist is forecast in Bengaluru during early hours. Temperatures: 15–28°C; no weather warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
     "source": "The Indian Express",
-    "kicker": "BENGALURU • CYBERCRIME & BANK FRAUD",
-    "headline": "610 SUSPECTED ATM AND CHEQUE FRAUD CASES FLAGGED IN BENGALURU CENTRAL",
-    "deck": "Police have opened two cases after cybercrime portal data identified a concentration of cash-out activity across central Bengaluru this year.",
+    "kicker": "BENGALURU • WATER, SEWAGE & AUDIT",
+    "headline": "₹7,296-CRORE BENGALURU WATER PROJECT MISSES CORE GOALS, CAG FINDS",
+    "deck": "Untreated sewage still reaches drains and lakes, while none of 14 planned treatment plants was commissioned by the audit cut-off, the national auditor reported.",
     "paragraphs": [
-      "National Cybercrime Reporting Portal data flagged 610 suspected cases involving ATM and cheque withdrawals in Bengaluru Central between January 1 and December 8, The Indian Express reported Thursday. Police registered two cases against unidentified people after a state cyber command review.",
-      "The cases include 540 ATM withdrawals and 70 cheque withdrawals across areas including Viveknagar, Ashok Nagar and Cubbon Park. Investigators are mapping hotspots and tracing the money trail; the figures are suspected cases, not confirmed convictions."
+      "A Comptroller and Auditor General report found that a Rs 7,296-crore water and sewerage project for 110 villages merged with Bengaluru failed to meet core goals. Untreated sewage continued entering stormwater drains and urban lakes, The Indian Express reported Friday.",
+      "The project had planned 14 sewage treatment plants and eight intermediate pumping stations; none was commissioned by December 2025, and only 199.48 km of mains had been laid. The audit said delays and incomplete sites undermined service delivery."
     ],
-    "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-cyber-fraud-610-atm-cheque-withdrawal-cases-10999839/"
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-sewage-water-project-lakes-cag-report-110-villages-11001534/lite/"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "Hindustan Times / PTI",
-    "kicker": "KARNATAKA • HUMAN–ELEPHANT CONFLICT",
-    "headline": "KARNATAKA TO BEGIN WORK ON ELEPHANT SANCTUARY WITHIN TWO MONTHS",
-    "subhead": "The plan follows years of fatal encounters in Hassan district as the state weighs relocation, corridors and compensation.",
+    "source": "Moneycontrol",
+    "kicker": "BENGALURU • AIR TRAVEL & FOG",
+    "headline": "DENSE FOG DELAYS 66 FLIGHTS AT BENGALURU AIRPORT; ONE DIVERTED",
+    "subhead": "Low visibility disrupted Kempegowda International Airport for a second consecutive day, affecting passengers across the network.",
     "paragraphs": [
-      "Karnataka plans to begin work on an elephant sanctuary in one or two months, Home Minister Priyank Kharge told the Assembly on Thursday. One or two locations have been identified, with assessments pending, PTI reported.",
-      "Kharge said elephant-related conflict in Belur has killed 15 people in eight years, including four this year, and caused 716 incidents statewide over six years. The government is also studying elephant corridors and compensation changes."
+      "Dense fog delayed 66 flights at Kempegowda International Airport on Friday and led to one diversion, Moneycontrol reported. Two of the delayed flights were arrivals.",
+      "The disruption followed delays and cancellations the previous day. Air India Express activated its winter fog preparedness plan as airport and airline teams managed reduced visibility."
     ],
-    "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/work-on-elephant-sanctuary-to-begin-in-1-2-months-karnataka-minister-priyank-kharge-101796897820499.html"
+    "moreUrl": "https://www.moneycontrol.com/news/india/fog-delays-66-flights-at-bengaluru-airport-one-diverted-for-second-consecutive-day-14101784.html"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • ELECTIONS, TREES & CIVIC RULES —",
+      "separator": "— BENGALURU • WATER, LAKES & INVESTMENT —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru civic election timeline, flyover tree felling and association rules",
+      "ariaLabel": "Bengaluru water supply, lake restoration and semiconductor investment",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "LiveLaw",
-          "kicker": "BENGALURU • CIVIC ELECTIONS",
-          "headline": "SUPREME COURT ASKS EC TO SHARE REVISED VOTER ROLLS FOR BENGALURU POLLS",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • WATER SECURITY",
+          "headline": "KARNATAKA SAYS BENGALURU HAS WATER RESERVES THROUGH JUNE",
           "paragraphs": [
-            "The Supreme Court urged the Election Commission of India to supply Karnataka’s State Election Commission with revised electoral rolls prepared after the state’s voter-list revision, LiveLaw reported Thursday.",
-            "The SEC has sought more time to hold elections to Bengaluru’s five municipal corporations, saying it needs three months after receiving the updated lists. The Court asked the ECI to provide its position."
+            "Karnataka said Bengaluru has enough water to meet demand through June, despite a 35% rainfall deficit, The Indian Express reported Friday. The city receives roughly 2,100–2,632 million litres a day, with demand drawing on reservoirs and Cauvery supply.",
+            "The state has declared drought in 226 of 240 taluks, making conservation and reliable urban supply a continuing concern."
           ],
-          "moreUrl": "https://www.livelaw.in/top-stories/supreme-court-bengaluru-municipal-corporation-elections-karnataka-sec-plea-to-extend-time-eci-asked-to-supply-post-sir-electoral-list-561966"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-water-supply-reserves-karnataka-drought-11000803/"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • TREES & TRANSPORT",
-          "headline": "FLYOVER TREE-FELLING ESTIMATES VARY FROM 75 TO 2,000, RAISING QUESTIONS",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • LAKES & RESTORATION",
+          "headline": "DESILTING BEGINS ON REMAINING 70 ACRES OF BELLANDUR LAKE",
           "paragraphs": [
-            "Figures for trees that may be felled for a contentious Bengaluru flyover range from 75 to 2,000 across the project report, conceptual plan and environmental clearance application, The Indian Express reported.",
-            "The discrepancies have prompted fresh scrutiny of the proposal and its environmental impact. The project’s published documents give sharply different counts."
+            "The Bengaluru Development Authority has begun desilting the remaining 70.2 acres of Bellandur lake, while deweeding is under way at Varthur lake, The Times of India reported Friday.",
+            "Residents and lake activists called for sewage interception, scientific disposal of silt and public progress reporting as restoration continues."
           ],
-          "moreUrl": "https://indianexpress.com/section/cities/cities/bangalore/"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bangalore-development-authority-begins-desilting-70-acres-of-bellandur-lake-deweeding-underway-at-varthur/amp_articleshow/136632975.cms"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "KARNATAKA • ASSOCIATIONS & REGULATION",
-          "headline": "KARNATAKA TABLES BILL TO REQUIRE REGISTRATION OF LARGE ASSOCIATIONS",
+          "source": "NDTV Profit",
+          "kicker": "BENGALURU • SEMICONDUCTORS & INVESTMENT",
+          "headline": "LAM RESEARCH SEEKS ₹1,607 CRORE BACK AFTER SCRAPPING LAND DEAL",
           "paragraphs": [
-            "The Karnataka government tabled a bill that would make registration mandatory for large associations that currently operate without formal registration, Hindustan Times reported Thursday.",
-            "The proposal was introduced during the Assembly’s winter session. The bill places new compliance requirements on organisations that meet the specified size threshold."
+            "US chip-equipment maker Lam Research has ended land agreements tied to its planned Bengaluru campus and is seeking Rs 1,607 crore back from an Embassy Group subsidiary, NDTV Profit reported.",
+            "The proposed project had been linked to a planned investment of about Rs 7,454 crore, making the dispute a setback for the city’s semiconductor ambitions."
           ],
-          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news"
+          "moreUrl": "https://www.ndtvprofit.com/business/bengaluru-semiconductor-project-stalled-lam-research-scraps-land-deal-wants-rs-1-607-crore-back-12443703?pfrom=home-business_topstories"
         }
       ]
     },
     {
-      "separator": "— INDIA • CYBER SAFETY, EXAMS & REPRESENTATION —",
+      "separator": "— KARNATAKA • CATTLE LAW, ECONOMY & RESEARCH —",
       "className": "news-section foreign-section",
-      "ariaLabel": "National cyber fraud, examination safeguards and the delimitation debate",
+      "ariaLabel": "Karnataka cattle law, Bengaluru investment and health policy research",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • HERITAGE & AUCTION",
-          "headline": "TAJ MAHAL MARBLE PANEL TAKEN IN 1816 SELLS FOR ₹1.23 CRORE IN UK",
+          "source": "Hindustan Times",
+          "kicker": "KARNATAKA • CATTLE PROTECTION BILL",
+          "headline": "KARNATAKA PASSES NEW CATTLE BILL, RETAINS SLAUGHTER BAN AND PENALISES VIGILANTISM",
           "paragraphs": [
-            "A floral inlaid marble panel taken from the Taj Mahal in 1816 sold for £101,850, about Rs 1.23 crore, at a UK auction this week—more than three times its estimate, The Indian Express reported Friday.",
-            "The East India Company officer who removed it had been responsible for repairs at Agra. The sale has renewed debate over colonial-era removal of Indian heritage; the buyer has not been identified."
+            "The Karnataka legislature passed a new cattle protection bill that retains the slaughter ban, raises penalties and makes vigilante enforcement punishable, Hindustan Times reported Friday.",
+            "The 2026 law replaces the 2020 statute and was passed amid Opposition protests."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/taj-mahal-marble-panel-picked-up-1816-rs-1-23-crore-uk-sale-11000415/"
+          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/karnataka-passes-new-cattle-protection-bill-retains-slaughter-ban-makes-vigilantism-punishable-101796976718607.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • DELIMITATION & FEDERALISM",
-          "headline": "KERALA ASSEMBLY REJECTS CENTRE’S DELIMITATION BILL",
+          "source": "The New Indian Express",
+          "kicker": "KARNATAKA • LEGISLATURE",
+          "headline": "BELAGAVI SESSION ENDS WITH 21 OF 23 BILLS PASSED",
           "paragraphs": [
-            "Kerala became the first state to reject the Centre’s delimitation Bill after its Assembly passed a resolution against the proposal on Thursday, The Indian Express reported.",
-            "Congress and Left parties backed the resolution. The move adds to a national debate over how future constituency boundaries could affect states’ representation in Parliament."
+            "Karnataka’s eight-day Belagavi legislature session was adjourned sine die after 21 of 23 bills were passed, The New Indian Express reported Friday.",
+            "The session included contentious measures and drew debate over time spent on North Karnataka development and other regional concerns."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/"
+          "moreUrl": "https://www.theweek.in/wire-updates/national/2026/12/11/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-eight-day-belagavi-session.amp.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Economic Times",
-          "kicker": "MAHARASHTRA • EXAMS & RECRUITMENT",
-          "headline": "MAHARASHTRA PASSES TOUGHER PENALTIES FOR COMPETITIVE EXAM PAPER LEAKS",
+          "source": "The New Indian Express",
+          "kicker": "KARNATAKA • LEGISLATURE",
+          "headline": "BELAGAVI SESSION ENDS WITH 21 OF 23 BILLS PASSED",
           "paragraphs": [
-            "The Maharashtra Assembly unanimously passed amendments proposing tougher penalties for competitive-exam leaks and malpractice, including up to 10 years in prison and fines of as much as Rs 10 crore, The Economic Times reported.",
-            "The changes also aim to speed up investigations and trials. The law is intended to protect candidates from organised cheating in recruitment and entrance examinations."
+            "Karnataka’s eight-day Belagavi legislature session was adjourned sine die after 21 of 23 bills were passed, The New Indian Express reported Friday.",
+            "The session included contentious measures and drew debate over time spent on North Karnataka development and other regional concerns."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/india/maharashtra-gets-tough-on-paper-leaks-assembly-passes-bill-promising-stricter-punishment-faster-trials-for-those-cheating-students-job-aspirants/articleshow/136625116.cms"
+          "moreUrl": "https://www.theweek.in/wire-updates/national/2026/12/11/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-eight-day-belagavi-session.amp.html"
         }
       ]
     },
     {
-      "separator": "— INDIA • TRADE, AVIATION & ENVIRONMENT —",
+      "separator": "— INDIA • DIPLOMACY, ELECTIONS & LIVELIHOODS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India United States trade talks, Air India fleet milestone and climate research",
+      "ariaLabel": "India Canada trade talks, postal ballots for displaced voters and women livelihood support",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA–US • TRADE & DIPLOMACY",
-          "headline": "RUBIO SAYS INDIA–US TRADE DEAL IS CLOSE, BUT NOT FOR MIAMI G20",
+          "source": "The Associated Press",
+          "kicker": "INDIA–CANADA • DIPLOMACY & TRADE",
+          "headline": "MODI ARRIVES IN CANADA AS BOTH COUNTRIES SEEK TO CLOSE TRADE TALKS",
           "paragraphs": [
-            "US Secretary of State Marco Rubio said Washington and New Delhi were very close to a trade deal, but it would not be signed at the Miami G20 summit, The Indian Express reported Thursday.",
-            "Rubio described bilateral ties as positive over the past year and said the two countries had re-engaged in the Quad with Australia and Japan."
+            "Prime Minister Narendra Modi arrived in Toronto ahead of a Saturday meeting with Canadian Prime Minister Mark Carney, where the two sides are expected to announce that negotiations on a trade agreement have concluded, The Associated Press reported Friday.",
+            "The visit follows two years of diplomatic expulsions and comes as the governments also discuss security concerns and rebuilding ties."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "Hindustan Times",
-          "kicker": "AVIATION • FLEET EXPANSION",
-          "headline": "AIR INDIA TO RECEIVE SECOND A350-1000 NEXT WEEK",
-          "paragraphs": [
-            "Air India expects to receive its second Airbus A350-1000 next week, days after its first aircraft of the type arrived in Delhi, Hindustan Times reported.",
-            "The long-range aircraft is part of the airline’s widebody fleet renewal as it expands premium international capacity."
-          ],
-          "moreUrl": "https://www.hindustantimes.com/india-news/air-india-to-receive-second-a350-1000-next-week-101796865042630.html"
+          "moreUrl": "https://apnews.com/article/04764c626bb9d83a1aa1f2711492f429"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "The Indian Express",
-          "kicker": "SCIENCE • CYCLONE FORECASTING",
-          "headline": "IIT MADRAS TEAM DEVELOPS WAY TO SPOT ARABIAN SEA LOWS BEFORE THEY STRENGTHEN",
+          "kicker": "MANIPUR • ELECTIONS & DISPLACED VOTERS",
+          "headline": "DISPLACED MANIPUR RESIDENTS TO GET POSTAL BALLOT OPTION, CEC SAYS",
           "paragraphs": [
-            "IIT Madras scientists say a new method can track low-pressure systems in the Arabian Sea before they intensify into cyclones, The Indian Express reported Thursday.",
-            "Earlier detection could give coastal authorities additional time to prepare before a system officially develops into a cyclone, researchers said."
+            "Chief Election Commissioner Gyanesh Kumar said internally displaced people in Manipur will be able to vote by postal ballot in the upcoming Assembly election, The Indian Express reported Friday.",
+            "The option is intended to help eligible voters cast ballots while displaced from their home constituencies."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/"
+          "moreUrl": "https://indianexpress.com/article/india/india-breaking-news-updates-december-11-2026-breaking-news-delhi-mumbai-kolkata-bengaluru-ahmedabad-rahul-gandhi-mathura-rally-up-campaign11000734-11000734/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Indian Express",
+          "kicker": "UTTAR PRADESH • WOMEN & LIVELIHOODS",
+          "headline": "UP ANNOUNCES START-UP SUPPORT AND LOANS FOR WOMEN ENTREPRENEURS",
+          "paragraphs": [
+            "Uttar Pradesh Chief Minister Yogi Adityanath announced initial support of Rs 10,000 and loans of Rs 5–10 lakh for women under a self-employment programme, The Indian Express reported Friday.",
+            "The announcement was framed as an expansion of livelihood and enterprise opportunities for women across the state."
+          ],
+          "moreUrl": "https://indianexpress.com/article/india/india-breaking-news-updates-december-11-2026-breaking-news-delhi-mumbai-kolkata-bengaluru-ahmedabad-rahul-gandhi-mathura-rally-up-campaign11000734-11000734/"
         }
       ]
     },
     {
-      "separator": "— SPORT • WOMEN’S CRICKET & WORLD CHESS —",
+      "separator": "— SPORT • YOUTH HOCKEY, BASKETBALL & UNIVERSITY GAMES —",
       "className": "news-section sports-section",
-      "ariaLabel": "India women’s Test cricket and world chess championship updates",
+      "ariaLabel": "Indian youth hockey teams, basketball champions and Khelo India games",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "International Cricket Council",
-          "kicker": "CRICKET • INDIA WOMEN IN SOUTH AFRICA",
-          "headline": "HARMANPREET’S MAIDEN TEST CENTURY PUTS INDIA IN CONTROL AT GQEBERHA",
+          "source": "International Hockey Federation",
+          "kicker": "HOCKEY • YOUTH WORLD CUP FINALS",
+          "headline": "INDIA’S YOUTH MEN AND WOMEN BOTH REACH INAUGURAL HOCKEY5S WORLD CUP FINALS",
           "paragraphs": [
-            "India reached 388 for six and a 112-run lead over South Africa at stumps on Day 2 of the one-off Test after captain Harmanpreet Kaur made her maiden Test hundred, the ICC reported.",
-            "Smriti Mandhana scored 95 and Richa Ghosh made 88, giving India a strong position heading into the third day on Friday."
+            "India’s youth women beat China in a shootout after a 4–4 semifinal, while the men defeated Austria 6–2 to send both national teams into the inaugural FIH Youth Hockey5s World Cup finals, the federation reported Friday.",
+            "The women will face Ukraine and the men will play South Africa in Saturday’s title matches in Cairo."
           ],
-          "moreUrl": "https://www.icc-cricket.com/news/india-significantly-ahead-after-batting-brilliance-in-gqeberha"
+          "moreUrl": "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/india-ukraine-and-south-africa-book-places-in-youth-hockey5s-world-cup-finals"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "India Today",
-          "kicker": "CHESS • WORLD CHAMPIONSHIP",
-          "headline": "SINDAROV WINS WORLD CHESS TITLE AFTER GAME 13 DRAW WITH GUKESH",
+          "source": "Akashvani",
+          "kicker": "BASKETBALL • SABA CHAMPIONSHIP",
+          "headline": "INDIA CLAIMS 10TH SABA MEN’S BASKETBALL TITLE WITH UNBEATEN RUN",
           "paragraphs": [
-            "Javokhir Sindarov became the youngest undisputed world chess champion after drawing Game 13 with defending champion D Gukesh, finishing the match 7.5–5.5, India Today reported at 12:55 a.m. Friday.",
-            "The result ended Gukesh’s title defence with one scheduled game still unused. Sindarov, 20, secured the half-point he needed in Geneva to claim the crown."
+            "India won the 10th South Asian Basketball Association Championship after beating Bhutan 121–64 in the final, completing a clean sweep of all four matches, Akashvani reported Friday."
           ],
-          "moreUrl": "https://www.indiatoday.in/amp/sports/other-sports/story/sindarov-dethrones-gukesh-crowned-new-chess-world-champion-game-13-draw-3058798-2026-12-11"
+          "moreUrl": "https://newsonair.gov.in/category/sports/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
           "source": "The Indian Express",
-          "kicker": "WRESTLING • FEDERATION DISCIPLINE",
-          "headline": "WFI SUSPENDS VINESH PHOGAT FOR SIX MONTHS; WRESTLER CHALLENGES ORDER",
+          "kicker": "SPORT • KHELO INDIA UNIVERSITY GAMES",
+          "headline": "KHELO INDIA UNIVERSITY GAMES OPEN IN RAJASTHAN WITH 5,900-PLUS ATHLETES",
           "paragraphs": [
-            "The Wrestling Federation of India ratified a six-month suspension of Vinesh Phogat, effective December 9, after its disciplinary committee found her response to a show-cause notice unsatisfactory, The Indian Express reported Thursday.",
-            "The two-time world medallist says the federation has no authority to suspend her while the matter is in court. The ban would rule her out of the senior national championships later this month."
+            "The Khelo India University Games opened in Rajasthan with more than 5,900 athletes set to compete across 23 disciplines, The Indian Express reported Friday.",
+            "The multi-sport event brings university teams together for competition through December 20."
           ],
-          "moreUrl": "https://indianexpress.com/article/sports/vinesh-phogat-suspended-by-wfi-for-six-months-10999907/"
+          "moreUrl": "https://indianexpress.com/article/sports/sport-others/khelo-india-university-games-2026-rajasthan-opening-11000782/"
         }
       ]
     }
