@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist early. Bengaluru: 14–30°C. No warning in force.",
+    "weatherSummary": "Fog or mist early. Bengaluru: 15–30°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, SUNDAY, DECEMBER 13, 2026",
+    "dateline": "BENGALURU, MONDAY, DECEMBER 14, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Fog or mist is forecast in Bengaluru during early morning. Temperatures: 14–30°C; no warning is in force.",
+    "text": "Fog or mist is forecast in Bengaluru during early morning. Temperatures: 15–30°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "PTI / ThePrint",
-    "kicker": "KARNATAKA • ROAD SAFETY & TRAGEDY",
-    "headline": "FOUR BENGALURU DENTAL STUDENTS KILLED IN CAR–BUS CRASH NEAR KUNIGAL",
-    "deck": "The car crossed the divider and hit an oncoming KSRTC bus on National Highway 75; a fifth student was critically injured, police said.",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • INDUSTRY & LIVELIHOODS",
+    "headline": "12,000 PEENYA UNITS WARN OF SHUTDOWN FROM JANUARY OVER CIVIC FAILURES",
+    "deck": "One of Asia’s largest industrial areas says poor roads, unreliable utilities and waste-management problems threaten a halt to operations unless the state acts.",
     "paragraphs": [
-      "Four second-year dental students from Bengaluru were killed and a fifth critically injured when their car collided head-on with a KSRTC bus near Siddapura in Tumakuru district, PTI reported Saturday. The crash occurred on National Highway 75 around 8:30 pm Friday.",
-      "Police said the car struck a road divider and entered the opposite lane. The students were travelling towards Yediyur; investigators are examining the circumstances of the crash."
+      "More than 12,000 units in Bengaluru’s Peenya Industrial Area warned they may suspend operations indefinitely from January 1 unless long-running civic problems are addressed, The Times of India reported Sunday.",
+      "The Peenya Industries Association cited pothole-ridden roads, erratic power and water, poor waste collection and taxes without matching infrastructure improvements. A shutdown could affect workers and supply chains across the manufacturing hub."
     ],
-    "moreUrl": "https://theprint.in/india/four-dental-students-killed-one-critically-injured-as-car-collides-with-ksrtc-bus/3124606/"
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/civic-neglect-12k-peenya-units-threaten-indefinite-shutdown-from-jan-1/amp_articleshow/136683668.cms"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "BENGALURU • PUBLIC SAFETY",
-    "headline": "KNIFE AND ROD ATTACK IN MAHADEVAPURA LEAVES THREE HURT, INCLUDING CHILD",
-    "subhead": "A software professional was taken into custody after an alleged street attack near RHP Colony Ganapati Temple, police said.",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • CRIME & INVESTIGATION",
+    "headline": "MAKE-UP ARTIST FOUND MURDERED IN KONANAKUNTE; FRIEND ARRESTED",
+    "subhead": "Police say the woman’s daughter found her at home Saturday night; a man known to her for years has been arrested on suspicion of murder.",
     "paragraphs": [
-      "A 34-year-old software professional was detained after allegedly attacking three people, including a four-year-old boy, with kitchen knives and a metal rod in east Bengaluru on Friday, The Indian Express reported Saturday.",
-      "The injured were stable, police said. Investigators were checking the suspect’s background and possible medical or substance-related factors; no motive had been established."
+      "A 37-year-old man was arrested after make-up artist Jhansi was found dead at her home in Suprajanagar, Konanakunte, The Times of India reported early Monday.",
+      "Police said the woman’s daughter found her Saturday night and that the accused had known her for about 18 years. The investigation is continuing; the allegations have not been tested in court."
     ],
-    "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-techie-attacks-three-with-knives-rod-mahadevapura-11002396/lite/"
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/make-up-artist-found-murdered-in-bengaluru-long-time-friend-arrested/articleshow/136707039.cms"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • METRO, ROADS & AIRPORT —",
+      "separator": "— BENGALURU • CITY DESIGN, FOOD & FINANCES —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru Metro ridership, road toll policy and airport drug seizure",
+      "ariaLabel": "Bengaluru public-space designs, food-safety inspection and corporation finances",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
           "source": "The Times of India",
-          "kicker": "BENGALURU • PUBLIC TRANSPORT",
-          "headline": "NAMMA METRO CARRIES 2.2 CRORE RIDERS IN NOVEMBER",
+          "kicker": "BENGALURU • PUBLIC SPACES",
+          "headline": "CITIZEN DESIGN IDEAS INCLUDE INCLUSIVE BUS STOPS AND LAKEFRONT SEATING",
           "paragraphs": [
-            "More than 2.2 crore people travelled on Namma Metro in November, generating Rs 106.1 crore in revenue, BMRCL data showed, The Times of India reported Saturday.",
-            "The network recorded over three crore passenger boardings, averaging more than 10 lakh journeys a day. Its busiest day was November 18, with 8.8 lakh riders."
+            "The Greater Bengaluru Authority is reviewing 10 shortlisted proposals to improve public spaces, including inclusive bus shelters, lakefront seating and digital displays for traffic and transit crowding, The Times of India reported.",
+            "The open call drew 139 entries from 103 contributors. The authority said its technical team will assess feasibility and consider partnerships to develop proposals."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/namma-metro-logs-2-2-crore-ridership-in-november-in-bengaluru-earns-revenue-of-rs-106-crore/amp_articleshow/136664439.cms"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/can-citizens-redesign-public-spaces-greater-bengaluru-authority-reviews-10-shortlisted-design-proposals/articleshow/136686696.cms"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • COMMUTER POLICY",
-          "headline": "TWO-WHEELERS MAY GO TOLL-FREE ON ELECTRONIC CITY FLYOVER",
+          "source": "Deccan Herald / BLR Today",
+          "kicker": "BENGALURU • FOOD SAFETY",
+          "headline": "MORE THAN 3,500 CLOUD KITCHENS REGISTERED; FEWER THAN ONE IN FIVE INSPECTED",
           "paragraphs": [
-            "The National Highways Authority of India plans to exempt two-wheelers from toll on the Bengaluru–Hosur highway when a barrier-free collection system is introduced, with the change likely from April 2027, The Times of India reported Saturday.",
-            "The proposal would change how riders using the Electronic City elevated corridor are charged."
+            "Bengaluru has 3,558 registered cloud kitchens, but food-safety officers inspected 746 over the past three years, Deccan Herald reported Monday.",
+            "The department said it will intensify checks after concerns about stale food, hygiene and packaging. Seven kitchens were fined for violations, according to the report."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/two-wheelers-may-go-toll-free-on-e-city-elevated-corridor-in-bengaluru-from-april/amp_articleshow/136663553.cms"
+          "moreUrl": "https://inblr.today/news/bengaluru-3-500-cloud-kitchens-registered-746-inspected-years"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU AIRPORT • CUSTOMS SEIZURE",
-          "headline": "SIX PASSENGERS HELD AFTER ₹28.7-CRORE HYDROPONIC GANJA SEIZURE",
+          "source": "The Times of India",
+          "kicker": "BENGALURU • CITY CORPORATION",
+          "headline": "WEST CITY CORPORATION SEEKS ₹440 CRORE TO COVER ROUTINE COSTS",
           "paragraphs": [
-            "Customs officers seized 81.47 kg of hydroponic ganja, valued at Rs 28.7 crore, from six passengers arriving from Bangkok at Bengaluru airport, The Indian Express reported Saturday.",
-            "Officials described it as one of the airport’s biggest single-day seizures. The six passengers were arrested under the Narcotic Drugs and Psychotropic Substances Act."
+            "The cash-strapped Bengaluru West City Corporation has sought Rs 440 crore from the state government to meet routine expenses and plans a revenue drive, The Times of India reported.",
+            "The corporation is also targeting property-tax arrears as the new civic body works to fund day-to-day services."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-airport-hydroponic-ganja-bust-six-arrest-thailand-11002864/lite/"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/cash-strapped-bengaluru-west-city-corporation-seeks-rs-440-crore-to-meet-routine-expenses-plans-big-revenue-push/articleshow/136686575.cms"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • WILDLIFE, SCHOOLS & JUSTICE —",
+      "separator": "— KARNATAKA • JOBS, POLICING & PUBLIC RECORDS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka elephant relocation inquiry, historic school upgrades and activist murder case",
+      "ariaLabel": "Karnataka local-job reservation proposal, police vacancies and unidentified persons",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "India Today",
-          "kicker": "KARNATAKA • WILDLIFE & ACCOUNTABILITY",
-          "headline": "KARNATAKA HALTS OPERATION GAJA AFTER ELEPHANT PENCIL KORE DIES DURING RELOCATION",
+          "source": "PTI / ThePrint",
+          "kicker": "KARNATAKA • EMPLOYMENT POLICY",
+          "headline": "KARNATAKA TO FORM PANEL ON PRIVATE-SECTOR JOB RESERVATION FOR LOCALS",
           "paragraphs": [
-            "Karnataka suspended elephant-capture operations and ordered an inquiry after Pencil Kore, a wild elephant captured in Hassan district, died while being moved to Bandipur, India Today reported early Sunday.",
-            "The state forest minister called for a report within three days. The death followed an injury during the relocation, and the investigation will examine how the operation was conducted."
+            "Karnataka will form a committee to study demands for reserving private-sector jobs for Kannadigas, including in IT and biotechnology companies, Chief Minister D K Shivakumar said Sunday, PTI reported.",
+            "The announcement followed a campaign by the Karnataka Rakshana Vedike. The panel will examine the proposal; no reservation policy has been adopted."
           ],
-          "moreUrl": "https://www.indiatoday.in/india/story/25-year-old-elephant-pencil-kore-dies-during-relocation-karnataka-halts-operation-gaja-3060098-2026-12-13"
+          "moreUrl": "https://theprint.in/india/ktaka-to-form-committee-to-study-job-reservation-for-kannadigas-in-pvt-sector-cm-shivakumar/3125611/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "KARNATAKA • PUBLIC EDUCATION",
-          "headline": "353 CENTURY-OLD GOVERNMENT SCHOOLS TO BE UPGRADED AS KARNATAKA PUBLIC SCHOOLS",
+          "source": "Deccan Herald / India Justice Report",
+          "kicker": "BENGALURU • POLICE CAPACITY",
+          "headline": "STUDY FINDS 1,918 POLICE POSTS VACANT ACROSS BENGALURU DIVISIONS",
           "paragraphs": [
-            "Karnataka plans to upgrade 353 century-old government schools into Karnataka Public Schools, The Times of India reported Saturday. The move would bring the number of historic schools covered by flagship schemes to 550.",
-            "The state has 3,139 government schools more than a century old. The proposal follows concerns about deteriorating buildings, falling enrolment and property disputes."
+            "About 17% of sanctioned police posts across Bengaluru’s 11 divisions were vacant at the start of 2026, an India Justice Report analysis based on RTI responses found, Deccan Herald reported Monday.",
+            "The report counted 1,918 vacancies, with Central Division highest at 21.3%, followed by West at 20.7% and Northeast at 18.1%."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-govt-to-upgrade-353-century-old-schools-to-kps/articleshow/136685108.cms"
+          "moreUrl": "https://inblr.today/news/bengaluru-study-reveals-17-vacancy-police-posts-across-11-divisions"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "KARNATAKA • CRIME & POLITICS",
-          "headline": "COURT REJECTS BAIL FOR MLA NAMED IN BIDAR RTI ACTIVIST MURDER CASE",
+          "source": "The Bangalore Media",
+          "kicker": "KARNATAKA • FORENSICS & IDENTIFICATION",
+          "headline": "MORE THAN 6,800 BODIES FOUND IN KARNATAKA REMAIN UNIDENTIFIED",
           "paragraphs": [
-            "A Bengaluru special court rejected anticipatory bail for BJP MLA Prabhu Chavan, named as an accused in the murder of Bidar RTI activist Deepak Patil, The Indian Express reported Saturday.",
-            "The case concerns complaints Patil had filed with state authorities. The court’s order exposes the legislator to arrest as the police investigation continues."
+            "State police data show that more than 6,800 of 8,070 unidentified or unclaimed bodies recovered in Karnataka from January 2024 to November 15, 2026 have not been identified, The Bangalore Media reported Saturday.",
+            "DNA testing helped identify 47 people during the period. Police cited decomposition and the difficulty of obtaining usable profiles as major barriers."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-rti-deepak-patil-murder-mla-prabhu-chavan-bail-11002561/"
+          "moreUrl": "https://thebangaloremedia.com/karnataka-police-data-over-6800-bodies-remain-unidentified-in-state-over-three-years-dna-identifies-just-47-bengaluru-news/"
         }
       ]
     },
     {
-      "separator": "— INDIA • TRADE, DEMOCRACY & DEFENCE —",
+      "separator": "— INDIA • MINE RESCUE, WOMEN’S QUOTA & G20 —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India Canada trade agreement, women’s reservation legislation and indigenous rifle handover",
+      "ariaLabel": "West Bengal coal mine blast, women’s representation laws and G20 summit",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "The Associated Press",
-          "kicker": "INDIA–CANADA • TRADE & DIPLOMACY",
-          "headline": "INDIA AND CANADA CONCLUDE FREE-TRADE TALKS, TARGET TARIFF CUTS ON OVER 95% OF TRADE",
+          "source": "Press Information Bureau / Coal Ministry",
+          "kicker": "WEST BENGAL • MINE BLAST & RESCUE",
+          "headline": "BLAST AT WEST BENGAL COAL MINE; ABOUT 40 WORKERS BELIEVED UNDERGROUND",
           "paragraphs": [
-            "Canada and India concluded negotiations for a free-trade agreement after Prime Minister Mark Carney met Narendra Modi in Ottawa, The Associated Press reported Saturday. The deal would reduce or eliminate tariffs on more than 95% of trade.",
-            "The countries aim to sign the agreement next year and more than double bilateral trade to 70 billion Canadian dollars by 2030, a sharp reset after years of diplomatic tensions."
+            "An explosion at Chinakuri No. 3 Colliery in Kulti, West Bengal, prompted a major rescue operation, the Coal Ministry said early Monday. Preliminary Coal India assessments put the number believed to be underground at about 40.",
+            "The Indian Air Force, NDRF and specialist mine-rescue teams were mobilised. The figure is provisional as authorities establish who remains inside."
           ],
-          "moreUrl": "https://apnews.com/article/0c29d2d0c4c480d482257a476b321ade"
+          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349197&lang=1&reg=3"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "The Indian Express",
           "kicker": "INDIA • WOMEN’S REPRESENTATION & DELIMITATION",
-          "headline": "PRESIDENT ASSENTS TO LAWS LINKING 33% WOMEN’S QUOTA TO DELIMITATION",
+          "headline": "THREE LAWS TAKE EFFECT, SETTING STAGE FOR 33% WOMEN’S QUOTA AND SEAT EXPANSION",
           "paragraphs": [
-            "President Droupadi Murmu assented to three laws that set the stage for a 50% increase in Lok Sabha and state Assembly seats and 33% reservation for women, The Indian Express reported Saturday.",
-            "The measures came into force on December 12 and provide for a nationwide delimitation exercise, with major implications for representation ahead of future elections."
+            "President Droupadi Murmu assented to three laws linking women’s reservation in legislatures to delimitation and providing for a 50% increase in Lok Sabha and state Assembly seats, The Indian Express reported Saturday.",
+            "The Constitution amendment, Delimitation Act and Union Territories law came into force on December 12, beginning a major change to representation and constituency boundaries."
           ],
           "moreUrl": "https://indianexpress.com/article/political-pulse/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/lite/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau",
-          "kicker": "DEFENCE • INDIGENOUS MANUFACTURING",
-          "headline": "FIRST FULLY INDIGENOUS AK-203 ‘SHER’ RIFLE HANDED TO RAJNATH SINGH",
+          "source": "The Associated Press",
+          "kicker": "DIPLOMACY • G20 SUMMIT",
+          "headline": "MODI ARRIVES IN MIAMI FOR G20; BILATERAL WITH TRUMP ON THE AGENDA",
           "paragraphs": [
-            "The first AK-203 assault rifle made with fully indigenous content was handed to Defence Minister Rajnath Singh in Amethi on Saturday, the Press Information Bureau said.",
-            "The Indo-Russian Rifles joint venture manufactures the weapon in Uttar Pradesh. The project involves nearly 100 micro, small and medium enterprises, the ministry said."
+            "Prime Minister Narendra Modi arrived in Miami for the G20 summit, where he is expected to meet US President Donald Trump on Monday, The Associated Press reported. Trump said the two leaders would hold a bilateral meeting.",
+            "US officials have signalled progress in trade talks, though no agreement has been announced. The summit runs December 14–15."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348740&lang=2&reg=48"
+          "moreUrl": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
         }
       ]
     },
     {
-      "separator": "— SPORT • HOCKEY GOLD, BADMINTON & YOUTH GAMES —",
+      "separator": "— SPORT • ODI UPSET, WOMEN’S TEST & YOUTH GAMES —",
       "className": "news-section sports-section",
-      "ariaLabel": "India hockey world titles, Lakshya Sen’s semifinal and Khelo India youth games",
+      "ariaLabel": "Sri Lanka’s ODI win in India, India women’s Test result and Khelo India Youth Games",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "International Hockey Federation",
-          "kicker": "HOCKEY • HISTORIC WORLD CUP DOUBLE",
-          "headline": "INDIA’S YOUTH MEN AND WOMEN WIN INAUGURAL HOCKEY5S WORLD CUP TITLES",
+          "source": "International Cricket Council",
+          "kicker": "CRICKET • INDIA–SRI LANKA ODI SERIES",
+          "headline": "ROHIT AND KOHLI CENTURIES GO IN VAIN AS SRI LANKA CHASES 341 TO BEAT INDIA",
           "paragraphs": [
-            "India won both titles at the first FIH Youth Hockey5s World Cup in Cairo. The women beat Ukraine 3–2 and the men defeated South Africa 8–5 in Saturday’s finals, the International Hockey Federation reported.",
-            "The double crown delivered a landmark result for India’s youth teams in the new global tournament."
+            "Sri Lanka chased down India’s 340 to win the first ODI by six wickets in Visakhapatnam, the International Cricket Council reported Sunday. Rohit Sharma scored 116 and Virat Kohli 136, but Kusal Mendis and Pavan Rathnayake each made centuries in the chase.",
+            "The visitors reached 345 for four in 42.1 overs, taking a 1–0 lead in the three-match series."
           ],
-          "moreUrl": "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/golden-double-for-india-at-fih-youth-hockey5s-world-cup"
+          "moreUrl": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "myKhel",
-          "kicker": "BADMINTON • WORLD TOUR FINALS",
-          "headline": "LAKSHYA SEN’S BWF WORLD TOUR FINALS RUN ENDS IN SEMIFINAL",
+          "source": "ThePrint / PTI",
+          "kicker": "KHELO INDIA • YOUTH GAMES",
+          "headline": "MAHARASHTRA BUILDS MEDAL LEAD WITH 14 GOLDS AFTER DAY THREE",
           "paragraphs": [
-            "Lakshya Sen’s campaign ended with an 11–21, 12–21 loss to Denmark’s Anders Antonsen in the men’s singles semifinal at the BWF World Tour Finals in Hangzhou, myKhel reported Saturday.",
-            "The Indian had reached the last four of the season-ending tournament before Antonsen advanced to the final."
+            "Maharashtra moved to 14 gold medals after Day Three of the Khelo India Youth Games in Telangana, winning five of Sunday’s nine swimming titles, PTI reported.",
+            "The state also opened its weightlifting gold tally in the men’s 65kg category."
           ],
-          "moreUrl": "https://www.mykhel.com/badminton/bwf-world-tour-finals-lakshya-sen-crashes-out-in-semifinals-in-straight-sets-against-antonsen-461577.html"
+          "moreUrl": "https://theprint.in/sport/maharashtra-consolidate-top-spot-with-14-gold-medals-at-khelo-india-youth-games/3125574/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Telangana Today",
-          "kicker": "KHELO INDIA • YOUTH GAMES",
-          "headline": "TELANGANA CLAIMS FIRST GOLD AS SWIMMING OPENS KHELO INDIA MEDAL COUNT",
+          "source": "The Week / PTI",
+          "kicker": "CRICKET • INDIA WOMEN IN SOUTH AFRICA",
+          "headline": "INDIA WOMEN HOLD ON FOR DRAW AFTER SOUTH AFRICA DECLARES WITH 178-RUN LEAD",
           "paragraphs": [
-            "Host Telangana opened its gold medal account at the Khelo India Youth Games when swimmer Baggu Goutham Shashi Vardhan Naidu won the men’s 50-metre butterfly, Telangana Today reported Saturday.",
-            "The 2026 Games are being staged across Hyderabad and five other Telangana cities through December 22."
+            "India and South Africa drew their one-off women’s Test after a tense final day in Gqeberha on Saturday. India finished 103 for six while chasing 178 in 28 overs, The Week reported.",
+            "Harmanpreet Kaur and Sneh Rana batted through the closing stages to secure the draw."
           ],
-          "moreUrl": "https://telanganatoday.com/telangana-strike-first-gold-as-swimming-stars-shine-at-khelo-india-youth-games"
+          "moreUrl": "https://www.theweek.in/wire-updates/sports/2026/12/12/india-south-africa-settle-for-draw-in-one-off-womens-test.amp.html"
         }
       ]
     }
