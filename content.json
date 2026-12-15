@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist early. Bengaluru: 15–30°C. No warning in force.",
+    "weatherSummary": "Fog or mist early. Bengaluru: 18–31°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, MONDAY, DECEMBER 14, 2026",
+    "dateline": "BENGALURU, TUESDAY, DECEMBER 15, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Fog or mist is forecast in Bengaluru during early morning. Temperatures: 15–30°C; no warning is in force.",
+    "text": "Fog or mist is forecast in Bengaluru during early morning. Temperatures: 18–31°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
     "source": "The Times of India",
-    "kicker": "BENGALURU • INDUSTRY & LIVELIHOODS",
-    "headline": "12,000 PEENYA UNITS WARN OF SHUTDOWN FROM JANUARY OVER CIVIC FAILURES",
-    "deck": "One of Asia’s largest industrial areas says poor roads, unreliable utilities and waste-management problems threaten a halt to operations unless the state acts.",
+    "kicker": "BENGALURU • PUBLIC INFRASTRUCTURE",
+    "headline": "RAGIGUDDA FLYOVER JOINT DAMAGED LESS THAN EIGHT MONTHS AFTER OPENING",
+    "deck": "Commuters on the busy Silk Board–Ragigudda link face a damaged expansion joint, raising fresh questions about the new double-decker structure’s condition.",
     "paragraphs": [
-      "More than 12,000 units in Bengaluru’s Peenya Industrial Area warned they may suspend operations indefinitely from January 1 unless long-running civic problems are addressed, The Times of India reported Sunday.",
-      "The Peenya Industries Association cited pothole-ridden roads, erratic power and water, poor waste collection and taxes without matching infrastructure improvements. A shutdown could affect workers and supply chains across the manufacturing hub."
+      "A joint on Bengaluru’s newly opened Ragigudda double-decker flyover has broken away less than eight months after the structure opened to traffic, exposing parts of the assembly, The Times of India reported Tuesday.",
+      "The flyover connects Silk Board to Ragigudda and carries traffic at speed. The Bangalore Metro Rail Corporation, which built and maintains it, is responsible for the structure; the damage has prompted questions about installation quality and inspection."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/civic-neglect-12k-peenya-units-threaten-indefinite-shutdown-from-jan-1/amp_articleshow/136683668.cms"
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/gone-in-8-months-newly-opened-ragigudda-double-decker-flyover-develops-damaged-expansion-joint-in-bengaluru/articleshow/136737714.cms"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Times of India",
-    "kicker": "BENGALURU • CRIME & INVESTIGATION",
-    "headline": "MAKE-UP ARTIST FOUND MURDERED IN KONANAKUNTE; FRIEND ARRESTED",
-    "subhead": "Police say the woman’s daughter found her at home Saturday night; a man known to her for years has been arrested on suspicion of murder.",
+    "source": "BLR Today / Bengaluru Police",
+    "kicker": "BENGALURU • CRIME & BETTING",
+    "headline": "POLICE BUST CRICKET BETTING RACKET; FOUR ARRESTED, ₹21.25 LAKH SEIZED",
+    "subhead": "The Anti-Rowdy Squad arrested four suspected bookies and recovered cash during a Bengaluru operation, according to local reports.",
     "paragraphs": [
-      "A 37-year-old man was arrested after make-up artist Jhansi was found dead at her home in Suprajanagar, Konanakunte, The Times of India reported early Monday.",
-      "Police said the woman’s daughter found her Saturday night and that the accused had known her for about 18 years. The investigation is continuing; the allegations have not been tested in court."
+      "Bengaluru police arrested four people suspected of running an illegal cricket betting racket and seized Rs 21.25 lakh, BLR Today reported Tuesday, citing the police operation.",
+      "The arrests were made by the Anti-Rowdy Squad. The allegations are under investigation and have not been tested in court."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/make-up-artist-found-murdered-in-bengaluru-long-time-friend-arrested/articleshow/136707039.cms"
+    "moreUrl": "https://inblr.today/news/bengaluru-police-bust-cricket-betting-racket-seize-rs-21-25-lakh-four"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • CITY DESIGN, FOOD & FINANCES —",
+      "separator": "— BENGALURU • TRANSIT, SCIENCE & CONSUMER RIGHTS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru public-space designs, food-safety inspection and corporation finances",
+      "ariaLabel": "Bengaluru elevated corridor, quantum research and consumer protection",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • PUBLIC SPACES",
-          "headline": "CITIZEN DESIGN IDEAS INCLUDE INCLUSIVE BUS STOPS AND LAKEFRONT SEATING",
+          "source": "BLR Today / Karnataka government",
+          "kicker": "BENGALURU • TRANSPORT & GROWTH",
+          "headline": "VARTHUR ELEVATED CORRIDOR TO PROCEED; MINISTER PROMISES SPACE FOR METRO",
           "paragraphs": [
-            "The Greater Bengaluru Authority is reviewing 10 shortlisted proposals to improve public spaces, including inclusive bus shelters, lakefront seating and digital displays for traffic and transit crowding, The Times of India reported.",
-            "The open call drew 139 entries from 103 contributors. The authority said its technical team will assess feasibility and consider partnerships to develop proposals."
+            "The Varthur elevated corridor project will proceed, and provision will be made for a metro line, Bengaluru minister Krishna Byre Gowda said, according to BLR Today’s Tuesday report.",
+            "The announcement addresses two major concerns for residents in the fast-growing eastern corridor: road congestion and the need to protect room for future mass transit."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/can-citizens-redesign-public-spaces-greater-bengaluru-authority-reviews-10-shortlisted-design-proposals/articleshow/136686696.cms"
+          "moreUrl": "https://inblr.today/news/bengaluru-varthur-elevated-corridor-proceed-minister-krishna-byre-gowda"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "Deccan Herald / BLR Today",
-          "kicker": "BENGALURU • FOOD SAFETY",
-          "headline": "MORE THAN 3,500 CLOUD KITCHENS REGISTERED; FEWER THAN ONE IN FIVE INSPECTED",
+          "source": "BLR Today / UVCE",
+          "kicker": "BENGALURU • RESEARCH & EDUCATION",
+          "headline": "UVCE GETS ₹1 CRORE CENTRE GRANT FOR QUANTUM TECHNOLOGY LAB",
           "paragraphs": [
-            "Bengaluru has 3,558 registered cloud kitchens, but food-safety officers inspected 746 over the past three years, Deccan Herald reported Monday.",
-            "The department said it will intensify checks after concerns about stale food, hygiene and packaging. Seven kitchens were fined for violations, according to the report."
+            "University Visvesvaraya College of Engineering has received a Rs 1 crore grant from the Union Department of Science and Technology to set up a quantum lab under the National Quantum Mission, BLR Today reported Tuesday.",
+            "The grant is intended to establish research facilities in the emerging field at the Bengaluru engineering institution."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-3-500-cloud-kitchens-registered-746-inspected-years"
+          "moreUrl": "https://inblr.today/news/bengaluru-uvce-receives-rs-1-crore-centre-quantum-lab-setup"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • CITY CORPORATION",
-          "headline": "WEST CITY CORPORATION SEEKS ₹440 CRORE TO COVER ROUTINE COSTS",
+          "source": "BLR Today / Bengaluru Consumer Commission",
+          "kicker": "BENGALURU • CONSUMER PROTECTION",
+          "headline": "CONSUMER COMMISSION ORDERS ₹3.1 LAKH REFUND WITH 8% INTEREST",
           "paragraphs": [
-            "The cash-strapped Bengaluru West City Corporation has sought Rs 440 crore from the state government to meet routine expenses and plans a revenue drive, The Times of India reported.",
-            "The corporation is also targeting property-tax arrears as the new civic body works to fund day-to-day services."
+            "A Bengaluru consumer commission directed a company to refund Rs 3.1 lakh with 8% interest in a dispute over a home-lift booking, BLR Today reported Tuesday.",
+            "The order offers relief to the customer after a service purchase failed to proceed as agreed."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/cash-strapped-bengaluru-west-city-corporation-seeks-rs-440-crore-to-meet-routine-expenses-plans-big-revenue-push/articleshow/136686575.cms"
+          "moreUrl": "https://inblr.today/news/bengaluru-consumer-commission-orders-company-refund-rs-3-1-lakh-8"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • JOBS, POLICING & PUBLIC RECORDS —",
+      "separator": "— KARNATAKA • COURTS, CIVIC ACCOUNTABILITY & PUBLIC SPACE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka local-job reservation proposal, police vacancies and unidentified persons",
+      "ariaLabel": "Karnataka court rulings, public works accountability and a Bengaluru park complaint",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "PTI / ThePrint",
-          "kicker": "KARNATAKA • EMPLOYMENT POLICY",
-          "headline": "KARNATAKA TO FORM PANEL ON PRIVATE-SECTOR JOB RESERVATION FOR LOCALS",
+          "source": "BLR Today / Karnataka High Court",
+          "kicker": "KARNATAKA • COURTS & POLITICS",
+          "headline": "HIGH COURT QUASHES DEFAMATION CASE AGAINST MLA C.K. RAMAMURTHY",
           "paragraphs": [
-            "Karnataka will form a committee to study demands for reserving private-sector jobs for Kannadigas, including in IT and biotechnology companies, Chief Minister D K Shivakumar said Sunday, PTI reported.",
-            "The announcement followed a campaign by the Karnataka Rakshana Vedike. The panel will examine the proposal; no reservation policy has been adopted."
+            "The Karnataka High Court quashed a defamation case filed by former MLA Soumya Reddy against BJP MLA C.K. Ramamurthy and others, BLR Today reported Tuesday.",
+            "The ruling ends the case at this stage; the court’s order applies to the complaint and proceedings identified in the petition."
           ],
-          "moreUrl": "https://theprint.in/india/ktaka-to-form-committee-to-study-job-reservation-for-kannadigas-in-pvt-sector-cm-shivakumar/3125611/"
+          "moreUrl": "https://inblr.today/news/high-court-quashes-defamation-case-filed-against-mla-ck-ramamurthy"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Deccan Herald / India Justice Report",
-          "kicker": "BENGALURU • POLICE CAPACITY",
-          "headline": "STUDY FINDS 1,918 POLICE POSTS VACANT ACROSS BENGALURU DIVISIONS",
+          "source": "BLR Today / Bengaluru Development Authority",
+          "kicker": "BENGALURU • HOUSING & OVERSIGHT",
+          "headline": "14 BDA HOUSING PROJECTS MARKED COMPLETE WITH WORK STILL PENDING",
           "paragraphs": [
-            "About 17% of sanctioned police posts across Bengaluru’s 11 divisions were vacant at the start of 2026, an India Justice Report analysis based on RTI responses found, Deccan Herald reported Monday.",
-            "The report counted 1,918 vacancies, with Central Division highest at 21.3%, followed by West at 20.7% and Northeast at 18.1%."
+            "Fourteen Bangalore Development Authority housing projects were marked complete despite pending works, BLR Today reported Tuesday.",
+            "The discrepancy raises questions about project close-out checks and when residents can expect unfinished work to be completed."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-study-reveals-17-vacancy-police-posts-across-11-divisions"
+          "moreUrl": "https://inblr.today/news/bengaluru-14-bda-housing-projects-marked-complete-despite-pending-works"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Bangalore Media",
-          "kicker": "KARNATAKA • FORENSICS & IDENTIFICATION",
-          "headline": "MORE THAN 6,800 BODIES FOUND IN KARNATAKA REMAIN UNIDENTIFIED",
+          "source": "BLR Today / Cubbon Park Walkers’ Association",
+          "kicker": "BENGALURU • HERITAGE & PUBLIC SPACE",
+          "headline": "CUBBON PARK WALKERS TAKE MUSEUM-AREA CONSTRUCTION COMPLAINT TO LOKAYUKTA",
           "paragraphs": [
-            "State police data show that more than 6,800 of 8,070 unidentified or unclaimed bodies recovered in Karnataka from January 2024 to November 15, 2026 have not been identified, The Bangalore Media reported Saturday.",
-            "DNA testing helped identify 47 people during the period. Police cited decomposition and the difficulty of obtaining usable profiles as major barriers."
+            "The Cubbon Park Walkers’ Association has approached the Lokayukta over construction behind the Government Museum, BLR Today reported Tuesday.",
+            "The complaint puts scrutiny on work beside one of central Bengaluru’s best-known heritage and public green spaces."
           ],
-          "moreUrl": "https://thebangaloremedia.com/karnataka-police-data-over-6800-bodies-remain-unidentified-in-state-over-three-years-dna-identifies-just-47-bengaluru-news/"
+          "moreUrl": "https://inblr.today/news/cubbon-park-walkers-association-moves-lokayukta-against-construction"
         }
       ]
     },
     {
-      "separator": "— INDIA • MINE RESCUE, WOMEN’S QUOTA & G20 —",
+      "separator": "— INDIA • TRADE, TRAVEL & GLOBAL POLICY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "West Bengal coal mine blast, women’s representation laws and G20 summit",
+      "ariaLabel": "India-US trade talks, India-Canada economic agreement and IndiGo flight disruption",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Press Information Bureau / Coal Ministry",
-          "kicker": "WEST BENGAL • MINE BLAST & RESCUE",
-          "headline": "BLAST AT WEST BENGAL COAL MINE; ABOUT 40 WORKERS BELIEVED UNDERGROUND",
+          "source": "The Hindu",
+          "kicker": "INDIA–US • TRADE & DIPLOMACY",
+          "headline": "INDIA AND US SIGN INTERIM TRADE DOCUMENT AT G20; DETAILS STILL EMERGING",
           "paragraphs": [
-            "An explosion at Chinakuri No. 3 Colliery in Kulti, West Bengal, prompted a major rescue operation, the Coal Ministry said early Monday. Preliminary Coal India assessments put the number believed to be underground at about 40.",
-            "The Indian Air Force, NDRF and specialist mine-rescue teams were mobilised. The figure is provisional as authorities establish who remains inside."
+            "India and the United States signed a document after Prime Minister Narendra Modi met President Donald Trump at the G20 in Miami. Trump described it as a trade deal; The Hindu reported India framed the document as a statement on negotiations for an interim agreement.",
+            "The announcement marks a major step in months of negotiations, while the scope and formal terms of the interim pact remain to be set out by the governments."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349197&lang=1&reg=3"
+          "moreUrl": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "INDIA • WOMEN’S REPRESENTATION & DELIMITATION",
-          "headline": "THREE LAWS TAKE EFFECT, SETTING STAGE FOR 33% WOMEN’S QUOTA AND SEAT EXPANSION",
+          "source": "Press Information Bureau",
+          "kicker": "INDIA–CANADA • TRADE",
+          "headline": "INDIA AND CANADA CONCLUDE CEPA TALKS, TARGET ₹4.65 LAKH CRORE TRADE BY 2030",
           "paragraphs": [
-            "President Droupadi Murmu assented to three laws linking women’s reservation in legislatures to delimitation and providing for a 50% increase in Lok Sabha and state Assembly seats, The Indian Express reported Saturday.",
-            "The Constitution amendment, Delimitation Act and Union Territories law came into force on December 12, beginning a major change to representation and constituency boundaries."
+            "India and Canada concluded negotiations for a Comprehensive Economic Partnership Agreement on December 12, the Indian government said. The pact is intended to support a bilateral trade target of CAD 70 billion, or about Rs 4.65 lakh crore, by 2030.",
+            "Negotiations are complete, but the agreement is expected to be signed and implemented later; it is not yet in force."
           ],
-          "moreUrl": "https://indianexpress.com/article/political-pulse/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/lite/"
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984&lang=1&reg=3"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Associated Press",
-          "kicker": "DIPLOMACY • G20 SUMMIT",
-          "headline": "MODI ARRIVES IN MIAMI FOR G20; BILATERAL WITH TRUMP ON THE AGENDA",
+          "source": "Press Information Bureau / Civil Aviation Ministry",
+          "kicker": "INDIA • AIR TRAVEL & TECHNOLOGY",
+          "headline": "AZURE OUTAGE DISRUPTS INDIGO SYSTEMS; 287 FLIGHTS CANCELLED ON MONDAY",
           "paragraphs": [
-            "Prime Minister Narendra Modi arrived in Miami for the G20 summit, where he is expected to meet US President Donald Trump on Monday, The Associated Press reported. Trump said the two leaders would hold a bilateral meeting.",
-            "US officials have signalled progress in trade talks, though no agreement has been announced. The summit runs December 14–15."
+            "A Microsoft Azure outage disrupted IndiGo reservation and check-in systems on December 14. Of 2,253 flights scheduled that day, 287 were cancelled, according to the Civil Aviation Ministry’s update.",
+            "The airline said services were recovering. Passengers were advised to check their flight status before leaving for the airport."
           ],
-          "moreUrl": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349270&lang=1&reg=48"
         }
       ]
     },
     {
-      "separator": "— SPORT • ODI UPSET, WOMEN’S TEST & YOUTH GAMES —",
+      "separator": "— SPORT • RECORD HUNDRED, INDIA U19 & KARNATAKA HOCKEY —",
       "className": "news-section sports-section",
-      "ariaLabel": "Sri Lanka’s ODI win in India, India women’s Test result and Khelo India Youth Games",
+      "ariaLabel": "Vaibhav Sooryavanshi’s century, India Under-19 women’s cricket and Karnataka inline hockey medals",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "International Cricket Council",
-          "kicker": "CRICKET • INDIA–SRI LANKA ODI SERIES",
-          "headline": "ROHIT AND KOHLI CENTURIES GO IN VAIN AS SRI LANKA CHASES 341 TO BEAT INDIA",
+          "source": "The Indian Express",
+          "kicker": "CRICKET • VIJAY HAZARE TROPHY",
+          "headline": "15-YEAR-OLD SOORYAVANSHI HITS 41-BALL HUNDRED ON CAPTAINCY DEBUT",
           "paragraphs": [
-            "Sri Lanka chased down India’s 340 to win the first ODI by six wickets in Visakhapatnam, the International Cricket Council reported Sunday. Rohit Sharma scored 116 and Virat Kohli 136, but Kusal Mendis and Pavan Rathnayake each made centuries in the chase.",
-            "The visitors reached 345 for four in 42.1 overs, taking a 1–0 lead in the three-match series."
+            "Vaibhav Sooryavanshi scored a 41-ball century on his List A captaincy debut for Bihar against Tamil Nadu in the Vijay Hazare Trophy on Monday, The Indian Express reported.",
+            "He made 102 from 42 balls, including 13 sixes, but Bihar finished four runs short of Tamil Nadu’s 422-run target."
           ],
-          "moreUrl": "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
+          "moreUrl": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "ThePrint / PTI",
-          "kicker": "KHELO INDIA • YOUTH GAMES",
-          "headline": "MAHARASHTRA BUILDS MEDAL LEAD WITH 14 GOLDS AFTER DAY THREE",
+          "source": "India Today / BCCI",
+          "kicker": "CRICKET • WOMEN’S U19 ASIA CUP",
+          "headline": "INDIA U19 WOMEN CRUSH PAKISTAN BY 99 RUNS TO REACH ASIA CUP SEMIFINALS",
           "paragraphs": [
-            "Maharashtra moved to 14 gold medals after Day Three of the Khelo India Youth Games in Telangana, winning five of Sunday’s nine swimming titles, PTI reported.",
-            "The state also opened its weightlifting gold tally in the men’s 65kg category."
+            "India’s Under-19 women beat Pakistan by 99 runs in Dubai to remain unbeaten and book a semifinal place in the Women’s U19 Asia Cup, India Today reported.",
+            "Captain Bhavika Ahire made an unbeaten 86 as India posted 188 for four; Pakistan were bowled out for 89."
           ],
-          "moreUrl": "https://theprint.in/sport/maharashtra-consolidate-top-spot-with-14-gold-medals-at-khelo-india-youth-games/3125574/"
+          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/u19-womens-asia-cup-india-beat-pakistan-semis-bhavika-ahire-dubai-3060444-2026-12-13"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "The Week / PTI",
-          "kicker": "CRICKET • INDIA WOMEN IN SOUTH AFRICA",
-          "headline": "INDIA WOMEN HOLD ON FOR DRAW AFTER SOUTH AFRICA DECLARES WITH 178-RUN LEAD",
+          "source": "BLR Today / Karnataka inline hockey team",
+          "kicker": "KARNATAKA • INLINE HOCKEY",
+          "headline": "KARNATAKA TEAM WINS FIVE MEDALS AT NATIONAL INLINE HOCKEY CHAMPIONSHIP",
           "paragraphs": [
-            "India and South Africa drew their one-off women’s Test after a tense final day in Gqeberha on Saturday. India finished 103 for six while chasing 178 in 28 overs, The Week reported.",
-            "Harmanpreet Kaur and Sneh Rana batted through the closing stages to secure the draw."
+            "Karnataka athletes won five medals at the National Inline Hockey Championship, BLR Today reported Tuesday.",
+            "The result adds a national podium finish for the state in a fast-growing roller sport."
           ],
-          "moreUrl": "https://www.theweek.in/wire-updates/sports/2026/12/12/india-south-africa-settle-for-draw-in-one-off-womens-test.amp.html"
+          "moreUrl": "https://inblr.today/news/bengaluru-karnataka-wins-five-medals-national-inline-hockey-championship"
         }
       ]
     }
