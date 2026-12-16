@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Fog or mist early. Bengaluru: 18–31°C. No warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 21–30°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, TUESDAY, DECEMBER 15, 2026",
+    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 16, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,209 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Fog or mist is forecast in Bengaluru during early morning. Temperatures: 18–31°C; no warning is in force.",
+    "text": "Partly cloudy in Bengaluru. Temperatures: 21–30°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The Times of India",
-    "kicker": "BENGALURU • PUBLIC INFRASTRUCTURE",
-    "headline": "RAGIGUDDA FLYOVER JOINT DAMAGED LESS THAN EIGHT MONTHS AFTER OPENING",
-    "deck": "Commuters on the busy Silk Board–Ragigudda link face a damaged expansion joint, raising fresh questions about the new double-decker structure’s condition.",
+    "source": "Council of the European Union / Business Standard",
+    "kicker": "INDIA–EU • TRADE & DIPLOMACY",
+    "headline": "INDIA AND EU SET TO FORMALLY SIGN TRADE PACT IN BRUSSELS TODAY",
+    "deck": "Prime Minister Narendra Modi is due to join European leaders for the long-awaited agreement, covering a trade relationship worth about €180 billion a year.",
     "paragraphs": [
-      "A joint on Bengaluru’s newly opened Ragigudda double-decker flyover has broken away less than eight months after the structure opened to traffic, exposing parts of the assembly, The Times of India reported Tuesday.",
-      "The flyover connects Silk Board to Ragigudda and carries traffic at speed. The Bangalore Metro Rail Corporation, which built and maintains it, is responsible for the structure; the damage has prompted questions about installation quality and inspection."
+      "The European Council has authorised the signing of the India–European Union free trade agreement, scheduled for Wednesday during the leaders’ meeting in Brussels. Prime Minister Narendra Modi is due to attend the ceremony.",
+      "Negotiations concluded at political level in January. The formal signature is a major step toward wider market access between India and the 27-nation bloc; implementation will follow the required approval processes."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/gone-in-8-months-newly-opened-ragigudda-double-decker-flyover-develops-damaged-expansion-joint-in-bengaluru/articleshow/136737714.cms"
+    "moreUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "BLR Today / Bengaluru Police",
-    "kicker": "BENGALURU • CRIME & BETTING",
-    "headline": "POLICE BUST CRICKET BETTING RACKET; FOUR ARRESTED, ₹21.25 LAKH SEIZED",
-    "subhead": "The Anti-Rowdy Squad arrested four suspected bookies and recovered cash during a Bengaluru operation, according to local reports.",
+    "source": "Deccan Herald / BLR Today",
+    "kicker": "BENGALURU • FOOD & HERITAGE",
+    "headline": "TWO BELOVED BENGALURU TIFFIN ROOMS MARK THEIR CENTENARIES",
+    "subhead": "Udupi Sri Krishna Bhavan and Mahalakshmi Tiffin Room have served generations of diners across Balepet and Basavanagudi.",
     "paragraphs": [
-      "Bengaluru police arrested four people suspected of running an illegal cricket betting racket and seized Rs 21.25 lakh, BLR Today reported Tuesday, citing the police operation.",
-      "The arrests were made by the Anti-Rowdy Squad. The allegations are under investigation and have not been tested in court."
+      "Bengaluru institutions Udupi Sri Krishna Bhavan and Mahalakshmi Tiffin Room are both marking 100 years, Deccan Herald reported Wednesday.",
+      "Their centenaries celebrate the city’s long tiffin-room tradition and family-run eateries that have remained part of neighbourhood life."
     ],
-    "moreUrl": "https://inblr.today/news/bengaluru-police-bust-cricket-betting-racket-seize-rs-21-25-lakh-four"
+    "moreUrl": "https://inblr.today/news/bengaluru-iconic-eateries-udupi-sri-krishna-bhavan-mahalakshmi-tiffin"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • TRANSIT, SCIENCE & CONSUMER RIGHTS —",
+      "separator": "— BENGALURU • MATCH-DAY MOVEMENT, METRO & CIVIC WORKS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru elevated corridor, quantum research and consumer protection",
+      "ariaLabel": "Bengaluru cricket match traffic restrictions, Pink Line trial and road-work tracking portal",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / Karnataka government",
-          "kicker": "BENGALURU • TRANSPORT & GROWTH",
-          "headline": "VARTHUR ELEVATED CORRIDOR TO PROCEED; MINISTER PROMISES SPACE FOR METRO",
+          "source": "TV9 Kannada / Bengaluru Traffic Police",
+          "kicker": "BENGALURU • MATCH-DAY TRAFFIC",
+          "headline": "CHINNASWAMY ODI BRINGS 10 AM–10 PM TRAFFIC AND PARKING CURBS",
           "paragraphs": [
-            "The Varthur elevated corridor project will proceed, and provision will be made for a metro line, Bengaluru minister Krishna Byre Gowda said, according to BLR Today’s Tuesday report.",
-            "The announcement addresses two major concerns for residents in the fast-growing eastern corridor: road congestion and the need to protect room for future mass transit."
+            "Traffic movement and parking will be restricted around M. Chinnaswamy Stadium from 10 a.m. to 10 p.m. Wednesday for the India–Sri Lanka second ODI, TV9 Kannada reported, citing Bengaluru Traffic Police.",
+            "Police advised spectators to use BMTC buses and the Metro. Several roads around the stadium are affected; public transport is recommended for commuters and match-goers."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-varthur-elevated-corridor-proceed-minister-krishna-byre-gowda"
+          "image": {
+            "src": "https://images.tv9kannada.com/wp-content/uploads/2026/12/chinnaswamy-stadium.jpg",
+            "alt": "M. Chinnaswamy Stadium ahead of the India–Sri Lanka ODI",
+            "caption": "Traffic and parking restrictions apply around the stadium from 10 a.m. to 10 p.m. on December 16."
+          },
+          "moreUrl": "https://tv9kannada.com/karnataka/bengaluru/parking-restrictions-in-chinnaswamy-stadium-surrounding-for-india-and-srilanka-2nd-odi-match-on-january-16th-1273683.html"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / UVCE",
-          "kicker": "BENGALURU • RESEARCH & EDUCATION",
-          "headline": "UVCE GETS ₹1 CRORE CENTRE GRANT FOR QUANTUM TECHNOLOGY LAB",
+          "source": "The Bengaluru Live / Deccan Herald",
+          "kicker": "BENGALURU • NAMMA METRO",
+          "headline": "PINK LINE UNDERGROUND TRIAL RUNS REACH POTTERY TOWN",
           "paragraphs": [
-            "University Visvesvaraya College of Engineering has received a Rs 1 crore grant from the Union Department of Science and Technology to set up a quantum lab under the National Quantum Mission, BLR Today reported Tuesday.",
-            "The grant is intended to establish research facilities in the emerging field at the Bengaluru engineering institution."
+            "Trial trains on the underground section of Namma Metro’s Pink Line have extended north from Shivajinagar to Pottery Town, The Bengaluru Live reported Tuesday, citing Deccan Herald.",
+            "The extension is another testing milestone on the corridor. It does not mean passenger service has opened on this underground stretch."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-uvce-receives-rs-1-crore-centre-quantum-lab-setup"
+          "moreUrl": "https://thebengalurulive.com/pink-line-underground-trial-run-extended-pottery-town-bmrcl-jaffer/"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / Bengaluru Consumer Commission",
-          "kicker": "BENGALURU • CONSUMER PROTECTION",
-          "headline": "CONSUMER COMMISSION ORDERS ₹3.1 LAKH REFUND WITH 8% INTEREST",
+          "source": "Moneycontrol",
+          "kicker": "BENGALURU • CIVIC TRANSPARENCY",
+          "headline": "GBA NAKSHA PORTAL LETS PUBLIC TRACK ROAD PROJECTS AND SPENDING",
           "paragraphs": [
-            "A Bengaluru consumer commission directed a company to refund Rs 3.1 lakh with 8% interest in a dispute over a home-lift booking, BLR Today reported Tuesday.",
-            "The order offers relief to the customer after a service purchase failed to proceed as agreed."
+            "The Greater Bengaluru Authority has launched GBA Naksha, a GIS-based portal that lets residents check road-project progress, spending, contractors and engineers, Moneycontrol reported Tuesday.",
+            "The system is intended to make civic works easier to monitor and curb irregularities in project execution and billing."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-consumer-commission-orders-company-refund-rs-3-1-lakh-8"
+          "moreUrl": "https://www.moneycontrol.com/news/india/bengaluru-civic-body-launches-gis-based-portal-to-track-road-works-curb-billing-irregularities-14104714.html"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • COURTS, CIVIC ACCOUNTABILITY & PUBLIC SPACE —",
+      "separator": "— KARNATAKA • JOBS, COURTS & PUBLIC ACCOUNTABILITY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka court rulings, public works accountability and a Bengaluru park complaint",
+      "ariaLabel": "Karnataka recruitment plans, Lokayukta disciplinary inquiry and High Court directions on drug testing",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "BLR Today / Karnataka High Court",
-          "kicker": "KARNATAKA • COURTS & POLITICS",
-          "headline": "HIGH COURT QUASHES DEFAMATION CASE AGAINST MLA C.K. RAMAMURTHY",
+          "source": "PTI / ThePrint",
+          "kicker": "KARNATAKA • PUBLIC EMPLOYMENT",
+          "headline": "STATE TARGETS FEBRUARY DEADLINE FOR 59,429 REMAINING GOVERNMENT APPOINTMENTS",
           "paragraphs": [
-            "The Karnataka High Court quashed a defamation case filed by former MLA Soumya Reddy against BJP MLA C.K. Ramamurthy and others, BLR Today reported Tuesday.",
-            "The ruling ends the case at this stage; the court’s order applies to the complaint and proceedings identified in the petition."
+            "Karnataka Chief Minister D.K. Shivakumar said appointment orders have been issued for 33,165 of 92,594 approved posts, with recruitment for the remaining 59,429 targeted for completion by January or February 2027, PTI reported.",
+            "The vacancies include teachers, police constables, civic workers and doctors. The government has asked departments to clear recruitment bottlenecks."
           ],
-          "moreUrl": "https://inblr.today/news/high-court-quashes-defamation-case-filed-against-mla-ck-ramamurthy"
+          "moreUrl": "https://theprint.in/india/appointment-orders-for-92594-govt-posts-to-be-issued-by-jan-feb-2027-shivakumar/3127285/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / Bengaluru Development Authority",
-          "kicker": "BENGALURU • HOUSING & OVERSIGHT",
-          "headline": "14 BDA HOUSING PROJECTS MARKED COMPLETE WITH WORK STILL PENDING",
+          "source": "The Times of India / Karnataka Lokayukta",
+          "kicker": "BENGALURU • ANTI-CORRUPTION INQUIRY",
+          "headline": "LOKAYUKTA SUSPENDS DSP OVER ALLEGED ₹1 CRORE DEMAND INVOLVING BDA OFFICIAL",
           "paragraphs": [
-            "Fourteen Bangalore Development Authority housing projects were marked complete despite pending works, BLR Today reported Tuesday.",
-            "The discrepancy raises questions about project close-out checks and when residents can expect unfinished work to be completed."
+            "The Karnataka Lokayukta suspended Bengaluru division DSP Putta Obalareddy pending a disciplinary inquiry into alleged misconduct, including an unauthorised property-information probe involving a BDA official and a reported Rs 1 crore demand, The Times of India reported Wednesday.",
+            "The suspension follows an internal inquiry. The allegations remain subject to investigation."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-14-bda-housing-projects-marked-complete-despite-pending-works"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/lokayukta-suspends-dsp-over-misconduct-collecting-confidential-property-information-o-bda-official/amp_articleshow/136767611.cms"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / Cubbon Park Walkers’ Association",
-          "kicker": "BENGALURU • HERITAGE & PUBLIC SPACE",
-          "headline": "CUBBON PARK WALKERS TAKE MUSEUM-AREA CONSTRUCTION COMPLAINT TO LOKAYUKTA",
+          "source": "LiveLaw / Karnataka High Court",
+          "kicker": "KARNATAKA • CRIMINAL JUSTICE",
+          "headline": "HIGH COURT SAYS UNAUTHORISED LAB REPORTS CANNOT SUPPORT NDPS CHARGESHEETS",
           "paragraphs": [
-            "The Cubbon Park Walkers’ Association has approached the Lokayukta over construction behind the Government Museum, BLR Today reported Tuesday.",
-            "The complaint puts scrutiny on work beside one of central Bengaluru’s best-known heritage and public green spaces."
+            "The Karnataka High Court directed the State to notify government laboratories for urine testing in Narcotic Drugs and Psychotropic Substances Act cases, LiveLaw reported Tuesday.",
+            "Until government labs are notified, the State must authorise private labs. The court said reports from unauthorised hospitals cannot form the basis of chargesheets."
           ],
-          "moreUrl": "https://inblr.today/news/cubbon-park-walkers-association-moves-lokayukta-against-construction"
+          "moreUrl": "https://www.livelaw.in/amp/high-court/karnataka-high-court/karnataka-high-court-state-notify-labs-govt-private-hospitals-conducting-doping-test-562562"
         }
       ]
     },
     {
-      "separator": "— INDIA • TRADE, TRAVEL & GLOBAL POLICY —",
+      "separator": "— INDIA • TECHNOLOGY, AIR TRAVEL & HOUSEHOLD COSTS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India-US trade talks, India-Canada economic agreement and IndiGo flight disruption",
+      "ariaLabel": "India-led technology partnership, SpiceJet flight disruption and upcoming consumer price increases",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "The Hindu",
-          "kicker": "INDIA–US • TRADE & DIPLOMACY",
-          "headline": "INDIA AND US SIGN INTERIM TRADE DOCUMENT AT G20; DETAILS STILL EMERGING",
+          "source": "Press Information Bureau / Prime Minister’s Office",
+          "kicker": "INDIA • TECHNOLOGY & INTERNATIONAL PARTNERSHIPS",
+          "headline": "INDIA, AUSTRALIA AND CANADA LAUNCH FIRST ACITI LEADERS’ TECHNOLOGY SUMMIT",
           "paragraphs": [
-            "India and the United States signed a document after Prime Minister Narendra Modi met President Donald Trump at the G20 in Miami. Trump described it as a trade deal; The Hindu reported India framed the document as a statement on negotiations for an interim agreement.",
-            "The announcement marks a major step in months of negotiations, while the scope and formal terms of the interim pact remain to be set out by the governments."
+            "India hosted the first leaders’ summit of the Australia–Canada–India Technology and Innovation Partnership in Miami on the sidelines of the G20, the Prime Minister’s Office said Tuesday.",
+            "The three countries set work on AI, semiconductor supply chains and talent development. India offered to host the first ACITI Innovates student and startup programme in 2027."
           ],
-          "moreUrl": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
+          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350125&lang=2&reg=48"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau",
-          "kicker": "INDIA–CANADA • TRADE",
-          "headline": "INDIA AND CANADA CONCLUDE CEPA TALKS, TARGET ₹4.65 LAKH CRORE TRADE BY 2030",
+          "source": "The Economic Times",
+          "kicker": "INDIA • AIR TRAVEL",
+          "headline": "SPICEJET EXTENDS SCHEDULED-FLIGHT CANCELLATIONS THROUGH DECEMBER 31",
           "paragraphs": [
-            "India and Canada concluded negotiations for a Comprehensive Economic Partnership Agreement on December 12, the Indian government said. The pact is intended to support a bilateral trade target of CAD 70 billion, or about Rs 4.65 lakh crore, by 2030.",
-            "Negotiations are complete, but the agreement is expected to be signed and implemented later; it is not yet in force."
+            "SpiceJet has extended cancellations of its scheduled flights through December 31 amid a cash and operational crisis, The Economic Times reported Wednesday, citing people familiar with the matter.",
+            "The airline also faces a setback after the Securities Appellate Tribunal rejected its appeal against suspension of trading in its shares over delayed financial disclosures."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984&lang=1&reg=3"
+          "moreUrl": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-scheduled-flight-cancellations-until-december-31-amid-operational-crisis/articleshow/136770287.cms"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "Press Information Bureau / Civil Aviation Ministry",
-          "kicker": "INDIA • AIR TRAVEL & TECHNOLOGY",
-          "headline": "AZURE OUTAGE DISRUPTS INDIGO SYSTEMS; 287 FLIGHTS CANCELLED ON MONDAY",
+          "source": "The Economic Times",
+          "kicker": "INDIA • COST OF LIVING",
+          "headline": "COMPANIES PLAN JANUARY PRICE HIKES ACROSS ESSENTIALS, CARS AND ELECTRONICS",
           "paragraphs": [
-            "A Microsoft Azure outage disrupted IndiGo reservation and check-in systems on December 14. Of 2,253 flights scheduled that day, 287 were cancelled, according to the Civil Aviation Ministry’s update.",
-            "The airline said services were recovering. Passengers were advised to check their flight status before leaving for the airport."
+            "Indian companies are preparing price increases of up to 10% across household essentials, vehicles, appliances and electronics from January as input costs rise, The Economic Times reported Wednesday.",
+            "Automakers and consumer brands say the increases will vary by product; appliance makers Voltas and Bosch Home Comfort have informed retailers of planned 5–8% hikes."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349270&lang=1&reg=48"
+          "moreUrl": "https://economictimes.indiatimes.com/news/india/consumer-goods-prices-to-go-up-again-electronics-fmcg-auto-players-battle-rising-input-costs/articleshow/136770150.cms"
         }
       ]
     },
     {
-      "separator": "— SPORT • RECORD HUNDRED, INDIA U19 & KARNATAKA HOCKEY —",
+      "separator": "— SPORT • IPL AUCTION, INDIA WOMEN & BENGALURU OPEN —",
       "className": "news-section sports-section",
-      "ariaLabel": "Vaibhav Sooryavanshi’s century, India Under-19 women’s cricket and Karnataka inline hockey medals",
+      "ariaLabel": "IPL 2027 player auction, India women’s opening ODI in South Africa and Bengaluru Open entry list",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "CRICKET • VIJAY HAZARE TROPHY",
-          "headline": "15-YEAR-OLD SOORYAVANSHI HITS 41-BALL HUNDRED ON CAPTAINCY DEBUT",
+          "source": "The Economic Times / BCCI",
+          "kicker": "CRICKET • IPL 2027 PLAYER AUCTION",
+          "headline": "IPL MINI-AUCTION IN GOA SET TO SHAPE ALL 10 TEAMS FOR 2027",
           "paragraphs": [
-            "Vaibhav Sooryavanshi scored a 41-ball century on his List A captaincy debut for Bihar against Tamil Nadu in the Vijay Hazare Trophy on Monday, The Indian Express reported.",
-            "He made 102 from 42 balls, including 13 sixes, but Bihar finished four runs short of Tamil Nadu’s 422-run target."
+            "The IPL 2027 mini-auction is scheduled for Wednesday at ITC Grand Goa, with all 10 franchises set to bid for players ahead of the new season, The Economic Times reported.",
+            "Royal Challengers Bengaluru are among the teams with places to fill as franchises complete their squads."
           ],
-          "moreUrl": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/"
+          "moreUrl": "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-set-for-december-16-in-goa-bcci-informs-all-10-franchises-team-briefing-on-december-15/articleshow/135016470.cms"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "India Today / BCCI",
-          "kicker": "CRICKET • WOMEN’S U19 ASIA CUP",
-          "headline": "INDIA U19 WOMEN CRUSH PAKISTAN BY 99 RUNS TO REACH ASIA CUP SEMIFINALS",
+          "source": "BCCI",
+          "kicker": "CRICKET • INDIA WOMEN IN SOUTH AFRICA",
+          "headline": "INDIA WOMEN OPEN THREE-MATCH ODI SERIES AGAINST SOUTH AFRICA IN PAARL",
           "paragraphs": [
-            "India’s Under-19 women beat Pakistan by 99 runs in Dubai to remain unbeaten and book a semifinal place in the Women’s U19 Asia Cup, India Today reported.",
-            "Captain Bhavika Ahire made an unbeaten 86 as India posted 188 for four; Pakistan were bowled out for 89."
+            "India Women begin a three-match ODI series against South Africa at Boland Park in Paarl on Wednesday, according to the BCCI schedule.",
+            "The first ball is scheduled for 1:30 p.m. India time, beginning a series in the ICC Women’s Championship."
           ],
-          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/u19-womens-asia-cup-india-beat-pakistan-semis-bhavika-ahire-dubai-3060444-2026-12-13"
+          "moreUrl": "https://www.bcci.tv/matches/b35adb8b-560a-49f9-9416-ede384a819f5/south-africa-women-vs-india-women/match-details"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "BLR Today / Karnataka inline hockey team",
-          "kicker": "KARNATAKA • INLINE HOCKEY",
-          "headline": "KARNATAKA TEAM WINS FIVE MEDALS AT NATIONAL INLINE HOCKEY CHAMPIONSHIP",
+          "source": "IANS / TheHawk",
+          "kicker": "BENGALURU • TENNIS",
+          "headline": "NAGAL LEADS FOUR INDIANS INTO BENGALURU OPEN 2027 MAIN DRAW",
           "paragraphs": [
-            "Karnataka athletes won five medals at the National Inline Hockey Championship, BLR Today reported Tuesday.",
-            "The result adds a national podium finish for the state in a fast-growing roller sport."
+            "Sumit Nagal, Karan Singh, Digvijay Pratap Singh and Manas Dhamne have direct entry into the Bengaluru Open 2027 main draw, IANS reported Tuesday.",
+            "Defending champion Pedro Martinez will return for the ATP Challenger 125 tournament at S.M. Krishna Tennis Stadium from January 4 to 9."
           ],
-          "moreUrl": "https://inblr.today/news/bengaluru-karnataka-wins-five-medals-national-inline-hockey-championship"
+          "moreUrl": "https://www.thehawk.in/news/sports/tennis/pedro-martinez-leads-bengaluru-open-2027-field-four-indians-secure-direct-main-draw-entry"
         }
       ]
     }
