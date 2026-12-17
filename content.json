@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 21–30°C. No warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 19–30°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 16, 2026",
+    "dateline": "BENGALURU, THURSDAY, DECEMBER 17, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,209 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy in Bengaluru. Temperatures: 21–30°C; no warning is in force.",
+    "text": "Partly cloudy in Bengaluru. Temperatures: 19–30°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "Council of the European Union / Business Standard",
-    "kicker": "INDIA–EU • TRADE & DIPLOMACY",
-    "headline": "INDIA AND EU SET TO FORMALLY SIGN TRADE PACT IN BRUSSELS TODAY",
-    "deck": "Prime Minister Narendra Modi is due to join European leaders for the long-awaited agreement, covering a trade relationship worth about €180 billion a year.",
+    "source": "PTI / The Week",
+    "kicker": "PUNJAB • POLITICAL VIOLENCE",
+    "headline": "MOHALI CONGRESS CHIEF KAMAL KISHORE SHARMA SHOT DEAD OUTSIDE PARTY OFFICE",
+    "deck": "The 62-year-old district president was killed in Chandigarh as senior Congress leaders met inside the party headquarters; police are investigating the attack.",
     "paragraphs": [
-      "The European Council has authorised the signing of the India–European Union free trade agreement, scheduled for Wednesday during the leaders’ meeting in Brussels. Prime Minister Narendra Modi is due to attend the ceremony.",
-      "Negotiations concluded at political level in January. The formal signature is a major step toward wider market access between India and the 27-nation bloc; implementation will follow the required approval processes."
+      "Kamal Kishore Sharma, president of the Mohali District Congress Committee, was shot dead outside Punjab Congress Bhawan in Chandigarh on Wednesday, PTI reported. Unidentified assailants reportedly opened fire on his vehicle as he arrived for a party meeting.",
+      "Senior Congress figures were inside the office at the time. Police have begun investigating the killing, which has intensified scrutiny of law and order in Punjab ahead of next year’s Assembly election."
     ],
-    "moreUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+    "moreUrl": "https://www.theweek.in/wire-updates/national/2026/12/16/punjab-congress-leader-shot-dead-outside-party-office-in-chandigarh1.html"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "Deccan Herald / BLR Today",
-    "kicker": "BENGALURU • FOOD & HERITAGE",
-    "headline": "TWO BELOVED BENGALURU TIFFIN ROOMS MARK THEIR CENTENARIES",
-    "subhead": "Udupi Sri Krishna Bhavan and Mahalakshmi Tiffin Room have served generations of diners across Balepet and Basavanagudi.",
+    "source": "India Today / BWSSB",
+    "kicker": "BENGALURU • WATER CONSERVATION",
+    "headline": "BWSSB BANS CAUVERY WATER FOR POOLS AND CAR WASHES, SETS ₹5,000 FINE",
+    "subhead": "The new restrictions also cover other non-essential uses and require water-saving fittings at public premises by December 30.",
     "paragraphs": [
-      "Bengaluru institutions Udupi Sri Krishna Bhavan and Mahalakshmi Tiffin Room are both marking 100 years, Deccan Herald reported Wednesday.",
-      "Their centenaries celebrate the city’s long tiffin-room tradition and family-run eateries that have remained part of neighbourhood life."
+      "The Bangalore Water Supply and Sewerage Board has restricted the use of drinking water for swimming pools, vehicle washing and other non-essential purposes, citing weak rainfall and falling groundwater levels, India Today reported Wednesday.",
+      "Violators may face a ₹5,000 fine. Commercial complexes, malls, temples, hotels and restaurants have until December 30 to install flow restrictors or aerators on cleaning taps."
     ],
-    "moreUrl": "https://inblr.today/news/bengaluru-iconic-eateries-udupi-sri-krishna-bhavan-mahalakshmi-tiffin"
+    "moreUrl": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-water-restrictions-bwssb-cauvery-water-ban-fine-3062845-2026-12-16"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • MATCH-DAY MOVEMENT, METRO & CIVIC WORKS —",
+      "separator": "— BENGALURU • CIVIC POLLS, AIRPORT PLANS & ROAD SAFETY —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru cricket match traffic restrictions, Pink Line trial and road-work tracking portal",
+      "ariaLabel": "Bengaluru civic poll schedule, second airport proposal and road-rage arrests",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "TV9 Kannada / Bengaluru Traffic Police",
-          "kicker": "BENGALURU • MATCH-DAY TRAFFIC",
-          "headline": "CHINNASWAMY ODI BRINGS 10 AM–10 PM TRAFFIC AND PARKING CURBS",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • CIVIC ELECTIONS",
+          "headline": "KARNATAKA SEC TO PLACE GBA POLL SCHEDULE BEFORE SUPREME COURT",
           "paragraphs": [
-            "Traffic movement and parking will be restricted around M. Chinnaswamy Stadium from 10 a.m. to 10 p.m. Wednesday for the India–Sri Lanka second ODI, TV9 Kannada reported, citing Bengaluru Traffic Police.",
-            "Police advised spectators to use BMTC buses and the Metro. Several roads around the stadium are affected; public transport is recommended for commuters and match-goers."
+            "The State Election Commission was expected to submit a schedule and undertaking for elections to Bengaluru’s five city corporations to the Supreme Court, The New Indian Express reported.",
+            "The court has directed that the long-delayed polls be completed by February. The SEC’s timeline was expected to set out pre-election work and a notification date."
           ],
-          "image": {
-            "src": "https://images.tv9kannada.com/wp-content/uploads/2026/12/chinnaswamy-stadium.jpg",
-            "alt": "M. Chinnaswamy Stadium ahead of the India–Sri Lanka ODI",
-            "caption": "Traffic and parking restrictions apply around the stadium from 10 a.m. to 10 p.m. on December 16."
-          },
-          "moreUrl": "https://tv9kannada.com/karnataka/bengaluru/parking-restrictions-in-chinnaswamy-stadium-surrounding-for-india-and-srilanka-2nd-odi-match-on-january-16th-1273683.html"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/16/karnataka-election-commission-to-submit-gba-poll-schedule-to-sc-today"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Bengaluru Live / Deccan Herald",
-          "kicker": "BENGALURU • NAMMA METRO",
-          "headline": "PINK LINE UNDERGROUND TRIAL RUNS REACH POTTERY TOWN",
+          "source": "The News Minute",
+          "kicker": "BENGALURU • AIRPORT EXPANSION",
+          "headline": "KARNATAKA TO SEND SECOND BENGALURU AIRPORT PROPOSAL TO CENTRE",
           "paragraphs": [
-            "Trial trains on the underground section of Namma Metro’s Pink Line have extended north from Shivajinagar to Pottery Town, The Bengaluru Live reported Tuesday, citing Deccan Herald.",
-            "The extension is another testing milestone on the corridor. It does not mean passenger service has opened on this underground stretch."
+            "Deputy Chief Minister D K Shivakumar said Karnataka plans to submit its proposal for a second international airport serving Bengaluru to the Union government within two days, The News Minute reported.",
+            "The Airports Authority of India previously examined three possible sites. The state has sought early site clearance and resolution of the existing airport’s exclusivity clause."
           ],
-          "moreUrl": "https://thebengalurulive.com/pink-line-underground-trial-run-extended-pottery-town-bmrcl-jaffer/"
+          "moreUrl": "https://www.thenewsminute.com/karnataka/karnataka-to-submit-proposal-for-bengalurus-second-airport-within-two-days"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Moneycontrol",
-          "kicker": "BENGALURU • CIVIC TRANSPARENCY",
-          "headline": "GBA NAKSHA PORTAL LETS PUBLIC TRACK ROAD PROJECTS AND SPENDING",
+          "source": "Moneycontrol / PTI",
+          "kicker": "BENGALURU • ROAD SAFETY",
+          "headline": "THREE HELD AFTER VIRAL VIDEO SHOWS TCS ENGINEER ASSAULTED IN ROAD-RAGE ATTACK",
           "paragraphs": [
-            "The Greater Bengaluru Authority has launched GBA Naksha, a GIS-based portal that lets residents check road-project progress, spending, contractors and engineers, Moneycontrol reported Tuesday.",
-            "The system is intended to make civic works easier to monitor and curb irregularities in project execution and billing."
+            "Police arrested three men accused of attacking a 33-year-old TCS software engineer with a stone and an iron lever rod after a road dispute in Bengaluru, PTI reported.",
+            "The victim suffered head injuries. Footage of the alleged assault circulated widely online, prompting renewed concern over street violence and road rage."
           ],
-          "moreUrl": "https://www.moneycontrol.com/news/india/bengaluru-civic-body-launches-gis-based-portal-to-track-road-works-curb-billing-irregularities-14104714.html"
+          "moreUrl": "https://www.moneycontrol.com/city/bengaluru-tcs-engineer-assaulted-with-stone-rod-after-asking-auto-driver-to-clear-road-3-held-article-14105081.html"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • JOBS, COURTS & PUBLIC ACCOUNTABILITY —",
+      "separator": "— KARNATAKA • RECRUITMENT PROBE & THE STATE —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka recruitment plans, Lokayukta disciplinary inquiry and High Court directions on drug testing",
+      "ariaLabel": "Karnataka recruitment investigation, Bengaluru railway-station arrest and municipal bond issue",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "PTI / ThePrint",
-          "kicker": "KARNATAKA • PUBLIC EMPLOYMENT",
-          "headline": "STATE TARGETS FEBRUARY DEADLINE FOR 59,429 REMAINING GOVERNMENT APPOINTMENTS",
+          "source": "The Indian Express",
+          "kicker": "KARNATAKA • RECRUITMENT SCAM",
+          "headline": "ED SEEKS PRESIDENT’S SANCTION TO PROSECUTE SUSPENDED KPSC CHAIRMAN",
           "paragraphs": [
-            "Karnataka Chief Minister D.K. Shivakumar said appointment orders have been issued for 33,165 of 92,594 approved posts, with recruitment for the remaining 59,429 targeted for completion by January or February 2027, PTI reported.",
-            "The vacancies include teachers, police constables, civic workers and doctors. The government has asked departments to clear recruitment bottlenecks."
+            "The Enforcement Directorate has sought the President’s sanction to prosecute suspended Karnataka Public Service Commission chairman Shivashankarappa Sahukar and member B V Geetha in an alleged recruitment-bribery case, The Indian Express reported.",
+            "The agency filed a chargesheet alleging question-paper leaks in a veterinary officer recruitment exam. The allegations remain subject to court proceedings."
           ],
-          "moreUrl": "https://theprint.in/india/appointment-orders-for-92594-govt-posts-to-be-issued-by-jan-feb-2027-shivakumar/3127285/"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/ed-seeks-president-sanction-prosecute-kpsc-shivashankarappa-sahukar-geetha-11007952/lite/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Times of India / Karnataka Lokayukta",
-          "kicker": "BENGALURU • ANTI-CORRUPTION INQUIRY",
-          "headline": "LOKAYUKTA SUSPENDS DSP OVER ALLEGED ₹1 CRORE DEMAND INVOLVING BDA OFFICIAL",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • CRIME INVESTIGATION",
+          "headline": "POLICE ARREST MURDER SUSPECT AT BAIYAPPANAHALLI RAILWAY STATION",
           "paragraphs": [
-            "The Karnataka Lokayukta suspended Bengaluru division DSP Putta Obalareddy pending a disciplinary inquiry into alleged misconduct, including an unauthorised property-information probe involving a BDA official and a reported Rs 1 crore demand, The Times of India reported Wednesday.",
-            "The suspension follows an internal inquiry. The allegations remain subject to investigation."
+            "Bengaluru police arrested a man accused of murdering his estranged wife after keeping watch at four railway stations, The New Indian Express reported.",
+            "Officers traced him to Baiyappanahalli within a day of the killing, acting on information that he might try to travel to his hometown in Assam."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/lokayukta-suspends-dsp-over-misconduct-collecting-confidential-property-information-o-bda-official/amp_articleshow/136767611.cms"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/16/cops-keep-watch-at-four-railway-stations-in-bengaluru-nab-murder-accused-in-24-hours"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "LiveLaw / Karnataka High Court",
-          "kicker": "KARNATAKA • CRIMINAL JUSTICE",
-          "headline": "HIGH COURT SAYS UNAUTHORISED LAB REPORTS CANNOT SUPPORT NDPS CHARGESHEETS",
+          "source": "UrbanAcres / Prajavani",
+          "kicker": "BENGALURU • CIVIC FINANCE",
+          "headline": "BENGALURU RETURNS TO MUNICIPAL BOND MARKET WITH ₹200-CRORE ISSUE",
           "paragraphs": [
-            "The Karnataka High Court directed the State to notify government laboratories for urine testing in Narcotic Drugs and Psychotropic Substances Act cases, LiveLaw reported Tuesday.",
-            "Until government labs are notified, the State must authorise private labs. The court said reports from unauthorised hospitals cannot form the basis of chargesheets."
+            "Bengaluru has returned to the municipal bond market after 29 years, raising ₹200 crore to support elevated-corridor infrastructure, UrbanAcres reported, citing Prajavani.",
+            "The borrowing gives the city a route to raise institutional capital for projects while creating repayment obligations that depend on the corporation finances."
           ],
-          "moreUrl": "https://www.livelaw.in/amp/high-court/karnataka-high-court/karnataka-high-court-state-notify-labs-govt-private-hospitals-conducting-doping-test-562562"
+          "moreUrl": "https://urbanacres.in/bengalurus-rs-200-crore-bond-uacfb49e8c1c5635b4/"
         }
       ]
     },
     {
-      "separator": "— INDIA • TECHNOLOGY, AIR TRAVEL & HOUSEHOLD COSTS —",
+      "separator": "— INDIA • MINE RESCUE, VOTER ROLLS & TECHNOLOGY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India-led technology partnership, SpiceJet flight disruption and upcoming consumer price increases",
+      "ariaLabel": "India coal mine rescue, Supreme Court voter-roll deadline and high-value technology theft",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Press Information Bureau / Prime Minister’s Office",
-          "kicker": "INDIA • TECHNOLOGY & INTERNATIONAL PARTNERSHIPS",
-          "headline": "INDIA, AUSTRALIA AND CANADA LAUNCH FIRST ACITI LEADERS’ TECHNOLOGY SUMMIT",
+          "source": "Business Standard",
+          "kicker": "WEST BENGAL • MINE DISASTER",
+          "headline": "18 BODIES RECOVERED FROM CHINAKURI MINE; ABOUT 40 WORKERS STILL TRAPPED",
           "paragraphs": [
-            "India hosted the first leaders’ summit of the Australia–Canada–India Technology and Innovation Partnership in Miami on the sidelines of the G20, the Prime Minister’s Office said Tuesday.",
-            "The three countries set work on AI, semiconductor supply chains and talent development. India offered to host the first ACITI Innovates student and startup programme in 2027."
+            "Rescuers recovered all 18 bodies confirmed dead in the Chinakuri No. 3 underground mine explosion, while around 40 miners remained trapped in inaccessible sections, Business Standard reported early Thursday.",
+            "Specialists are working through toxic gases and debris to reach the remaining workers. Authorities have begun investigating the blast and the safety conditions at the mine."
           ],
-          "moreUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350125&lang=2&reg=48"
+          "moreUrl": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-ten-more-bodies-located-126121600253_1.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Economic Times",
-          "kicker": "INDIA • AIR TRAVEL",
-          "headline": "SPICEJET EXTENDS SCHEDULED-FLIGHT CANCELLATIONS THROUGH DECEMBER 31",
+          "source": "LiveLaw / Supreme Court of India",
+          "kicker": "INDIA • VOTER REGISTRATION",
+          "headline": "SUPREME COURT ASKS ECI TO EXTEND DELHI VOTER-ROLL DEADLINES",
           "paragraphs": [
-            "SpiceJet has extended cancellations of its scheduled flights through December 31 amid a cash and operational crisis, The Economic Times reported Wednesday, citing people familiar with the matter.",
-            "The airline also faces a setback after the Securities Appellate Tribunal rejected its appeal against suspension of trading in its shares over delayed financial disclosures."
+            "The Supreme Court asked the Election Commission to extend the deadline for submitting Delhi voter enumeration forms to December 31 and finalising the roll to January 31, 2027, LiveLaw reported.",
+            "The request followed concerns that voters had too little time to complete forms and that eligible names missing from the draft roll should be restored."
           ],
-          "moreUrl": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-scheduled-flight-cancellations-until-december-31-amid-operational-crisis/articleshow/136770287.cms"
+          "moreUrl": "https://www.livelaw.in/top-stories/delhi-sir-supreme-court-asks-eci-to-extend-deadline-to-submit-enumeration-forms-to-december-31-final-voter-roll-by-january-31-562808"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Economic Times",
-          "kicker": "INDIA • COST OF LIVING",
-          "headline": "COMPANIES PLAN JANUARY PRICE HIKES ACROSS ESSENTIALS, CARS AND ELECTRONICS",
+          "source": "The Week / PTI",
+          "kicker": "TECHNOLOGY • CARGO THEFT",
+          "headline": "TWO INDIAN-ORIGIN MEN ARRESTED IN US OVER $200 MILLION NVIDIA CHIP THEFT",
           "paragraphs": [
-            "Indian companies are preparing price increases of up to 10% across household essentials, vehicles, appliances and electronics from January as input costs rise, The Economic Times reported Wednesday.",
-            "Automakers and consumer brands say the increases will vary by product; appliance makers Voltas and Bosch Home Comfort have informed retailers of planned 5–8% hikes."
+            "Two men of Indian origin were arrested in California after police recovered Nvidia computing chips worth more than $200 million from stolen trucks, PTI reported.",
+            "The cargo was recovered after an attempted freeway escape led officers to one truck; investigators later found a second stolen trailer. The case highlights the high value and vulnerability of advanced AI hardware shipments."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/india/consumer-goods-prices-to-go-up-again-electronics-fmcg-auto-players-battle-rising-input-costs/articleshow/136770150.cms"
+          "moreUrl": "https://www.theweek.in/wire-updates/international/2026/12/16/two-indians-arrested-with-nvidia-chips-worth-over-usd-200-mn-in-stolen-trucks.amp.html"
         }
       ]
     },
     {
-      "separator": "— SPORT • IPL AUCTION, INDIA WOMEN & BENGALURU OPEN —",
+      "separator": "— SPORT • INDIA’S COMEBACK, WOMEN’S CRICKET & BENGALURU —",
       "className": "news-section sports-section",
-      "ariaLabel": "IPL 2027 player auction, India women’s opening ODI in South Africa and Bengaluru Open entry list",
+      "ariaLabel": "India cricket wins, Bengaluru volleyball and the women’s ODI series",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Economic Times / BCCI",
-          "kicker": "CRICKET • IPL 2027 PLAYER AUCTION",
-          "headline": "IPL MINI-AUCTION IN GOA SET TO SHAPE ALL 10 TEAMS FOR 2027",
+          "source": "Hindustan Times",
+          "kicker": "CRICKET • INDIA VS SRI LANKA",
+          "headline": "ROHIT’S 179 POWERS INDIA TO 96-RUN WIN; ODI SERIES LEVEL IN BENGALURU",
           "paragraphs": [
-            "The IPL 2027 mini-auction is scheduled for Wednesday at ITC Grand Goa, with all 10 franchises set to bid for players ahead of the new season, The Economic Times reported.",
-            "Royal Challengers Bengaluru are among the teams with places to fill as franchises complete their squads."
+            "Rohit Sharma struck 179 from 122 balls as India posted 397 and beat Sri Lanka by 96 runs at M Chinnaswamy Stadium, levelling the three-match series 1–1, Hindustan Times reported.",
+            "The result sets up a series decider in Ahmedabad on Saturday. India had lost the opening ODI in Visakhapatnam."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-set-for-december-16-in-goa-bcci-informs-all-10-franchises-team-briefing-on-december-15/articleshow/135016470.cms"
+          "moreUrl": "https://www.hindustantimes.com/cricket/india-vs-sri-lanka-live-updates-2nd-odi-ind-vs-sl-updates-match-scorecard-today-december-16-chinnaswamy-bengaluru-101797391246086.html"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "BCCI",
-          "kicker": "CRICKET • INDIA WOMEN IN SOUTH AFRICA",
-          "headline": "INDIA WOMEN OPEN THREE-MATCH ODI SERIES AGAINST SOUTH AFRICA IN PAARL",
+          "source": "News On AIR",
+          "kicker": "CRICKET • INDIA WOMEN",
+          "headline": "HARMANPREET CENTURY LIFTS INDIA WOMEN TO 80-RUN ODI WIN",
           "paragraphs": [
-            "India Women begin a three-match ODI series against South Africa at Boland Park in Paarl on Wednesday, according to the BCCI schedule.",
-            "The first ball is scheduled for 1:30 p.m. India time, beginning a series in the ICC Women’s Championship."
+            "India beat hosts South Africa by 80 runs in the opening match of their three-game ODI series in Paarl, News On AIR reported Wednesday.",
+            "Captain Harmanpreet Kaur’s century led the visitors’ strong batting performance as India took an early lead in the series."
           ],
-          "moreUrl": "https://www.bcci.tv/matches/b35adb8b-560a-49f9-9416-ede384a819f5/south-africa-women-vs-india-women/match-details"
+          "moreUrl": "https://newsonair.gov.in/womens-cricket-india-beat-hosts-south-africa-by-80-runs-in-first-odi-of-three-match-series-in-paarl/"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "IANS / TheHawk",
-          "kicker": "BENGALURU • TENNIS",
-          "headline": "NAGAL LEADS FOUR INDIANS INTO BENGALURU OPEN 2027 MAIN DRAW",
+          "source": "Rediff / PTI",
+          "kicker": "VOLLEYBALL • BENGALURU TORPEDOES",
+          "headline": "DEFENDING CHAMPIONS SWEEP DELHI TOOFANS IN PRIME VOLLEYBALL LEAGUE",
           "paragraphs": [
-            "Sumit Nagal, Karan Singh, Digvijay Pratap Singh and Manas Dhamne have direct entry into the Bengaluru Open 2027 main draw, IANS reported Tuesday.",
-            "Defending champion Pedro Martinez will return for the ATP Challenger 125 tournament at S.M. Krishna Tennis Stadium from January 4 to 9."
+            "Bengaluru Torpedoes defeated Delhi Toofans in straight sets on Day 17 of the Prime Volleyball League, with American attacker Brandon Rattray leading the champions, PTI reported.",
+            "The result strengthened the Bengaluru side’s push in the league as it seeks to defend its title."
           ],
-          "moreUrl": "https://www.thehawk.in/news/sports/tennis/pedro-martinez-leads-bengaluru-open-2027-field-four-indians-secure-direct-main-draw-entry"
+          "moreUrl": "https://www.rediff.com/sports/report/brandon-rattray-stars-as-bengaluru-torpedoes-clinch-dominant-win/20261216.htm"
         }
       ]
     }
