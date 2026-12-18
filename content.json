@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 19–30°C. No warning in force.",
+    "weatherSummary": "Morning mist, then partly cloudy. Bengaluru: 18–30°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, THURSDAY, DECEMBER 17, 2026",
+    "dateline": "BENGALURU, FRIDAY, DECEMBER 18, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy in Bengaluru. Temperatures: 19–30°C; no warning is in force.",
+    "text": "Morning mist is expected, followed by partly cloudy skies. Temperatures: 18–30°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "PTI / The Week",
-    "kicker": "PUNJAB • POLITICAL VIOLENCE",
-    "headline": "MOHALI CONGRESS CHIEF KAMAL KISHORE SHARMA SHOT DEAD OUTSIDE PARTY OFFICE",
-    "deck": "The 62-year-old district president was killed in Chandigarh as senior Congress leaders met inside the party headquarters; police are investigating the attack.",
+    "source": "The Indian Express",
+    "kicker": "GULF OF ADEN • MARITIME EMERGENCY",
+    "headline": "TWO INDIAN SEAFARERS AMONG FOUR REPORTED MISSING AFTER MT LILAC SINKS",
+    "deck": "Nineteen of the vessel’s 23 crew members were rescued after the ship sank off Djibouti; search operations are under way for those missing.",
     "paragraphs": [
-      "Kamal Kishore Sharma, president of the Mohali District Congress Committee, was shot dead outside Punjab Congress Bhawan in Chandigarh on Wednesday, PTI reported. Unidentified assailants reportedly opened fire on his vehicle as he arrived for a party meeting.",
-      "Senior Congress figures were inside the office at the time. Police have begun investigating the killing, which has intensified scrutiny of law and order in Punjab ahead of next year’s Assembly election."
+      "The oil tanker MT Lilac sank in the Gulf of Aden after an incident off Djibouti, with two Indian seafarers among four people reported missing, The Indian Express reported. Nineteen crew members were rescued.",
+      "Union Shipping Minister Sarbananda Sonowal said Indian authorities were coordinating with Djibouti and the ship’s operator. The circumstances of the sinking and the search for the missing crew remain under investigation."
     ],
-    "moreUrl": "https://www.theweek.in/wire-updates/national/2026/12/16/punjab-congress-leader-shot-dead-outside-party-office-in-chandigarh1.html"
+    "moreUrl": "https://indianexpress.com/article/india/indians-missing-tanker-mt-lilac-sinks-gulf-of-aden-djibouti-sarbananda-sonowal-11009932/"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "India Today / BWSSB",
-    "kicker": "BENGALURU • WATER CONSERVATION",
-    "headline": "BWSSB BANS CAUVERY WATER FOR POOLS AND CAR WASHES, SETS ₹5,000 FINE",
-    "subhead": "The new restrictions also cover other non-essential uses and require water-saving fittings at public premises by December 30.",
+    "source": "The Bengaluru Live / South Western Railway",
+    "kicker": "BENGALURU • RAIL COMMUTE",
+    "headline": "BENGALURU CANTONMENT WORKS DIVERT TRAINS; SOME SERVICES SKIP THE STATION",
+    "subhead": "Redevelopment work is changing routes through December 23, with select trains terminating at Bagalkot and others diverted via alternate Bengaluru stations.",
     "paragraphs": [
-      "The Bangalore Water Supply and Sewerage Board has restricted the use of drinking water for swimming pools, vehicle washing and other non-essential purposes, citing weak rainfall and falling groundwater levels, India Today reported Wednesday.",
-      "Violators may face a ₹5,000 fine. Commercial complexes, malls, temples, hotels and restaurants have until December 30 to install flow restrictors or aerators on cleaning taps."
+      "South Western Railway has diverted several services while work proceeds on Foot Overbridge 1 and the air concourse at Bengaluru Cantonment, The Bengaluru Live reported. Affected trains skip the station on specified dates through December 23.",
+      "Some Yesvantpur–Vijayapura services and Hubballi passenger trains are curtailed at Bagalkot on December 18. Passengers should check the railway’s latest service notices before travelling."
     ],
-    "moreUrl": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-water-restrictions-bwssb-cauvery-water-ban-fine-3062845-2026-12-16"
+    "moreUrl": "https://thebengalurulive.com/bengaluru-cantt-trains-diverted-dec-17-23-vijayapura-bagalkot-partial-cancellation-special-trains-nizamuddin-mangaluru/"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • CIVIC POLLS, AIRPORT PLANS & ROAD SAFETY —",
+      "separator": "— BENGALURU • COMMUTES, CAB SAFETY & METRO —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru civic poll schedule, second airport proposal and road-rage arrests",
+      "ariaLabel": "Bengaluru railway diversions, airport cab attack and Namma Metro travel-time clarification",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "BENGALURU • CIVIC ELECTIONS",
-          "headline": "KARNATAKA SEC TO PLACE GBA POLL SCHEDULE BEFORE SUPREME COURT",
+          "source": "The Indian Express",
+          "kicker": "BENGALURU • AIRPORT CAB ROW",
+          "headline": "GREEN SM ELECTRIC CAB ATTACKED NEAR KEMPEGOWDA AIRPORT",
           "paragraphs": [
-            "The State Election Commission was expected to submit a schedule and undertaking for elections to Bengaluru’s five city corporations to the Supreme Court, The New Indian Express reported.",
-            "The court has directed that the long-delayed polls be completed by February. The SEC’s timeline was expected to set out pre-election work and a notification date."
+            "A group allegedly intercepted a Green SM electric cab near Galamma Circle, damaged it with stones, assaulted its driver and burned his uniform, The Indian Express reported.",
+            "Police registered a case against unidentified people. The incident followed objections from local taxi operators to the Vietnamese-backed ride-hailing service and its licence."
           ],
-          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/16/karnataka-election-commission-to-submit-gba-poll-schedule-to-sc-today"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-airport-green-sm-cab-vandalised-taxi-union-fare-row-11009952/"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The News Minute",
-          "kicker": "BENGALURU • AIRPORT EXPANSION",
-          "headline": "KARNATAKA TO SEND SECOND BENGALURU AIRPORT PROPOSAL TO CENTRE",
+          "source": "Vijaya Karnataka",
+          "kicker": "BENGALURU • NAMMA METRO",
+          "headline": "BMRCL CLARIFIES 230-MINUTE METRO JOURNEY LIMIT",
           "paragraphs": [
-            "Deputy Chief Minister D K Shivakumar said Karnataka plans to submit its proposal for a second international airport serving Bengaluru to the Union government within two days, The News Minute reported.",
-            "The Airports Authority of India previously examined three possible sites. The state has sought early site clearance and resolution of the existing airport’s exclusivity clause."
+            "Bengaluru Metro Rail Corporation said the maximum permitted journey time is 230 minutes, with up to 60 minutes allowed at a single station, Vijaya Karnataka reported.",
+            "The clarification followed public questions about overstay penalties. A charge of ₹50 per hour applies beyond the limit, capped at ₹100."
           ],
-          "moreUrl": "https://www.thenewsminute.com/karnataka/karnataka-to-submit-proposal-for-bengalurus-second-airport-within-two-days"
+          "moreUrl": "https://vijaykarnataka.com/news/bengaluru-city/bengaluru-namma-metro-3-new-rule-maximum-travel-duration-increased-to-230-minutes-relief-for-passengers/articleshow/136827507.cms"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Moneycontrol / PTI",
-          "kicker": "BENGALURU • ROAD SAFETY",
-          "headline": "THREE HELD AFTER VIRAL VIDEO SHOWS TCS ENGINEER ASSAULTED IN ROAD-RAGE ATTACK",
+          "source": "PTI / ThePrint",
+          "kicker": "KARNATAKA • POLITICAL PROTEST",
+          "headline": "KARNATAKA CONGRESS TO PROTEST CENTRE’S FUNDING AND DROUGHT RESPONSE",
           "paragraphs": [
-            "Police arrested three men accused of attacking a 33-year-old TCS software engineer with a stone and an iron lever rod after a road dispute in Bengaluru, PTI reported.",
-            "The victim suffered head injuries. Footage of the alleged assault circulated widely online, prompting renewed concern over street violence and road rage."
+            "The Karnataka Pradesh Congress Committee is holding a protest at Bengaluru’s Freedom Park on December 18 over drought relief, fund allocations and development projects, PTI reported.",
+            "State Congress president B K Hariprasad said Chief Minister D K Shivakumar, former chief minister Siddaramaiah and other senior leaders would attend."
           ],
-          "moreUrl": "https://www.moneycontrol.com/city/bengaluru-tcs-engineer-assaulted-with-stone-rod-after-asking-auto-driver-to-clear-road-3-held-article-14105081.html"
+          "moreUrl": "https://theprint.in/india/karnataka-cong-to-hold-protest-against-centres-stepmotherly-treatment-on-dec-18/3129389/?amp="
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • RECRUITMENT PROBE & THE STATE —",
+      "separator": "— KARNATAKA • GLOBAL TIES & CLEAN ENERGY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka recruitment investigation, Bengaluru railway-station arrest and municipal bond issue",
+      "ariaLabel": "Karnataka-Maryland cooperation, Bengaluru rooftop solar plan and farmer insurance deadline",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
+          "source": "The Bengaluru Live",
+          "kicker": "KARNATAKA • INTERNATIONAL COOPERATION",
+          "headline": "KARNATAKA AND MARYLAND SIGN COOPERATION PACT ON QUANTUM, AI AND START-UPS",
+          "paragraphs": [
+            "Karnataka and the US state of Maryland signed a joint declaration covering cooperation in quantum technology, artificial intelligence, start-ups and mobility, The Bengaluru Live reported.",
+            "The agreement was signed during Maryland Lieutenant Governor Aruna Miller’s visit, with state IT and biotechnology minister Priyank Kharge representing Karnataka."
+          ],
+          "moreUrl": "https://thebengalurulive.com/karnataka-maryland-joint-declaration-of-intent-quantum-ai-startup-mobility-aruna-miller-priyank-kharge/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Bengaluru Live",
+          "kicker": "BENGALURU • MUNICIPAL ENERGY",
+          "headline": "NORTH CITY CORPORATION PLANS 641-KW ROOFTOP SOLAR INSTALLATION",
+          "paragraphs": [
+            "Bengaluru North City Corporation has approved a plan for rooftop solar systems with a combined capacity of 641 kilowatts, at an estimated cost of ₹4.46 crore, The Bengaluru Live reported.",
+            "The proposed installations would add renewable power generation across civic buildings."
+          ],
+          "moreUrl": "https://thebengalurulive.com/bengaluru-north-city-corporation-641-kw-rooftop-solar-446-lakh-plan/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
           "source": "The Indian Express",
-          "kicker": "KARNATAKA • RECRUITMENT SCAM",
-          "headline": "ED SEEKS PRESIDENT’S SANCTION TO PROSECUTE SUSPENDED KPSC CHAIRMAN",
+          "kicker": "KARNATAKA • ELEPHANT CORRIDORS",
+          "headline": "STATE TO PRESS CENTRE FOR ELEPHANT UNDERPASSES ON NH-75",
           "paragraphs": [
-            "The Enforcement Directorate has sought the President’s sanction to prosecute suspended Karnataka Public Service Commission chairman Shivashankarappa Sahukar and member B V Geetha in an alleged recruitment-bribery case, The Indian Express reported.",
-            "The agency filed a chargesheet alleging question-paper leaks in a veterinary officer recruitment exam. The allegations remain subject to court proceedings."
+            "Karnataka will urge the Centre to expedite dedicated elephant underpasses on the Hassan–Maranahally stretch of National Highway 75, after a feasibility study found crossings could be built, The Indian Express reported.",
+            "The proposed structures aim to reconnect elephant routes disrupted by highway widening and reduce dangerous encounters between wildlife and nearby communities."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/ed-seeks-president-sanction-prosecute-kpsc-shivashankarappa-sahukar-geetha-11007952/lite/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The New Indian Express",
-          "kicker": "BENGALURU • CRIME INVESTIGATION",
-          "headline": "POLICE ARREST MURDER SUSPECT AT BAIYAPPANAHALLI RAILWAY STATION",
-          "paragraphs": [
-            "Bengaluru police arrested a man accused of murdering his estranged wife after keeping watch at four railway stations, The New Indian Express reported.",
-            "Officers traced him to Baiyappanahalli within a day of the killing, acting on information that he might try to travel to his hometown in Assam."
-          ],
-          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/16/cops-keep-watch-at-four-railway-stations-in-bengaluru-nab-murder-accused-in-24-hours"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "UrbanAcres / Prajavani",
-          "kicker": "BENGALURU • CIVIC FINANCE",
-          "headline": "BENGALURU RETURNS TO MUNICIPAL BOND MARKET WITH ₹200-CRORE ISSUE",
-          "paragraphs": [
-            "Bengaluru has returned to the municipal bond market after 29 years, raising ₹200 crore to support elevated-corridor infrastructure, UrbanAcres reported, citing Prajavani.",
-            "The borrowing gives the city a route to raise institutional capital for projects while creating repayment obligations that depend on the corporation finances."
-          ],
-          "moreUrl": "https://urbanacres.in/bengalurus-rs-200-crore-bond-uacfb49e8c1c5635b4/"
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-nh-75-elephant-underpasses-hassan-ramya-nitin-gadkari-nhai-dpr-11009851/"
         }
       ]
     },
     {
-      "separator": "— INDIA • MINE RESCUE, VOTER ROLLS & TECHNOLOGY —",
+      "separator": "— INDIA • DEFENCE, DIPLOMACY & RAIL —",
       "className": "news-section foreign-section",
-      "ariaLabel": "India coal mine rescue, Supreme Court voter-roll deadline and high-value technology theft",
+      "ariaLabel": "Indian Navy vessel commissioning, India-Belgium strategic partnership and new Kashmir Vande Bharat service",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "Business Standard",
-          "kicker": "WEST BENGAL • MINE DISASTER",
-          "headline": "18 BODIES RECOVERED FROM CHINAKURI MINE; ABOUT 40 WORKERS STILL TRAPPED",
+          "source": "Press Information Bureau / Ministry of Defence",
+          "kicker": "VISAKHAPATNAM • NAVAL COMMISSIONING",
+          "headline": "NAVY TO INDUCT INS AMINI AND DIVING SUPPORT CRAFT DSC A22",
           "paragraphs": [
-            "Rescuers recovered all 18 bodies confirmed dead in the Chinakuri No. 3 underground mine explosion, while around 40 miners remained trapped in inaccessible sections, Business Standard reported early Thursday.",
-            "Specialists are working through toxic gases and debris to reach the remaining workers. Authorities have begun investigating the blast and the safety conditions at the mine."
+            "The Indian Navy is commissioning the indigenously built anti-submarine warfare craft Amini and Diving Support Craft A22 at Visakhapatnam on December 18, the Defence Ministry said.",
+            "Amini is designed to detect and counter underwater threats in coastal waters; A22 supports underwater inspection, repair and salvage operations."
           ],
-          "moreUrl": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-ten-more-bodies-located-126121600253_1.html"
+          "moreUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351051&lang=1&reg=22"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "LiveLaw / Supreme Court of India",
-          "kicker": "INDIA • VOTER REGISTRATION",
-          "headline": "SUPREME COURT ASKS ECI TO EXTEND DELHI VOTER-ROLL DEADLINES",
+          "source": "The Indian Express",
+          "kicker": "INDIA • BELGIUM PARTNERSHIP",
+          "headline": "MODI MEETS BELGIAN KING AFTER STRATEGIC PARTNERSHIP AGREEMENT",
           "paragraphs": [
-            "The Supreme Court asked the Election Commission to extend the deadline for submitting Delhi voter enumeration forms to December 31 and finalising the roll to January 31, 2027, LiveLaw reported.",
-            "The request followed concerns that voters had too little time to complete forms and that eligible names missing from the draft roll should be restored."
+            "Prime Minister Narendra Modi met Belgium’s King Philippe in Brussels after the two countries elevated bilateral ties to a strategic partnership, The Indian Express reported.",
+            "The leaders discussed expanding cooperation and creating new opportunities across their bilateral relationship."
           ],
-          "moreUrl": "https://www.livelaw.in/top-stories/delhi-sir-supreme-court-asks-eci-to-extend-deadline-to-submit-enumeration-forms-to-december-31-final-voter-roll-by-january-31-562808"
+          "moreUrl": "https://indianexpress.com/article/india/modi-meets-belgian-king-day-after-strategic-ties-pact-11010632/"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Week / PTI",
-          "kicker": "TECHNOLOGY • CARGO THEFT",
-          "headline": "TWO INDIAN-ORIGIN MEN ARRESTED IN US OVER $200 MILLION NVIDIA CHIP THEFT",
+          "source": "The Indian Express",
+          "kicker": "JAMMU & KASHMIR • RAIL CONNECTIVITY",
+          "headline": "THIRD VANDE BHARAT SERVICE TO KASHMIR TO BEGIN COMMERCIAL RUN",
           "paragraphs": [
-            "Two men of Indian origin were arrested in California after police recovered Nvidia computing chips worth more than $200 million from stolen trucks, PTI reported.",
-            "The cargo was recovered after an attempted freeway escape led officers to one truck; investigators later found a second stolen trailer. The case highlights the high value and vulnerability of advanced AI hardware shipments."
+            "A third Vande Bharat service connecting Jammu and Kashmir was flagged off, with regular commercial operations from both directions due to start on December 19, The Indian Express reported.",
+            "The train is scheduled to operate six days a week, with Wednesday as its weekly rest day."
           ],
-          "moreUrl": "https://www.theweek.in/wire-updates/international/2026/12/16/two-indians-arrested-with-nvidia-chips-worth-over-usd-200-mn-in-stolen-trucks.amp.html"
+          "moreUrl": "https://indianexpress.com/article/india/third-jammu-kashmir-vande-bharat-service-flagged-off-know-why-it-was-needed-11010588/"
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA’S COMEBACK, WOMEN’S CRICKET & BENGALURU —",
+      "separator": "— SPORT • BENGALURU FOOTBALL & INDIAN SQUASH —",
       "className": "news-section sports-section",
-      "ariaLabel": "India cricket wins, Bengaluru volleyball and the women’s ODI series",
+      "ariaLabel": "Bengaluru FC draw, India’s first World Squash Team medal and PV Sindhu coaching change",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
           "source": "Hindustan Times",
-          "kicker": "CRICKET • INDIA VS SRI LANKA",
-          "headline": "ROHIT’S 179 POWERS INDIA TO 96-RUN WIN; ODI SERIES LEVEL IN BENGALURU",
+          "kicker": "FOOTBALL • INDIAN SUPER LEAGUE",
+          "headline": "PEROVIĆ BRACE HELPS BENGALURU FC DRAW 3–3 WITH EAST BENGAL",
           "paragraphs": [
-            "Rohit Sharma struck 179 from 122 balls as India posted 397 and beat Sri Lanka by 96 runs at M Chinnaswamy Stadium, levelling the three-match series 1–1, Hindustan Times reported.",
-            "The result sets up a series decider in Ahmedabad on Saturday. India had lost the opening ODI in Visakhapatnam."
+            "Bengaluru FC and East Bengal shared six goals in a 3–3 Indian Super League draw, with Perović scoring twice, Hindustan Times reported.",
+            "The result kept Bengaluru unbeaten but denied the league leaders a chance to open a gap at the top of the table."
           ],
-          "moreUrl": "https://www.hindustantimes.com/cricket/india-vs-sri-lanka-live-updates-2nd-odi-ind-vs-sl-updates-match-scorecard-today-december-16-chinnaswamy-bengaluru-101797391246086.html"
+          "moreUrl": "https://www.hindustantimes.com/sports/football/perovi-brace-helps-bengaluru-fc-secure-draw-in-six-goal-thriller-against-east-bengal-101797525172715.html"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "News On AIR",
-          "kicker": "CRICKET • INDIA WOMEN",
-          "headline": "HARMANPREET CENTURY LIFTS INDIA WOMEN TO 80-RUN ODI WIN",
+          "source": "Hindustan Times",
+          "kicker": "BADMINTON • BENGALURU TALENT",
+          "headline": "BENGALURU JUNIOR CHAMPION SHAINA MANIMUTHU SETS SIGHTS ON SENIOR CIRCUIT",
           "paragraphs": [
-            "India beat hosts South Africa by 80 runs in the opening match of their three-game ODI series in Paarl, News On AIR reported Wednesday.",
-            "Captain Harmanpreet Kaur’s century led the visitors’ strong batting performance as India took an early lead in the series."
+            "Bengaluru shuttler Shaina Manimuthu is preparing for the Senior National Championships after a breakthrough year that included a junior national title and strong international results, Hindustan Times reported.",
+            "The 15-year-old trains at the city’s Centre for Badminton Excellence and will compete in Bhubaneswar before targeting more senior events next year."
           ],
-          "moreUrl": "https://newsonair.gov.in/womens-cricket-india-beat-hosts-south-africa-by-80-runs-in-first-odi-of-three-match-series-in-paarl/"
+          "moreUrl": "https://www.hindustantimes.com/sports/badminton/national-junior-badminton-champ-shaina-ready-for-senior-test-after-breakthrough-year-101797471887672-amp.html"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "Rediff / PTI",
-          "kicker": "VOLLEYBALL • BENGALURU TORPEDOES",
-          "headline": "DEFENDING CHAMPIONS SWEEP DELHI TOOFANS IN PRIME VOLLEYBALL LEAGUE",
+          "source": "Hindustan Times",
+          "kicker": "BADMINTON • PV SINDHU",
+          "headline": "SINDHU’S COACH IRWANSYAH TO LEAVE INDIA AFTER CONTRACT ENDS",
           "paragraphs": [
-            "Bengaluru Torpedoes defeated Delhi Toofans in straight sets on Day 17 of the Prime Volleyball League, with American attacker Brandon Rattray leading the champions, PTI reported.",
-            "The result strengthened the Bengaluru side’s push in the league as it seeks to defend its title."
+            "Indonesian coach Irwansyah will leave India at the end of December after the Badminton Association of India did not renew his contract, Hindustan Times reported.",
+            "He worked with two-time Olympic medallist P V Sindhu and Bengaluru-based shuttler Ayush Shetty. The association has begun considering replacements."
           ],
-          "moreUrl": "https://www.rediff.com/sports/report/brandon-rattray-stars-as-bengaluru-torpedoes-clinch-dominant-win/20261216.htm"
+          "moreUrl": "https://www.hindustantimes.com/sports/badminton/sindhu-coach-irwansyahs-contract-not-renewed-101797496659515.html"
         }
       ]
     }
