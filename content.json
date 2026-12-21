@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 19–29°C. No warning in force.",
+    "weatherSummary": "Morning mist, then partly cloudy. Bengaluru: 17–29°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, SATURDAY, DECEMBER 19, 2026",
+    "dateline": "BENGALURU, MONDAY, DECEMBER 21, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast. Temperatures: 19–29°C; no warning is in force.",
+    "text": "Morning mist, then partly cloudy skies. Temperatures: 17–29°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "India Today",
-    "kicker": "KODAGU • HUMAN–WILDLIFE CONFLICT",
-    "headline": "FOUR PLANTATION WORKERS KILLED IN WILD ELEPHANT ATTACK IN KODAGU",
-    "deck": "The workers were reportedly on their way to a plantation in Biluru village when the elephant struck; the deaths have renewed demands for action on conflict in the region.",
+    "moreUrl": "https://indianexpress.com/section/sports/cricket/?content_id=38689",
+    "source": "The Indian Express",
+    "deck": "Shubman Gill and Virat Kohli struck centuries as India chased the target to clinch the ODI series 2–1 in Ahmedabad.",
+    "kicker": "CRICKET • INDIA VS SRI LANKA",
+    "headline": "GILL AND KOHLI HUNDREDS POWER INDIA TO NINE-WICKET WIN AND SERIES VICTORY",
     "paragraphs": [
-      "Four people were killed when a wild elephant attacked plantation workers in Biluru village in Karnataka’s Kodagu district, India Today reported Friday night. The victims were reportedly travelling to work at a plantation.",
-      "The deaths triggered protests and fresh calls from residents for measures to prevent human–elephant encounters. Forest and police officials visited the area after the attack."
-    ],
-    "moreUrl": "https://www.indiatoday.in/india/karnataka/story/karnataka-elephant-attack-kills-four-plantation-workers-triggers-protests-3064490-2026-12-18"
+      "Shubman Gill and Virat Kohli scored hundreds as India defeated Sri Lanka by nine wickets in the third ODI at Ahmedabad, clinching the series 2–1.",
+      "The result capped the three-match series with a dominant chase after the sides shared the first two games."
+    ]
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
     "source": "Associated Press",
-    "kicker": "WEST BENGAL • MINE DISASTER",
-    "headline": "CHINAKURI MINE BLAST DEATH TOLL RISES TO 42 AS RESCUE RESUMES",
-    "subhead": "The mine’s ventilation system was repaired after damage halted the search; officials have given conflicting estimates of how many workers remain missing.",
+    "kicker": "INDIA-PAKISTAN • BORDER",
+    "headline": "INDIA AND PAKISTAN SUMMON ENVOYS AFTER BORDER SHOOTING",
+    "subhead": "The two governments gave sharply different accounts of a fatal incident in Punjab, escalating tensions with reciprocal diplomatic protests.",
     "paragraphs": [
-      "Rescuers located nine more bodies after a blast at the Chinakuri No. 3 coal mine, taking the reported death toll to 42, The Associated Press reported Friday. The owner said rescue work resumed after repairs to a damaged ventilation fan.",
-      "The number of workers still missing remains unclear. Investigators are examining the explosion and the mine’s safety systems."
+      "India and Pakistan summoned each other senior diplomats Sunday after a shooting near the border in Punjab, with Islamabad describing the dead man as a farmer and New Delhi calling him an armed intruder.",
+      "The competing accounts underscore strained relations between the neighbours following last year military conflict."
     ],
-    "moreUrl": "https://apnews.com/article/ac731228e358c4618576d9e6d4d056ce"
+    "moreUrl": "https://apnews.com/article/7a89279ae7db5828581c3f47d5703300"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • CIVIC SERVICES, POLLS & PUBLIC SAFETY —",
+      "separator": "— BENGALURU • PROPERTY, SAFETY & CIVIC LIFE —",
       "className": "lower-page-grid",
-      "ariaLabel": "New building approval system, proposed civic election dates and Bengaluru murder investigation",
+      "ariaLabel": "Property tax notices, food safety checks and road upgrades",
       "stories": [
         {
+          "source": "The New Indian Express",
+          "moreUrl": "https://www.newindianexpress.com/amp/story/cities/bengaluru/2026/Dec/19/23k-bengaluru-properties-face-tax-notices",
           "className": "lower-column",
+          "kicker": "BENGALURU • PROPERTY TAX",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU • BUILDING APPROVALS",
-          "headline": "GBA ROLLS OUT ONLINE BUILDING PLAN APPROVALS IN 15 TO 30 MINUTES",
+          "headline": "23,000 BENGALURU PROPERTY OWNERS FACE TAX NOTICES",
           "paragraphs": [
-            "The Greater Bengaluru Authority launched Nambike Nakshe 2.0 across the city’s five corporations, with automated approvals for eligible building plans designed to take 15 to 30 minutes, The Times of India reported.",
-            "The system checks ownership, tax, land use and other records. Approvals can be cancelled if applicants submit false information, and the authority plans drone-based verification."
-          ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/greater-bengaluru-authoritys-online-system-to-ok-building-plans-within-30-mins/amp_articleshow/136826635.cms"
+            "GBA officials issued notices after identifying properties allegedly reporting less built-up area, with estimated additional dues of ₹687 crore.",
+            "About 11,000 owners have filed objections. Officials said objections should be examined before dues are recovered."
+          ]
         },
         {
+          "source": "ETV Bharat",
+          "moreUrl": "https://www.etvbharat.com/en/!state/four-food-establishments-in-bengaluru-temporarily-shut-over-safety-violations-enn26121903330",
           "className": "lower-column center-border",
+          "kicker": "BENGALURU • FOOD SAFETY",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • CIVIC ELECTIONS",
-          "headline": "AFTER 11 YEARS, BENGALURU POLLS COULD BE HELD IN FEBRUARY OR MARCH",
+          "headline": "FOUR MALL FOOD OUTLETS TEMPORARILY SHUT AFTER SAFETY CHECKS",
           "paragraphs": [
-            "The Karnataka State Election Commission has proposed February 22 or March 12, 2027, for elections to Bengaluru’s five city corporations, The Indian Express reported.",
-            "The commission told the Supreme Court that completing voter-roll work and the election process before February 15 would breach statutory timelines. The final date is for the court to decide."
-          ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/gba-civic-polls-february-22-march-12-supreme-court-11010340/"
+            "Food safety teams suspended four Bengaluru mall food establishments following inspections on December 18 and 19.",
+            "Officials checked 45 establishments across five malls and cited reused cooking oil and hygiene lapses."
+          ]
         },
         {
+          "source": "The New Indian Express",
+          "moreUrl": "https://www.newindianexpress.com/amp/story/cities/bengaluru/2026/Dec/20/four-year-old-boy-dies-after-speeding-motorcycle-knocks-him-down-in-bengaluru",
           "className": "lower-column",
+          "kicker": "BENGALURU • ROAD SAFETY",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • CRIME INVESTIGATION",
-          "headline": "ENGINEER ARRESTED AFTER WIFE IS MURDERED IN BENGALURU FLAT",
+          "headline": "FOUR-YEAR-OLD DIES AFTER MOTORCYCLE HIT-AND-RUN IN RACHENAHALLI",
           "paragraphs": [
-            "Police arrested a Bengaluru engineer accused of murdering his 22-year-old wife and setting her body on fire at their Akshaya Nagar flat, The Indian Express reported.",
-            "Their one-and-a-half-year-old child was found unharmed in the home and rescued. Police said they suspect the killing was planned; the allegations are under investigation."
-          ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-engineer-murder-arson-arrest-dowry-dispute-11011841/"
+            "A four-year-old boy died after a speeding motorcycle allegedly struck him while he was returning from school in Rachenahalli; police arrested the rider.",
+            "The incident took place on Friday. Hennur traffic police traced the motorcycle through its registration number, The New Indian Express reported."
+          ]
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • COURTS & HUMAN RIGHTS —",
+      "separator": "— KARNATAKA • LOCAL GOVERNANCE & PUBLIC SERVICES —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Interim bail for accused Karnataka MLA, NHRC hearing and Supreme Court order in Vijay Mallya case",
+      "ariaLabel": "Panchayat funding, civic appointments and Anganwadi protests",
       "stories": [
         {
+          "source": "Deccan Chronicle",
+          "moreUrl": "https://www.deccanchronicle.com/southern-states/karnataka/central-funds-no-show-karnataka-releases-rs-250-crore-for-drought-relief-2015497",
           "className": "section-lead",
+          "kicker": "KARNATAKA • PANCHAYAT FUNDING",
           "headlineClass": "section-headline",
-          "source": "Bar and Bench",
-          "kicker": "KARNATAKA • POLITICS AND JUSTICE",
-          "headline": "HIGH COURT GIVES ACCUSED BJP MLA TWO-DAY INTERIM ANTICIPATORY BAIL",
+          "headline": "STATE RELEASES ₹250 CRORE TO PANCHAYATS AMID GRANT DELAY",
           "paragraphs": [
-            "The Karnataka High Court granted BJP MLA Prabhu Chavan two days of interim anticipatory bail in the murder case of RTI activist Deepak Patil, Bar and Bench reported.",
-            "The temporary relief allows Chavan to attend the state Assembly’s special session on December 21 and 22. The court will consider the wider bail plea after hearing objections."
-          ],
-          "moreUrl": "https://www.barandbench.com/news/litigation/karnataka-high-court-grants-2-day-anticipatory-bail-to-murder-accused-bjp-mla-prabhu-chavan"
+            "Karnataka released ₹250 crore from its own resources to 5,927 gram panchayats as central 15th Finance Commission grants remain delayed.",
+            "The interim release is intended to support local bodies while the state awaits the larger grant tranche."
+          ]
         },
         {
+          "source": "Vishwavani",
+          "moreUrl": "https://www.vishwavani.news/karnataka/",
           "className": "section-brief",
+          "kicker": "KARNATAKA • BOARDS AND CORPORATIONS",
           "headlineClass": "lower-headline",
-          "source": "National Human Rights Commission",
-          "kicker": "BENGALURU • HUMAN RIGHTS",
-          "headline": "NHRC HEARS 57 KARNATAKA CASES; 31 CLOSED AFTER COMPLIANCE",
+          "headline": "STATE ENDS TENURE OF BOARD HEADS AFTER TWO YEARS",
           "paragraphs": [
-            "The National Human Rights Commission concluded a two-day open hearing in Bengaluru, reviewing 57 alleged human-rights violations and closing 31 cases after finding its directions had been met.",
-            "The Commission said it raised concerns with state officials and civil-society representatives about police inaction, forest-dweller rights and other issues."
-          ],
-          "moreUrl": "https://nhrc.nic.in/media/press-release/nhrc%2C-india-concludes-its-two-day-karnataka-open-hearing-and-camp-sitting-in-bengaluru"
+            "The Karnataka government directed heads of boards, corporations and academies who completed two years in office to step down.",
+            "The move opens appointed posts for a reshuffle, according to state political sources."
+          ]
         },
         {
+          "source": "The Hans India",
+          "moreUrl": "https://www.thehansindia.com/news/cities/bengaluru",
           "className": "section-brief",
+          "kicker": "KARNATAKA • ANGANWADI WORKERS",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "INDIA • BANK RECOVERY CASE",
-          "headline": "SUPREME COURT STAYS KARNATAKA HC RELIEF TO VIJAY MALLYA",
+          "headline": "ANGANWADI WORKERS INTENSIFY PROTEST IN KARNATAKA",
           "paragraphs": [
-            "The Supreme Court stayed a Karnataka High Court order that had asked SBI-led lenders to consider closing recovery proceedings against fugitive businessman Vijay Mallya, The Times of India reported.",
-            "The court also restrained SBI from selling attached United Breweries shares while it hears the lenders’ appeal."
-          ],
-          "moreUrl": "https://timesofindia.indiatimes.com/india/supreme-court-stays-karnataka-high-court-relief-to-vijay-mallya/articleshow/136833046.cms"
+            "Anganwadi workers intensified their protest in Karnataka on Sunday, The Hans India reported.",
+            "The action adds pressure on the state over the workers demands and service conditions."
+          ]
         }
       ]
     },
     {
-      "separator": "— INDIA • AVIATION, TRADE & EDUCATION —",
+      "separator": "— INDIA • SECURITY, HOUSEHOLDS & PARLIAMENT —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Air India A350-1000 international service, India-US trade pact debate and possible NEET exam format",
+      "ariaLabel": "Border tensions, rooftop solar applications and Parliament session",
       "stories": [
         {
+          "source": "Associated Press",
+          "moreUrl": "https://apnews.com/article/7a89279ae7db5828581c3f47d5703300",
           "className": "section-lead city-lead",
+          "kicker": "INDIA-PAKISTAN • DIPLOMATIC TENSIONS",
           "headlineClass": "section-headline",
-          "source": "Air India Newsroom",
-          "kicker": "INDIAN AVIATION • LONG-HAUL FLEET",
-          "headline": "AIR INDIA’S A350-1000 SET FOR INTERNATIONAL DEBUT ON DELHI–LONDON ROUTE",
+          "headline": "BORDER SHOOTING SPARKS INDIA-PAKISTAN DIPLOMATIC PROTESTS",
           "paragraphs": [
-            "Air India’s Airbus A350-1000 is scheduled to make its international commercial debut on the Delhi–London Heathrow route on December 20, the airline announced.",
-            "The aircraft will operate the route through December 31 with 358 seats across business, premium-economy and economy cabins."
-          ],
-          "moreUrl": "https://www.airindia.com/in/en/newsroom/press-release/air-india-first-a350-1000-delhi-london-heathrow-flights.html"
+            "Both countries summoned senior diplomats after a deadly shooting near the Punjab border, while offering conflicting accounts of the man who was killed.",
+            "Pakistan said the victim was an unarmed farmer; India described him as an armed intruder. The claims were not independently reconciled."
+          ]
         },
         {
+          "source": "The Financial Express",
+          "moreUrl": "https://www.financialexpress.com/india-news/",
           "className": "section-brief",
+          "kicker": "INDIA • BANK CYBER FRAUD",
           "headlineClass": "lower-headline",
+          "headline": "₹92.5 CRORE CYBER FRAUD PROBE FLAGS BANK ACCOUNTS",
+          "paragraphs": [
+            "Investigators are probing how ₹92.5 crore was siphoned from Bank of Maharashtra through 1,113 transactions across 57 accounts.",
+            "The BCCI said the bank reversed the amount debited from its account and it suffered no financial loss."
+          ]
+        },
+        {
           "source": "The Indian Express",
-          "kicker": "INDIA • TRADE POLICY",
-          "headline": "GOVERNMENT DEFENDS US TRADE PACT AS CONGRESS QUESTIONS FARM SAFEGUARDS",
-          "paragraphs": [
-            "Commerce Minister Piyush Goyal pointed to protections for Indian farmers as Congress questioned the terms and public details of the interim India–US trade agreement, The Indian Express reported.",
-            "The government said proposed purchases of US goods over five years are subject to availability, technical feasibility and commercial terms."
-          ],
-          "moreUrl": "https://indianexpress.com/article/india/india-us-trade-deal-piyush-goyal-farmers-protection-congress-tariff-cuts-11006191/"
-        },
-        {
+          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/lite/",
           "className": "section-brief",
+          "kicker": "PARLIAMENT • WINTER SESSION",
           "headlineClass": "lower-headline",
-          "source": "EdexLive",
-          "kicker": "EDUCATION • ENTRANCE EXAMS",
-          "headline": "HYBRID TEST FORMAT BEING CONSIDERED FOR NEET-UG 2027",
+          "headline": "WINTER SESSION OPENS MONDAY WITH SIX BILLS ON GOVERNMENT LIST",
           "paragraphs": [
-            "The National Testing Agency is considering a hybrid examination format for NEET-UG 2027 as part of proposed reforms, EdexLive reported.",
-            "A hybrid option could allow candidates to take the medical entrance exam on paper or by computer; the proposal has not yet been finalised."
-          ],
-          "moreUrl": "https://www.edexlive.com/amp/story/sunshine-jottings/school-assembly-news-today-december-18-supreme-courts-tet-ruling-iit-roorkees-wellness-course-and-more"
+            "Parliament resumes on December 21 for a winter session scheduled to run through December 30, with six new bills listed.",
+            "An all-party meeting was held ahead of the session as opposition parties prepared to raise key issues."
+          ]
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA’S SERIES DECIDER & BENGALURU TENNIS —",
+      "separator": "— SPORT • INDIA SERIES WIN & BENGALURU TENNIS —",
       "className": "news-section sports-section",
-      "ariaLabel": "India-Sri Lanka ODI decider, India’s first World Squash Team medal and Bengaluru World Tennis League results",
+      "ariaLabel": "India cricket series win, women ODI cricket and Bengaluru tennis final",
       "stories": [
         {
+          "source": "BCCI",
+          "moreUrl": "https://www.bcci.tv/matches/242329/More/recent-matches",
           "className": "section-lead",
+          "kicker": "WOMENS CRICKET • INDIA IN SOUTH AFRICA",
           "headlineClass": "section-headline",
-          "source": "India Today",
-          "kicker": "CRICKET • INDIA VS SRI LANKA",
-          "headline": "INDIA AND SRI LANKA MEET IN AHMEDABAD FOR ODI SERIES DECIDER",
+          "headline": "INDIA WOMEN TAKE 2–0 ODI SERIES LEAD IN CAPE TOWN",
           "paragraphs": [
-            "India and Sri Lanka are level 1–1 ahead of Saturday’s third and final ODI at Narendra Modi Stadium in Ahmedabad, India Today reported.",
-            "Sri Lanka are seeking a first bilateral ODI series victory on Indian soil. The match is scheduled to begin at 2 pm IST."
-          ],
-          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-3rd-odi-ahmedabad-preview-pitch-report-predicted-11-3064493-2026-12-19"
+            "India women secured an unassailable 2–0 lead in their three-match ODI series against South Africa with a win in Cape Town.",
+            "The teams are scheduled to meet in the final ODI on December 22."
+          ]
         },
         {
+          "source": "Indian Express",
+          "moreUrl": "https://indianexpress.com/section/sports/cricket/?content_id=38689",
           "className": "section-brief listings-box",
+          "kicker": "CRICKET • INDIA VS SRI LANKA",
           "headlineClass": "lower-headline",
-          "source": "The Tribune / ANI",
-          "kicker": "SQUASH • WORLD TEAM CHAMPIONSHIPS",
-          "headline": "INDIA’S MEN WIN FIRST-EVER WORLD TEAM SQUASH MEDAL",
+          "headline": "GILL AND KOHLI HUNDREDS SEAL INDIA SERIES VICTORY",
           "paragraphs": [
-            "India’s men’s team secured its first medal at the World Squash Team Championships after reaching the semi-finals, then losing 1–2 to second seeds France, The Tribune reported.",
-            "Velavan Senthilkumar won India’s point in the tie. The milestone delivers the country’s first podium finish in the event."
-          ],
-          "moreUrl": "https://www.tribuneindia.com/news/sports/india-clinch-maiden-bronze-at-world-squash-team-championships-despite-semi-final-loss-to-france/amp"
+            "Shubman Gill and Virat Kohli scored hundreds as India defeated Sri Lanka by nine wickets in the third ODI at Ahmedabad, clinching the series 2–1.",
+            "The decisive win capped a three-match contest that began level after the first two games."
+          ]
         },
         {
+          "source": "The Sporting News",
+          "moreUrl": "https://www.sportingnews.com/in/tennis/news/wtl-2026-schedule-results-teams-format-world-tennis-league-2026/711879d9b90775c8cd7e33fd",
           "className": "section-brief classifieds-box",
-          "headlineClass": "lower-headline",
-          "source": "Indian Sports News",
           "kicker": "BENGALURU • WORLD TENNIS LEAGUE",
-          "headline": "DHAKSHINESWAR SURESH STUNS BERGS AS MANZI HAWKS WIN WTL TIE",
+          "headlineClass": "lower-headline",
+          "headline": "WORLD TENNIS LEAGUE FINAL SET FOR BENGALURU TODAY",
           "paragraphs": [
-            "Manzi Hawks beat Game Changers Falcons 24–21 at Bengaluru’s World Tennis League, while Indian player Dhakshineswar Suresh upset Zizou Bergs in the men’s singles, Indian Sports News reported.",
-            "Suresh clinched the set on a deciding point with an ace, helping the Hawks earn their first win of the four-day tournament."
-          ],
-          "moreUrl": "https://indiansportsnews.com/world-tennis-league-season-5-day-2-manzi-hawks-beat-falcons-dhakshineswar-suresh/"
+            "The World Tennis League Bengaluru event concludes with its final on Sunday after the round-robin stage.",
+            "The franchise competition will crown its Bengaluru champion at the season finale."
+          ]
         }
       ]
     }
