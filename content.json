@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Morning mist, then partly cloudy. Bengaluru: 17–29°C. No warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 17–27°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, MONDAY, DECEMBER 21, 2026",
+    "dateline": "BENGALURU, TUESDAY, DECEMBER 22, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Morning mist, then partly cloudy skies. Temperatures: 17–29°C; no warning is in force.",
+    "text": "Partly cloudy skies are forecast. Temperatures: 17–27°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "moreUrl": "https://indianexpress.com/section/sports/cricket/?content_id=38689",
-    "source": "The Indian Express",
-    "deck": "Shubman Gill and Virat Kohli struck centuries as India chased the target to clinch the ODI series 2–1 in Ahmedabad.",
-    "kicker": "CRICKET • INDIA VS SRI LANKA",
-    "headline": "GILL AND KOHLI HUNDREDS POWER INDIA TO NINE-WICKET WIN AND SERIES VICTORY",
     "paragraphs": [
-      "Shubman Gill and Virat Kohli scored hundreds as India defeated Sri Lanka by nine wickets in the third ODI at Ahmedabad, clinching the series 2–1.",
-      "The result capped the three-match series with a dominant chase after the sides shared the first two games."
-    ]
+      "Proceedings in the Lok Sabha began amid sloganeering by opposition MPs seeking discussions on tribal rights in Chhattisgarh and the revision of electoral rolls.",
+      "The government listed six bills for the session, scheduled to run through December 30."
+    ],
+    "moreUrl": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-gst-amendments-corporate-laws-bill-and-supplementary-grants-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-11014388/",
+    "headline": "OPPOSITION PROTESTS DISRUPT OPENING OF PARLIAMENT WINTER SESSION",
+    "deck": "Opposition MPs demanded debate on tribal rights and electoral-roll revision as the brief seven-sitting winter session opened in New Delhi.",
+    "kicker": "PARLIAMENT • WINTER SESSION",
+    "source": "The Indian Express"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
     "source": "Associated Press",
-    "kicker": "INDIA-PAKISTAN • BORDER",
-    "headline": "INDIA AND PAKISTAN SUMMON ENVOYS AFTER BORDER SHOOTING",
-    "subhead": "The two governments gave sharply different accounts of a fatal incident in Punjab, escalating tensions with reciprocal diplomatic protests.",
+    "kicker": "PAKISTAN • REGIONAL SECURITY",
+    "headline": "PAKISTAN ALLEGES INDIA LINK TO DEADLY MINING CAMP ATTACK",
+    "subhead": "Islamabad said its probe found Indian involvement in an attack that killed eight hostages; India rejected the allegation as baseless.",
     "paragraphs": [
-      "India and Pakistan summoned each other senior diplomats Sunday after a shooting near the border in Punjab, with Islamabad describing the dead man as a farmer and New Delhi calling him an armed intruder.",
-      "The competing accounts underscore strained relations between the neighbours following last year military conflict."
+      "Pakistani officials alleged Monday that India was involved in an attack on a copper and gold mining camp that killed eight hostages, including three foreign nationals.",
+      "India dismissed the claim as baseless. The allegations and evidence presented by Pakistani officials have not been independently verified."
     ],
-    "moreUrl": "https://apnews.com/article/7a89279ae7db5828581c3f47d5703300"
+    "moreUrl": "https://apnews.com/article/b780a1e7b1c8938d926273cc7975b034"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • PROPERTY, SAFETY & CIVIC LIFE —",
+      "separator": "— BENGALURU • METRO, AIRPORT & CITY SERVICES —",
       "className": "lower-page-grid",
-      "ariaLabel": "Property tax notices, food safety checks and road upgrades",
+      "ariaLabel": "Metro Pink Line, airport drug seizure and civic election preparations",
       "stories": [
         {
-          "source": "The New Indian Express",
-          "moreUrl": "https://www.newindianexpress.com/amp/story/cities/bengaluru/2026/Dec/19/23k-bengaluru-properties-face-tax-notices",
+          "paragraphs": [
+            "Trial runs on the underground section of the Pink Line began in December, with the route expected to connect southern neighbourhoods to Nagawara through central Bengaluru.",
+            "The 13.76-km underground stretch will link to the elevated section and interchange with the Purple Line at MG Road."
+          ],
           "className": "lower-column",
-          "kicker": "BENGALURU • PROPERTY TAX",
-          "headlineClass": "lower-headline",
-          "headline": "23,000 BENGALURU PROPERTY OWNERS FACE TAX NOTICES",
-          "paragraphs": [
-            "GBA officials issued notices after identifying properties allegedly reporting less built-up area, with estimated additional dues of ₹687 crore.",
-            "About 11,000 owners have filed objections. Officials said objections should be examined before dues are recovered."
-          ]
-        },
-        {
-          "source": "ETV Bharat",
-          "moreUrl": "https://www.etvbharat.com/en/!state/four-food-establishments-in-bengaluru-temporarily-shut-over-safety-violations-enn26121903330",
-          "className": "lower-column center-border",
-          "kicker": "BENGALURU • FOOD SAFETY",
-          "headlineClass": "lower-headline",
-          "headline": "FOUR MALL FOOD OUTLETS TEMPORARILY SHUT AFTER SAFETY CHECKS",
-          "paragraphs": [
-            "Food safety teams suspended four Bengaluru mall food establishments following inspections on December 18 and 19.",
-            "Officials checked 45 establishments across five malls and cited reused cooking oil and hygiene lapses."
-          ]
-        },
-        {
-          "source": "The New Indian Express",
-          "moreUrl": "https://www.newindianexpress.com/amp/story/cities/bengaluru/2026/Dec/20/four-year-old-boy-dies-after-speeding-motorcycle-knocks-him-down-in-bengaluru",
-          "className": "lower-column",
-          "kicker": "BENGALURU • ROAD SAFETY",
-          "headlineClass": "lower-headline",
-          "headline": "FOUR-YEAR-OLD DIES AFTER MOTORCYCLE HIT-AND-RUN IN RACHENAHALLI",
-          "paragraphs": [
-            "A four-year-old boy died after a speeding motorcycle allegedly struck him while he was returning from school in Rachenahalli; police arrested the rider.",
-            "The incident took place on Friday. Hennur traffic police traced the motorcycle through its registration number, The New Indian Express reported."
-          ]
-        }
-      ]
-    },
-    {
-      "separator": "— KARNATAKA • LOCAL GOVERNANCE & PUBLIC SERVICES —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "Panchayat funding, civic appointments and Anganwadi protests",
-      "stories": [
-        {
-          "source": "Deccan Chronicle",
-          "moreUrl": "https://www.deccanchronicle.com/southern-states/karnataka/central-funds-no-show-karnataka-releases-rs-250-crore-for-drought-relief-2015497",
-          "className": "section-lead",
-          "kicker": "KARNATAKA • PANCHAYAT FUNDING",
-          "headlineClass": "section-headline",
-          "headline": "STATE RELEASES ₹250 CRORE TO PANCHAYATS AMID GRANT DELAY",
-          "paragraphs": [
-            "Karnataka released ₹250 crore from its own resources to 5,927 gram panchayats as central 15th Finance Commission grants remain delayed.",
-            "The interim release is intended to support local bodies while the state awaits the larger grant tranche."
-          ]
-        },
-        {
-          "source": "Vishwavani",
-          "moreUrl": "https://www.vishwavani.news/karnataka/",
-          "className": "section-brief",
-          "kicker": "KARNATAKA • BOARDS AND CORPORATIONS",
-          "headlineClass": "lower-headline",
-          "headline": "STATE ENDS TENURE OF BOARD HEADS AFTER TWO YEARS",
-          "paragraphs": [
-            "The Karnataka government directed heads of boards, corporations and academies who completed two years in office to step down.",
-            "The move opens appointed posts for a reshuffle, according to state political sources."
-          ]
-        },
-        {
-          "source": "The Hans India",
-          "moreUrl": "https://www.thehansindia.com/news/cities/bengaluru",
-          "className": "section-brief",
-          "kicker": "KARNATAKA • ANGANWADI WORKERS",
-          "headlineClass": "lower-headline",
-          "headline": "ANGANWADI WORKERS INTENSIFY PROTEST IN KARNATAKA",
-          "paragraphs": [
-            "Anganwadi workers intensified their protest in Karnataka on Sunday, The Hans India reported.",
-            "The action adds pressure on the state over the workers demands and service conditions."
-          ]
-        }
-      ]
-    },
-    {
-      "separator": "— INDIA • SECURITY, HOUSEHOLDS & PARLIAMENT —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "Border tensions, rooftop solar applications and Parliament session",
-      "stories": [
-        {
-          "source": "Associated Press",
-          "moreUrl": "https://apnews.com/article/7a89279ae7db5828581c3f47d5703300",
-          "className": "section-lead city-lead",
-          "kicker": "INDIA-PAKISTAN • DIPLOMATIC TENSIONS",
-          "headlineClass": "section-headline",
-          "headline": "BORDER SHOOTING SPARKS INDIA-PAKISTAN DIPLOMATIC PROTESTS",
-          "paragraphs": [
-            "Both countries summoned senior diplomats after a deadly shooting near the Punjab border, while offering conflicting accounts of the man who was killed.",
-            "Pakistan said the victim was an unarmed farmer; India described him as an armed intruder. The claims were not independently reconciled."
-          ]
-        },
-        {
-          "source": "The Financial Express",
-          "moreUrl": "https://www.financialexpress.com/india-news/",
-          "className": "section-brief",
-          "kicker": "INDIA • BANK CYBER FRAUD",
-          "headlineClass": "lower-headline",
-          "headline": "₹92.5 CRORE CYBER FRAUD PROBE FLAGS BANK ACCOUNTS",
-          "paragraphs": [
-            "Investigators are probing how ₹92.5 crore was siphoned from Bank of Maharashtra through 1,113 transactions across 57 accounts.",
-            "The BCCI said the bank reversed the amount debited from its account and it suffered no financial loss."
-          ]
-        },
-        {
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-metro-pink-line-underground-trials-routes-opening-11014565/",
+          "headline": "PINK LINE UNDERGROUND TRIALS SIGNAL NEW NORTH-SOUTH LINK",
+          "kicker": "BENGALURU • NAMMA METRO",
           "source": "The Indian Express",
-          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/lite/",
-          "className": "section-brief",
-          "kicker": "PARLIAMENT • WINTER SESSION",
-          "headlineClass": "lower-headline",
-          "headline": "WINTER SESSION OPENS MONDAY WITH SIX BILLS ON GOVERNMENT LIST",
+          "headlineClass": "lower-headline"
+        },
+        {
           "paragraphs": [
-            "Parliament resumes on December 21 for a winter session scheduled to run through December 30, with six new bills listed.",
-            "An all-party meeting was held ahead of the session as opposition parties prepared to raise key issues."
-          ]
+            "The Narcotics Control Bureau seized about 102 kg of hybrid cannabis at Kempegowda International Airport over two weeks and arrested 10 people.",
+            "Investigators said the drugs were brought from Bangkok as part of an alleged international trafficking network."
+          ],
+          "className": "lower-column center-border",
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/rs-36-crore-hybrid-ganja-seized-bengaluru-airport-ncb-thailand-gps-trackers-11013973/",
+          "headline": "NCB SEIZES 102 KG OF HYBRID CANNABIS WORTH ₹36 CRORE AT KIA",
+          "kicker": "BENGALURU • AIRPORT DRUG BUST",
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline"
+        },
+        {
+          "paragraphs": [
+            "The Karnataka BJP began preparations for Greater Bengaluru Authority elections and plans to form campaign and manifesto committees within a week.",
+            "The move comes as the state awaits a schedule for the delayed civic polls."
+          ],
+          "className": "lower-column",
+          "moreUrl": "https://indianexpress.com/section/cities/cities/bangalore/",
+          "headline": "BJP PREPARES CAMPAIGN AND MANIFESTO TEAMS FOR GBA POLLS",
+          "kicker": "BENGALURU • CIVIC POLLS",
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline"
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA SERIES WIN & BENGALURU TENNIS —",
-      "className": "news-section sports-section",
-      "ariaLabel": "India cricket series win, women ODI cricket and Bengaluru tennis final",
+      "separator": "— KARNATAKA • LEGISLATURE, EDUCATION & SERVICES —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "Karnataka special session, scholarships and state public services",
       "stories": [
         {
-          "source": "BCCI",
-          "moreUrl": "https://www.bcci.tv/matches/242329/More/recent-matches",
+          "paragraphs": [
+            "Karnataka reconvened its legislature for a two-day special session to debate delimitation and take up pending bills on Kannada identity and cultural symbols.",
+            "The state opposes the delimitation proposal while supporting 33 per cent reservation for women."
+          ],
           "className": "section-lead",
-          "kicker": "WOMENS CRICKET • INDIA IN SOUTH AFRICA",
+          "moreUrl": "https://www.theweek.in/news/india/2026/12/21/karnataka-special-session-unfinished-bills-and-delimitation-debate-on-agenda.amp.html",
+          "headline": "STATE ASSEMBLY TAKES UP DELIMITATION AND KANNADA IDENTITY BILLS",
+          "kicker": "KARNATAKA • SPECIAL SESSION",
+          "source": "The Week",
+          "headlineClass": "section-headline"
+        },
+        {
+          "paragraphs": [
+            "The Centre told the Lok Sabha that 13,498 National Means-cum-Merit Scholarship awards had been released in Karnataka during 2026–27 so far.",
+            "Karnataka receives 5,534 fresh scholarship slots annually under the programme."
+          ],
+          "className": "section-brief",
+          "moreUrl": "https://thebengalurulive.com/",
+          "headline": "CENTRE REPORTS 13,498 SCHOLARSHIPS RELEASED IN KARNATAKA",
+          "kicker": "KARNATAKA • STUDENT SCHOLARSHIPS",
+          "source": "The Bengaluru Live",
+          "headlineClass": "lower-headline"
+        },
+        {
+          "paragraphs": [
+            "The Karnataka government decided to retain control of Mangaluru ESI Hospital, Union minister Mansukh Mandaviya told the Lok Sabha.",
+            "The decision keeps state administration of the facility rather than transferring it to the Employees State Insurance Corporation."
+          ],
+          "className": "section-brief",
+          "moreUrl": "https://thebengalurulive.com/",
+          "headline": "STATE TO KEEP MANGALURU ESI HOSPITAL UNDER ITS CONTROL",
+          "kicker": "KARNATAKA • HEALTH SERVICES",
+          "source": "The Bengaluru Live",
+          "headlineClass": "lower-headline"
+        }
+      ]
+    },
+    {
+      "separator": "— INDIA • SECURITY, AVIATION & FINANCE —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "Indian seafarers safe after ship attacks, SpiceJet protest and Parliament building cost disclosure",
+      "stories": [
+        {
+          "headline": "TWO SHIPS ATTACKED IN WEST ASIA; ALL 40 INDIAN SAILORS SAFE",
+          "paragraphs": [
+            "Forty Indian seafarers aboard two ships attacked near Iraq and in the Red Sea were safe, the shipping minister said.",
+            "Twenty-one sailors were aboard an oil tanker targeted by a drone near Iraq; another 19 were on an LPG tanker hit by a projectile in the Red Sea."
+          ],
           "headlineClass": "section-headline",
-          "headline": "INDIA WOMEN TAKE 2–0 ODI SERIES LEAD IN CAPE TOWN",
-          "paragraphs": [
-            "India women secured an unassailable 2–0 lead in their three-match ODI series against South Africa with a win in Cape Town.",
-            "The teams are scheduled to meet in the final ODI on December 22."
-          ]
+          "className": "section-lead city-lead",
+          "moreUrl": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/",
+          "source": "The Indian Express",
+          "kicker": "WEST ASIA • INDIAN SEAFARERS"
         },
         {
-          "source": "Indian Express",
-          "moreUrl": "https://indianexpress.com/section/sports/cricket/?content_id=38689",
-          "className": "section-brief listings-box",
-          "kicker": "CRICKET • INDIA VS SRI LANKA",
+          "headline": "SPICEJET STAFF PROTEST OVER DELAYED PAY AND PF DUES",
+          "paragraphs": [
+            "Employees of SpiceJet protested outside its Gurugram headquarters over alleged salary delays, unpaid provident-fund contributions and job uncertainty.",
+            "Workers sought clarity on outstanding dues and their employment amid the airlines financial challenges."
+          ],
           "headlineClass": "lower-headline",
-          "headline": "GILL AND KOHLI HUNDREDS SEAL INDIA SERIES VICTORY",
-          "paragraphs": [
-            "Shubman Gill and Virat Kohli scored hundreds as India defeated Sri Lanka by nine wickets in the third ODI at Ahmedabad, clinching the series 2–1.",
-            "The decisive win capped a three-match contest that began level after the first two games."
-          ]
+          "className": "section-brief",
+          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-21-december-2026-punjab-cop-double-murder-pm-modi-bank-of-maharashtra-cyberattack-jaipur-hotel-death-tamil-nadu-telangana-11014468/",
+          "source": "The Indian Express",
+          "kicker": "AVIATION • SPICEJET"
         },
         {
-          "source": "The Sporting News",
-          "moreUrl": "https://www.sportingnews.com/in/tennis/news/wtl-2026-schedule-results-teams-format-world-tennis-league-2026/711879d9b90775c8cd7e33fd",
-          "className": "section-brief classifieds-box",
+          "headline": "NEW PARLIAMENT BUILDING COST ₹1,275 CRORE, GOVERNMENT TELLS RAJYA SABHA",
+          "paragraphs": [
+            "The government told the Rajya Sabha that the new Parliament building cost ₹1,275 crore, above its original estimated cost of ₹971 crore.",
+            "The figure was disclosed in a written reply in the Upper House."
+          ],
+          "headlineClass": "lower-headline",
+          "className": "section-brief",
+          "moreUrl": "https://www.hindustantimes.com/india-news/page-20260",
+          "source": "Hindustan Times",
+          "kicker": "PUBLIC WORKS • PARLIAMENT"
+        }
+      ]
+    },
+    {
+      "separator": "— SPORT • BENGALURU TENNIS, WOMENS CRICKET & IPL —",
+      "className": "news-section sports-section",
+      "ariaLabel": "World Tennis League final, India Under-19 women retain Asia Cup and IPL captaincy",
+      "stories": [
+        {
+          "paragraphs": [
+            "Aussie Mavericks Kites beat AKRIXX Eagles 21–15 in Bengaluru to become the first team to defend the World Tennis League title.",
+            "Maaya Rajeshwaran Revathi and Alexander Bublik played key roles as the Kites completed an unbeaten tournament."
+          ],
+          "className": "section-lead",
+          "moreUrl": "https://www.mykhel.com/tennis/world-tennis-league-2026-aussie-mavericks-kites-beat-akrixx-eagles-to-defend-title-462579.html",
+          "headline": "AUSSIE MAVERICKS KITES DEFEND WTL TITLE IN BENGALURU FINAL",
           "kicker": "BENGALURU • WORLD TENNIS LEAGUE",
-          "headlineClass": "lower-headline",
-          "headline": "WORLD TENNIS LEAGUE FINAL SET FOR BENGALURU TODAY",
+          "source": "myKhel",
+          "headlineClass": "section-headline"
+        },
+        {
           "paragraphs": [
-            "The World Tennis League Bengaluru event concludes with its final on Sunday after the round-robin stage.",
-            "The franchise competition will crown its Bengaluru champion at the season finale."
-          ]
+            "India defeated Sri Lanka by 65 runs in Dubai to retain the Under-19 Womens T20 Asia Cup.",
+            "India posted 172 for four before restricting Sri Lanka to 107 for nine in the final."
+          ],
+          "className": "section-brief listings-box",
+          "moreUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-21-2026-india-pakistan-summon-envoys-bsf-intruder-killing-travis-head-gets-rs-138-crore-psl-offer-bank-maharashtra-cyber-attack-strait-hormuz-irgc-o-2-11013682/",
+          "headline": "INDIA RETAIN U19 WOMENS ASIA CUP WITH 65-RUN FINAL WIN",
+          "kicker": "CRICKET • UNDER-19 WOMEN",
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline"
+        },
+        {
+          "paragraphs": [
+            "Kolkata Knight Riders appointed England all-rounder Ben Stokes as captain for IPL 2027 after signing him at the auction.",
+            "Stokes joins the Knights for ₹14 crore, The Indian Express reported."
+          ],
+          "className": "section-brief classifieds-box",
+          "moreUrl": "https://indianexpress.com/section/sports/",
+          "headline": "KKR NAME BEN STOKES CAPTAIN FOR IPL 2027",
+          "kicker": "IPL • KOLKATA KNIGHT RIDERS",
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline"
         }
       ]
     }
