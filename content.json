@@ -10,7 +10,7 @@
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, TUESDAY, DECEMBER 22, 2026",
+    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 23, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies are forecast. Temperatures: 17–27°C; no warning is in force.",
+    "text": "Partly cloudy skies. Temperatures: 17–27°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
+    "headline": "EIGHT KILLED, 35 INJURED AS ELECTRIC BUS PLOUGHS INTO DELHI TRAFFIC",
+    "kicker": "DELHI • PUBLIC SAFETY",
     "paragraphs": [
-      "Proceedings in the Lok Sabha began amid sloganeering by opposition MPs seeking discussions on tribal rights in Chhattisgarh and the revision of electoral rolls.",
-      "The government listed six bills for the session, scheduled to run through December 30."
+      "Eight people were killed and at least 35 injured when a Delhi Transport Corporation electric bus ran into vehicles and pedestrians near Hamdard red light in Sangam Vihar.",
+      "An inquiry has been ordered. Police are investigating the cause, including the drivers claim that the brakes failed."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-gst-amendments-corporate-laws-bill-and-supplementary-grants-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-11014388/",
-    "headline": "OPPOSITION PROTESTS DISRUPT OPENING OF PARLIAMENT WINTER SESSION",
-    "deck": "Opposition MPs demanded debate on tribal rights and electoral-roll revision as the brief seven-sitting winter session opened in New Delhi.",
-    "kicker": "PARLIAMENT • WINTER SESSION",
-    "source": "The Indian Express"
+    "source": "The Indian Express",
+    "deck": "A DTC electric bus struck vehicles and pedestrians at a South Delhi intersection before hitting a wall; investigators are examining the driver account of brake failure.",
+    "moreUrl": "https://indianexpress.com/article/cities/delhi/dtc-bus-rams-into-passengers-in-south-delhis-sangam-vihar-people-critical-aiims-hospital-11014932/lite/"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "Associated Press",
-    "kicker": "PAKISTAN • REGIONAL SECURITY",
-    "headline": "PAKISTAN ALLEGES INDIA LINK TO DEADLY MINING CAMP ATTACK",
-    "subhead": "Islamabad said its probe found Indian involvement in an attack that killed eight hostages; India rejected the allegation as baseless.",
+    "source": "The Indian Express",
+    "kicker": "KARNATAKA • STATE SYMBOLS",
+    "headline": "KARNATAKA PASSES LAWS TO PROTECT STATE FLAG, EMBLEM AND ANTHEM",
+    "subhead": "The two bills establish legal recognition and rules for state symbols, including that the Karnataka flag must remain subordinate to the national flag.",
     "paragraphs": [
-      "Pakistani officials alleged Monday that India was involved in an attack on a copper and gold mining camp that killed eight hostages, including three foreign nationals.",
-      "India dismissed the claim as baseless. The allegations and evidence presented by Pakistani officials have not been independently verified."
+      "Karnataka became the first state to pass legislation protecting its flag, emblem, anthem and cultural icons, after the Assembly approved two bills.",
+      "The laws set protocol for displaying the state flag and provide safeguards for notified cultural symbols."
     ],
-    "moreUrl": "https://apnews.com/article/b780a1e7b1c8938d926273cc7975b034"
+    "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-first-state-legally-protect-flag-emblem-anthem-asmite-bill-11015447/lite/"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • METRO, AIRPORT & CITY SERVICES —",
+      "separator": "— BENGALURU • ROAD SAFETY, POLICING & CIVIC LIFE —",
       "className": "lower-page-grid",
-      "ariaLabel": "Metro Pink Line, airport drug seizure and civic election preparations",
+      "ariaLabel": "Dangerous driving FIRs, police arrest encounter and GBA election preparations",
       "stories": [
         {
-          "paragraphs": [
-            "Trial runs on the underground section of the Pink Line began in December, with the route expected to connect southern neighbourhoods to Nagawara through central Bengaluru.",
-            "The 13.76-km underground stretch will link to the elevated section and interchange with the Purple Line at MG Road."
-          ],
+          "headline": "TRAFFIC POLICE REGISTER 125 FIRs FOR DANGEROUS DRIVING IN A WEEK",
           "className": "lower-column",
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-metro-pink-line-underground-trials-routes-opening-11014565/",
-          "headline": "PINK LINE UNDERGROUND TRIALS SIGNAL NEW NORTH-SOUTH LINK",
-          "kicker": "BENGALURU • NAMMA METRO",
-          "source": "The Indian Express",
-          "headlineClass": "lower-headline"
+          "kicker": "BENGALURU • TRAFFIC SAFETY",
+          "paragraphs": [
+            "Bengaluru Traffic Police registered more than 125 FIRs for dangerous violations including signal jumping, wrong-way driving and riding on footpaths.",
+            "The commissioner said cases would be filed when officers witness safety-threatening violations or when they cause crashes."
+          ],
+          "source": "The News Minute",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://www.thenewsminute.com/karnataka/bengaluru-motorists-face-firs-for-red-light-jumping-wrong-side-driving-and-stunts"
         },
         {
-          "paragraphs": [
-            "The Narcotics Control Bureau seized about 102 kg of hybrid cannabis at Kempegowda International Airport over two weeks and arrested 10 people.",
-            "Investigators said the drugs were brought from Bangkok as part of an alleged international trafficking network."
-          ],
+          "headline": "POLICE SHOOT TWO BROTHERS AFTER ALLEGED MACHETE ATTACK DURING RAID",
           "className": "lower-column center-border",
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/rs-36-crore-hybrid-ganja-seized-bengaluru-airport-ncb-thailand-gps-trackers-11013973/",
-          "headline": "NCB SEIZES 102 KG OF HYBRID CANNABIS WORTH ₹36 CRORE AT KIA",
-          "kicker": "BENGALURU • AIRPORT DRUG BUST",
+          "kicker": "BENGALURU • POLICE OPERATION",
+          "paragraphs": [
+            "Police shot two brothers in the legs during an arrest attempt in Bannerghatta after they allegedly attacked officers with machetes.",
+            "The men were wanted in an attempted murder case and were taken to hospital; their mother was also arrested, police said."
+          ],
           "source": "The Indian Express",
-          "headlineClass": "lower-headline"
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bannerghatta-police-shoot-two-brothers-machete-attack-bengaluru-11016102/"
         },
         {
-          "paragraphs": [
-            "The Karnataka BJP began preparations for Greater Bengaluru Authority elections and plans to form campaign and manifesto committees within a week.",
-            "The move comes as the state awaits a schedule for the delayed civic polls."
-          ],
+          "headline": "CITY CORPORATION INSPECTS SITES AHEAD OF GBA ELECTIONS",
           "className": "lower-column",
-          "moreUrl": "https://indianexpress.com/section/cities/cities/bangalore/",
-          "headline": "BJP PREPARES CAMPAIGN AND MANIFESTO TEAMS FOR GBA POLLS",
-          "kicker": "BENGALURU • CIVIC POLLS",
-          "source": "The Indian Express",
-          "headlineClass": "lower-headline"
+          "kicker": "BENGALURU • GBA ELECTIONS",
+          "paragraphs": [
+            "Bengaluru West City Corporation officials inspected locations being prepared for the upcoming Greater Bengaluru Authority elections.",
+            "The visits covered proposed election-related sites in Malleshwaram, Vijayanagar and Mahalakshmipura."
+          ],
+          "source": "Zee News Kannada",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://www.zeenewskannada.com/karnataka/bengaluru/article-gba-election-preparations-intensify-by-bengaluru-west-city-corporation-432216"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • LEGISLATURE, EDUCATION & SERVICES —",
+      "separator": "— KARNATAKA • EARTHQUAKE, WATER & STATE IDENTITY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Karnataka special session, scholarships and state public services",
+      "ariaLabel": "Dakshina Kannada earthquake, Yelahanka water concerns and state symbols legislation",
       "stories": [
         {
-          "paragraphs": [
-            "Karnataka reconvened its legislature for a two-day special session to debate delimitation and take up pending bills on Kannada identity and cultural symbols.",
-            "The state opposes the delimitation proposal while supporting 33 per cent reservation for women."
-          ],
+          "headline": "4.0-MAGNITUDE QUAKE SHAKES DAKSHINA KANNADA AND NEIGHBOURING DISTRICTS",
           "className": "section-lead",
-          "moreUrl": "https://www.theweek.in/news/india/2026/12/21/karnataka-special-session-unfinished-bills-and-delimitation-debate-on-agenda.amp.html",
-          "headline": "STATE ASSEMBLY TAKES UP DELIMITATION AND KANNADA IDENTITY BILLS",
-          "kicker": "KARNATAKA • SPECIAL SESSION",
-          "source": "The Week",
-          "headlineClass": "section-headline"
-        },
-        {
+          "kicker": "KARNATAKA • EARTHQUAKE",
           "paragraphs": [
-            "The Centre told the Lok Sabha that 13,498 National Means-cum-Merit Scholarship awards had been released in Karnataka during 2026–27 so far.",
-            "Karnataka receives 5,534 fresh scholarship slots annually under the programme."
+            "A magnitude 4.0 earthquake struck Dakshina Kannada on Tuesday morning, with tremors reported in parts of Kodagu, Chikkamagaluru and Hassan.",
+            "The epicentre was near Muchiradka village. The state disaster monitoring centre said the moderate event did not warrant panic."
           ],
-          "className": "section-brief",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headline": "CENTRE REPORTS 13,498 SCHOLARSHIPS RELEASED IN KARNATAKA",
-          "kicker": "KARNATAKA • STUDENT SCHOLARSHIPS",
-          "source": "The Bengaluru Live",
-          "headlineClass": "lower-headline"
-        },
-        {
-          "paragraphs": [
-            "The Karnataka government decided to retain control of Mangaluru ESI Hospital, Union minister Mansukh Mandaviya told the Lok Sabha.",
-            "The decision keeps state administration of the facility rather than transferring it to the Employees State Insurance Corporation."
-          ],
-          "className": "section-brief",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headline": "STATE TO KEEP MANGALURU ESI HOSPITAL UNDER ITS CONTROL",
-          "kicker": "KARNATAKA • HEALTH SERVICES",
-          "source": "The Bengaluru Live",
-          "headlineClass": "lower-headline"
-        }
-      ]
-    },
-    {
-      "separator": "— INDIA • SECURITY, AVIATION & FINANCE —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "Indian seafarers safe after ship attacks, SpiceJet protest and Parliament building cost disclosure",
-      "stories": [
-        {
-          "headline": "TWO SHIPS ATTACKED IN WEST ASIA; ALL 40 INDIAN SAILORS SAFE",
-          "paragraphs": [
-            "Forty Indian seafarers aboard two ships attacked near Iraq and in the Red Sea were safe, the shipping minister said.",
-            "Twenty-one sailors were aboard an oil tanker targeted by a drone near Iraq; another 19 were on an LPG tanker hit by a projectile in the Red Sea."
-          ],
+          "source": "The Print / PTI",
           "headlineClass": "section-headline",
-          "className": "section-lead city-lead",
-          "moreUrl": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/",
-          "source": "The Indian Express",
-          "kicker": "WEST ASIA • INDIAN SEAFARERS"
+          "moreUrl": "https://theprint.in/india/magnitude-4-0-earthquake-jolts-ktakas-dakshina-kannada-tremors-felt-in-neighbouring-districts/3133353/"
         },
         {
-          "headline": "SPICEJET STAFF PROTEST OVER DELAYED PAY AND PF DUES",
-          "paragraphs": [
-            "Employees of SpiceJet protested outside its Gurugram headquarters over alleged salary delays, unpaid provident-fund contributions and job uncertainty.",
-            "Workers sought clarity on outstanding dues and their employment amid the airlines financial challenges."
-          ],
-          "headlineClass": "lower-headline",
+          "headline": "LOKAYUKTA SEEKS ACTION AS 20 OF 24 RO PLANTS IN YELAHANKA FAIL",
           "className": "section-brief",
-          "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-21-december-2026-punjab-cop-double-murder-pm-modi-bank-of-maharashtra-cyberattack-jaipur-hotel-death-tamil-nadu-telangana-11014468/",
-          "source": "The Indian Express",
-          "kicker": "AVIATION • SPICEJET"
+          "kicker": "BENGALURU • WATER ACCESS",
+          "paragraphs": [
+            "The Lokayukta directed officials to address drinking-water access in five Yelahanka gram panchayats after finding most installed reverse-osmosis plants defunct.",
+            "Twenty plants were reported out of service and four only partly functioning, according to the city brief."
+          ],
+          "source": "NYOOOZ",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://www.nyoooz.com/bengaluru/brief/2026-12-22"
         },
         {
-          "headline": "NEW PARLIAMENT BUILDING COST ₹1,275 CRORE, GOVERNMENT TELLS RAJYA SABHA",
-          "paragraphs": [
-            "The government told the Rajya Sabha that the new Parliament building cost ₹1,275 crore, above its original estimated cost of ₹971 crore.",
-            "The figure was disclosed in a written reply in the Upper House."
-          ],
-          "headlineClass": "lower-headline",
+          "headline": "ASSEMBLY APPROVES LEGAL PROTECTION FOR KARNATAKA SYMBOLS",
           "className": "section-brief",
-          "moreUrl": "https://www.hindustantimes.com/india-news/page-20260",
-          "source": "Hindustan Times",
-          "kicker": "PUBLIC WORKS • PARLIAMENT"
+          "kicker": "KARNATAKA • STATE SYMBOLS",
+          "paragraphs": [
+            "The Karnataka Assembly passed bills recognising and protecting the state flag, emblem, anthem and notified cultural icons.",
+            "The flag protocol requires the state flag to remain below and smaller than the national tricolour."
+          ],
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-first-state-legally-protect-flag-emblem-anthem-asmite-bill-11015447/lite/"
         }
       ]
     },
     {
-      "separator": "— SPORT • BENGALURU TENNIS, WOMENS CRICKET & IPL —",
-      "className": "news-section sports-section",
-      "ariaLabel": "World Tennis League final, India Under-19 women retain Asia Cup and IPL captaincy",
+      "separator": "— INDIA • WOMEN, DIGITAL SAFETY & PUBLIC RULES —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "Women livelihood transfer, UPI fraud rise and new immigration restrictions",
       "stories": [
         {
+          "headline": "PM TRANSFERS FIRST ₹10,000 INSTALMENT UNDER CM KAMAL YOJANA",
+          "className": "section-lead city-lead",
+          "kicker": "WOMEN • UTTAR PRADESH",
           "paragraphs": [
-            "Aussie Mavericks Kites beat AKRIXX Eagles 21–15 in Bengaluru to become the first team to defend the World Tennis League title.",
-            "Maaya Rajeshwaran Revathi and Alexander Bublik played key roles as the Kites completed an unbeaten tournament."
+            "Prime Minister Narendra Modi released the first ₹10,000 instalment under Uttar Pradesh CM Kamal Yojana to support women livelihoods and entrepreneurship.",
+            "Eligible women can receive up to ₹20,000 in two instalments, with the scheme also linking participants to training and credit."
           ],
+          "source": "Akashvani News",
+          "headlineClass": "section-headline",
+          "moreUrl": "https://newsonair.gov.in/pm-releases-first-instalment-installment-of-rs-10000-under-cm-kamal-yojana-in-varanasi-to-promote-womens-economic-empowerment/"
+        },
+        {
+          "headline": "UPI FRAUD REPORTS REACH 19.45 LAKH IN EIGHT MONTHS",
+          "className": "section-brief",
+          "kicker": "DIGITAL PAYMENTS • FRAUD",
+          "paragraphs": [
+            "Government data showed 19.45 lakh reported UPI fraud cases involving ₹1,701.29 crore from April to November 2026.",
+            "The total exceeds the number and value reported over the full previous financial year, according to a written Lok Sabha reply."
+          ],
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-22-2026-india-pm-modi-winter-session-lok-sabha-clat-consortium-delhi-high-court-new-zealand-cricket-11014809/lite/"
+        },
+        {
+          "headline": "CENTRE BARS FOREIGNERS AND OCI HOLDERS FROM CERTAIN PROTESTS",
+          "className": "section-brief",
+          "kicker": "IMMIGRATION • OCI CARDHOLDERS",
+          "paragraphs": [
+            "Amended immigration rules bar foreign nationals in India from protests and agitations against the state or its development works.",
+            "The order also restricts OCI cardholders to activities permitted under the Citizenship Act."
+          ],
+          "source": "The Indian Express",
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/article/india/centre-bars-foreigners-from-joining-protests-agitating-against-state-oci-card-holders-face-restrictions-too-11015721/"
+        }
+      ]
+    },
+    {
+      "separator": "— SPORT • WOMENS ODI SWEEP, BOXING & TEST CRICKET —",
+      "className": "news-section sports-section",
+      "ariaLabel": "India women sweep ODI series in South Africa, Nikhat Zareen wins nationals and New Zealand beat Australia",
+      "stories": [
+        {
+          "headline": "MANDHANA AND VERMA HUNDREDS POWER INDIA TO 3–0 ODI SWEEP",
           "className": "section-lead",
-          "moreUrl": "https://www.mykhel.com/tennis/world-tennis-league-2026-aussie-mavericks-kites-beat-akrixx-eagles-to-defend-title-462579.html",
-          "headline": "AUSSIE MAVERICKS KITES DEFEND WTL TITLE IN BENGALURU FINAL",
-          "kicker": "BENGALURU • WORLD TENNIS LEAGUE",
-          "source": "myKhel",
-          "headlineClass": "section-headline"
+          "kicker": "CRICKET • INDIA WOMEN",
+          "paragraphs": [
+            "Smriti Mandhana and Shafali Verma scored centuries as India beat South Africa by 154 runs in the third ODI to complete a 3–0 series sweep.",
+            "India made 378 for five before bowling South Africa out for 224; Verma took four wickets after scoring 131."
+          ],
+          "source": "BCCI",
+          "headlineClass": "section-headline",
+          "moreUrl": "https://www.bcci.tv/matches/242330/south-africa-women-vs-india-women/match-details"
         },
         {
-          "paragraphs": [
-            "India defeated Sri Lanka by 65 runs in Dubai to retain the Under-19 Womens T20 Asia Cup.",
-            "India posted 172 for four before restricting Sri Lanka to 107 for nine in the final."
-          ],
+          "headline": "NIKHAT ZAREEN WINS NATIONAL TITLE IN NEW 54KG DIVISION",
           "className": "section-brief listings-box",
-          "moreUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-21-2026-india-pakistan-summon-envoys-bsf-intruder-killing-travis-head-gets-rs-138-crore-psl-offer-bank-maharashtra-cyber-attack-strait-hormuz-irgc-o-2-11013682/",
-          "headline": "INDIA RETAIN U19 WOMENS ASIA CUP WITH 65-RUN FINAL WIN",
-          "kicker": "CRICKET • UNDER-19 WOMEN",
+          "kicker": "BOXING • NATIONAL CHAMPIONSHIPS",
+          "paragraphs": [
+            "Nikhat Zareen won the women 54kg national boxing final, edging Preeti Pawar on a split decision.",
+            "It was her first competition after knee surgery and a move up from the 51kg division."
+          ],
           "source": "The Indian Express",
-          "headlineClass": "lower-headline"
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/article/sports/nikhat-zareen-triumphant-leap-51-kg-national-title-11014118/lite/"
         },
         {
-          "paragraphs": [
-            "Kolkata Knight Riders appointed England all-rounder Ben Stokes as captain for IPL 2027 after signing him at the auction.",
-            "Stokes joins the Knights for ₹14 crore, The Indian Express reported."
-          ],
+          "headline": "NEW ZEALAND END 15-YEAR WAIT WITH TEST WIN IN AUSTRALIA",
           "className": "section-brief classifieds-box",
-          "moreUrl": "https://indianexpress.com/section/sports/",
-          "headline": "KKR NAME BEN STOKES CAPTAIN FOR IPL 2027",
-          "kicker": "IPL • KOLKATA KNIGHT RIDERS",
+          "kicker": "TEST CRICKET • WORLD CHAMPIONSHIP",
+          "paragraphs": [
+            "New Zealand beat Australia in Adelaide for their first Test victory on Australian soil in 15 years, reshaping World Test Championship standings.",
+            "The result pushed New Zealand above Australia into second place in the current table."
+          ],
           "source": "The Indian Express",
-          "headlineClass": "lower-headline"
+          "headlineClass": "lower-headline",
+          "moreUrl": "https://indianexpress.com/section/sports/"
         }
       ]
     }
