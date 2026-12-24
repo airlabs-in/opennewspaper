@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 17–27°C. No warning in force.",
+    "weatherSummary": "Partly cloudy. Bengaluru: 17–28°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 23, 2026",
+    "dateline": "BENGALURU, THURSDAY, DECEMBER 24, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies. Temperatures: 17–27°C; no warning is in force.",
+    "text": "Partly cloudy skies. Temperatures: 17–28°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "headline": "EIGHT KILLED, 35 INJURED AS ELECTRIC BUS PLOUGHS INTO DELHI TRAFFIC",
-    "kicker": "DELHI • PUBLIC SAFETY",
+    "source": "Associated Press",
+    "deck": "Afghan officials reported 12 dead and about 20 wounded in Paktika; Pakistan said it was targeting militants and accused Afghan territory of sheltering cross-border attacks.",
+    "kicker": "AFGHANISTAN • REGIONAL CONFLICT",
+    "headline": "PAKISTAN AIRSTRIKES IN AFGHANISTAN KILL CIVILIANS, TALIBAN GOVERNMENT SAYS",
     "paragraphs": [
-      "Eight people were killed and at least 35 injured when a Delhi Transport Corporation electric bus ran into vehicles and pedestrians near Hamdard red light in Sangam Vihar.",
-      "An inquiry has been ordered. Police are investigating the cause, including the drivers claim that the brakes failed."
+      "Pakistan carried out airstrikes in eastern Afghanistan, with Afghan officials reporting civilian deaths and injuries in Paktika province, The Associated Press reported.",
+      "Pakistan described the operation as counterterrorism action. The competing accounts and casualty figures could not be independently verified."
     ],
-    "source": "The Indian Express",
-    "deck": "A DTC electric bus struck vehicles and pedestrians at a South Delhi intersection before hitting a wall; investigators are examining the driver account of brake failure.",
-    "moreUrl": "https://indianexpress.com/article/cities/delhi/dtc-bus-rams-into-passengers-in-south-delhis-sangam-vihar-people-critical-aiims-hospital-11014932/lite/"
+    "moreUrl": "https://apnews.com/article/dd9fcdd4d49f620ac556dcf2e74ca467"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "KARNATAKA • STATE SYMBOLS",
-    "headline": "KARNATAKA PASSES LAWS TO PROTECT STATE FLAG, EMBLEM AND ANTHEM",
-    "subhead": "The two bills establish legal recognition and rules for state symbols, including that the Karnataka flag must remain subordinate to the national flag.",
+    "source": "The Economic Times",
+    "kicker": "KARNATAKA • WILDLIFE",
+    "headline": "KARNATAKA TO CREATE ELEPHANT RESERVES IN THREE DISTRICTS",
+    "subhead": "The plan aims to reduce human-elephant conflict by securing habitat and movement corridors in districts affected by repeated encounters.",
     "paragraphs": [
-      "Karnataka became the first state to pass legislation protecting its flag, emblem, anthem and cultural icons, after the Assembly approved two bills.",
-      "The laws set protocol for displaying the state flag and provide safeguards for notified cultural symbols."
+      "Karnataka is planning elephant reserves in three districts as part of efforts to address human-wildlife conflict, The Economic Times reported.",
+      "The proposal comes amid fragmented corridors and recurring encounters between elephants and residents in forest-edge areas."
     ],
-    "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-first-state-legally-protect-flag-emblem-anthem-asmite-bill-11015447/lite/"
+    "moreUrl": "https://economictimes.indiatimes.com/news/india/karnataka-to-set-up-elephant-reserves-in-three-districts-to-curb-human-wildlife-conflict/articleshow/136965000.cms"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • ROAD SAFETY, POLICING & CIVIC LIFE —",
+      "separator": "— BENGALURU • DRUGS, METRO & AIRPORT TRAFFIC —",
       "className": "lower-page-grid",
-      "ariaLabel": "Dangerous driving FIRs, police arrest encounter and GBA election preparations",
+      "ariaLabel": "Magic mushroom racket, airport road diversions and Inner Ring Metro proposal",
       "stories": [
         {
-          "headline": "TRAFFIC POLICE REGISTER 125 FIRs FOR DANGEROUS DRIVING IN A WEEK",
-          "className": "lower-column",
-          "kicker": "BENGALURU • TRAFFIC SAFETY",
-          "paragraphs": [
-            "Bengaluru Traffic Police registered more than 125 FIRs for dangerous violations including signal jumping, wrong-way driving and riding on footpaths.",
-            "The commissioner said cases would be filed when officers witness safety-threatening violations or when they cause crashes."
-          ],
-          "source": "The News Minute",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://www.thenewsminute.com/karnataka/bengaluru-motorists-face-firs-for-red-light-jumping-wrong-side-driving-and-stunts"
+          "source": "The Hans India",
+          "paragraphs": [
+            "Bengaluru police arrested two men after uncovering an alleged psilocybin production unit operating from a rented property under the cover of a mushroom farm.",
+            "Officers seized mushrooms, lab equipment and other material valued at about ₹15 lakh, police said."
+          ],
+          "kicker": "BENGALURU • NARCOTICS",
+          "className": "lower-column",
+          "headline": "POLICE BUST MAGIC MUSHROOM GROWING UNIT; TWO ARRESTED",
+          "moreUrl": "https://www.thehansindia.com/news/cities/bengaluru/bengaluru-police-bust-clandestine-magic-mushroom-manufacturing-unit-two-held-1154492"
         },
         {
-          "headline": "POLICE SHOOT TWO BROTHERS AFTER ALLEGED MACHETE ATTACK DURING RAID",
+          "headlineClass": "lower-headline",
+          "source": "Deccan Herald",
+          "paragraphs": [
+            "Night-time traffic diversions are in place on the Bengaluru airport road for metro construction work, with the arrangements scheduled to continue into March.",
+            "Motorists heading to Kempegowda International Airport should check current diversion instructions before travelling."
+          ],
+          "kicker": "BENGALURU • AIRPORT ROAD",
           "className": "lower-column center-border",
-          "kicker": "BENGALURU • POLICE OPERATION",
-          "paragraphs": [
-            "Police shot two brothers in the legs during an arrest attempt in Bannerghatta after they allegedly attacked officers with machetes.",
-            "The men were wanted in an attempted murder case and were taken to hospital; their mother was also arrested, police said."
-          ],
-          "source": "The Indian Express",
-          "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bannerghatta-police-shoot-two-brothers-machete-attack-bengaluru-11016102/"
+          "headline": "NIGHT TRAFFIC DIVERSION ON AIRPORT ROAD FOR METRO WORKS",
+          "moreUrl": "https://www.deccanherald.com/india/karnataka/bengaluru/metro-work-night-time-traffic-diversions-on-bengaluru-airport-road-till-march-21-2026-3830000"
         },
         {
-          "headline": "CITY CORPORATION INSPECTS SITES AHEAD OF GBA ELECTIONS",
+          "headlineClass": "lower-headline",
+          "source": "The Indian Express",
+          "paragraphs": [
+            "Bengaluru MP Tejasvi Surya urged progress on an Inner Ring Metro proposal to improve connections across the city.",
+            "The proposal would add a new transit link for commuters across key neighbourhoods."
+          ],
+          "kicker": "BENGALURU • URBAN TRANSPORT",
           "className": "lower-column",
-          "kicker": "BENGALURU • GBA ELECTIONS",
-          "paragraphs": [
-            "Bengaluru West City Corporation officials inspected locations being prepared for the upcoming Greater Bengaluru Authority elections.",
-            "The visits covered proposed election-related sites in Malleshwaram, Vijayanagar and Mahalakshmipura."
-          ],
-          "source": "Zee News Kannada",
-          "headlineClass": "lower-headline",
-          "moreUrl": "https://www.zeenewskannada.com/karnataka/bengaluru/article-gba-election-preparations-intensify-by-bengaluru-west-city-corporation-432216"
+          "headline": "MP SEEKS PUSH FOR INNER RING METRO CONNECTION",
+          "moreUrl": "https://navasamaja.com/bengaluru/"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • EARTHQUAKE, WATER & STATE IDENTITY —",
+      "separator": "— KARNATAKA • ELEPHANT HABITAT, RURAL PROPERTY & MEKEDATU —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Dakshina Kannada earthquake, Yelahanka water concerns and state symbols legislation",
+      "ariaLabel": "Elephant reserves, e-Swathu registrations and Mekedatu water project",
       "stories": [
         {
-          "headline": "4.0-MAGNITUDE QUAKE SHAKES DAKSHINA KANNADA AND NEIGHBOURING DISTRICTS",
-          "className": "section-lead",
-          "kicker": "KARNATAKA • EARTHQUAKE",
-          "paragraphs": [
-            "A magnitude 4.0 earthquake struck Dakshina Kannada on Tuesday morning, with tremors reported in parts of Kodagu, Chikkamagaluru and Hassan.",
-            "The epicentre was near Muchiradka village. The state disaster monitoring centre said the moderate event did not warrant panic."
-          ],
-          "source": "The Print / PTI",
           "headlineClass": "section-headline",
-          "moreUrl": "https://theprint.in/india/magnitude-4-0-earthquake-jolts-ktakas-dakshina-kannada-tremors-felt-in-neighbouring-districts/3133353/"
+          "source": "The Economic Times",
+          "paragraphs": [
+            "Karnataka plans to establish elephant reserves in three districts to help curb human-wildlife conflict and protect habitat.",
+            "The proposal follows repeated encounters and concerns about fragmented elephant corridors."
+          ],
+          "kicker": "KARNATAKA • HUMAN-WILDLIFE CONFLICT",
+          "className": "section-lead",
+          "headline": "STATE PLANS ELEPHANT RESERVES IN THREE DISTRICTS",
+          "moreUrl": "https://economictimes.indiatimes.com/news/india/karnataka-to-set-up-elephant-reserves-in-three-districts-to-curb-human-wildlife-conflict/articleshow/136965000.cms"
         },
         {
-          "headline": "LOKAYUKTA SEEKS ACTION AS 20 OF 24 RO PLANTS IN YELAHANKA FAIL",
-          "className": "section-brief",
-          "kicker": "BENGALURU • WATER ACCESS",
-          "paragraphs": [
-            "The Lokayukta directed officials to address drinking-water access in five Yelahanka gram panchayats after finding most installed reverse-osmosis plants defunct.",
-            "Twenty plants were reported out of service and four only partly functioning, according to the city brief."
-          ],
-          "source": "NYOOOZ",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://www.nyoooz.com/bengaluru/brief/2026-12-22"
+          "source": "Oneindia Kannada",
+          "paragraphs": [
+            "Karnataka set a target to issue e-Swathu records to at least five lakh eligible rural properties by the end of December.",
+            "Minister Eshwar Khandre directed officials to speed up registrations under the rural property documentation programme."
+          ],
+          "kicker": "KARNATAKA • RURAL PROPERTY",
+          "className": "section-brief",
+          "headline": "STATE TARGETS FIVE LAKH E-SWATHU RECORDS BY YEAR END",
+          "moreUrl": "https://kannada.oneindia.com/news/karnataka/karnataka-government-target-5-lakh-e-swathu-certificates-year-end-eshwar-khandre-issues-strict-ins-478481.html"
         },
         {
-          "headline": "ASSEMBLY APPROVES LEGAL PROTECTION FOR KARNATAKA SYMBOLS",
-          "className": "section-brief",
-          "kicker": "KARNATAKA • STATE SYMBOLS",
-          "paragraphs": [
-            "The Karnataka Assembly passed bills recognising and protecting the state flag, emblem, anthem and notified cultural icons.",
-            "The flag protocol requires the state flag to remain below and smaller than the national tricolour."
-          ],
-          "source": "The Indian Express",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-first-state-legally-protect-flag-emblem-anthem-asmite-bill-11015447/lite/"
+          "source": "The Bengaluru Live",
+          "paragraphs": [
+            "Karnataka Rajya Sabha MPs opposed a Tamil Nadu demand to withdraw permission for the Mekedatu project survey, citing the states interests.",
+            "The dispute concerns Karnataka plans for a proposed balancing reservoir on the Cauvery."
+          ],
+          "kicker": "KARNATAKA • MEKEDATU PROJECT",
+          "className": "section-brief",
+          "headline": "KARNATAKA MPs PUSH BACK ON DEMAND TO WITHDRAW MEKEDATU SURVEY APPROVAL",
+          "moreUrl": "https://thebengalurulive.com/karnataka/page/68/"
         }
       ]
     },
     {
-      "separator": "— INDIA • WOMEN, DIGITAL SAFETY & PUBLIC RULES —",
+      "separator": "— INDIA • DEFENCE, RAIL FARES & WATER RESOURCES —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Women livelihood transfer, UPI fraud rise and new immigration restrictions",
+      "ariaLabel": "Indigenous trainer aircraft, Vande Bharat fares and reservoir levels",
       "stories": [
         {
-          "headline": "PM TRANSFERS FIRST ₹10,000 INSTALMENT UNDER CM KAMAL YOJANA",
-          "className": "section-lead city-lead",
-          "kicker": "WOMEN • UTTAR PRADESH",
-          "paragraphs": [
-            "Prime Minister Narendra Modi released the first ₹10,000 instalment under Uttar Pradesh CM Kamal Yojana to support women livelihoods and entrepreneurship.",
-            "Eligible women can receive up to ₹20,000 in two instalments, with the scheme also linking participants to training and credit."
-          ],
+          "headlineClass": "section-headline",
           "source": "Akashvani News",
-          "headlineClass": "section-headline",
-          "moreUrl": "https://newsonair.gov.in/pm-releases-first-instalment-installment-of-rs-10000-under-cm-kamal-yojana-in-varanasi-to-promote-womens-economic-empowerment/"
+          "paragraphs": [
+            "The Indian Air Force inducted the HAL-built HTT-40 basic trainer aircraft, named Ankur, at Air Force Station Tambaram.",
+            "The aircraft is intended for basic training and has a majority of components sourced domestically."
+          ],
+          "kicker": "DEFENCE • INDIGENOUS AIRCRAFT",
+          "className": "section-lead city-lead",
+          "headline": "IAF INDUCTS HOME-BUILT HTT-40 TRAINER AIRCRAFT NAMED ANKUR",
+          "moreUrl": "https://newsonair.gov.in/"
         },
         {
-          "headline": "UPI FRAUD REPORTS REACH 19.45 LAKH IN EIGHT MONTHS",
-          "className": "section-brief",
-          "kicker": "DIGITAL PAYMENTS • FRAUD",
-          "paragraphs": [
-            "Government data showed 19.45 lakh reported UPI fraud cases involving ₹1,701.29 crore from April to November 2026.",
-            "The total exceeds the number and value reported over the full previous financial year, according to a written Lok Sabha reply."
-          ],
-          "source": "The Indian Express",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-22-2026-india-pm-modi-winter-session-lok-sabha-clat-consortium-delhi-high-court-new-zealand-cricket-11014809/lite/"
+          "source": "News9Live",
+          "paragraphs": [
+            "Railway Minister Ashwini Vaishnaw told Parliament that Vande Bharat fares remain below the cost of providing the service.",
+            "The statement came in a reply during the winter session as MPs raised questions about rail operations and pricing."
+          ],
+          "kicker": "RAILWAYS • Vande Bharat",
+          "className": "section-brief",
+          "headline": "RAIL FARES KEPT BELOW COST OF SERVICE, MINISTER TELLS LOK SABHA",
+          "moreUrl": "https://www.news9live.com/india/breaking-news-live-updates-today-headlines-23-12-2026-pm-modi-hapur-up-elections-wb-mine-kyiv-3035743"
         },
         {
-          "headline": "CENTRE BARS FOREIGNERS AND OCI HOLDERS FROM CERTAIN PROTESTS",
-          "className": "section-brief",
-          "kicker": "IMMIGRATION • OCI CARDHOLDERS",
-          "paragraphs": [
-            "Amended immigration rules bar foreign nationals in India from protests and agitations against the state or its development works.",
-            "The order also restricts OCI cardholders to activities permitted under the Citizenship Act."
-          ],
-          "source": "The Indian Express",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/article/india/centre-bars-foreigners-from-joining-protests-agitating-against-state-oci-card-holders-face-restrictions-too-11015721/"
+          "source": "The Hindu",
+          "paragraphs": [
+            "Storage in major reservoirs across India was reported at 22 per cent below normal levels, raising concern over water availability.",
+            "The shortfall was highlighted in a national current-affairs roundup citing The Hindu."
+          ],
+          "kicker": "WATER • RESERVOIR STORAGE",
+          "className": "section-brief",
+          "headline": "WATER IN MAJOR INDIAN RESERVOIRS 22 PER CENT BELOW NORMAL",
+          "moreUrl": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558/"
         }
       ]
     },
     {
-      "separator": "— SPORT • WOMENS ODI SWEEP, BOXING & TEST CRICKET —",
+      "separator": "— SPORT • INDIA T20 WIN, VOLLEYBALL & FOOTBALL —",
       "className": "news-section sports-section",
-      "ariaLabel": "India women sweep ODI series in South Africa, Nikhat Zareen wins nationals and New Zealand beat Australia",
+      "ariaLabel": "India beat Sri Lanka in first T20I, Ahmedabad win Prime Volleyball League and AIFF leadership",
       "stories": [
         {
-          "headline": "MANDHANA AND VERMA HUNDREDS POWER INDIA TO 3–0 ODI SWEEP",
-          "className": "section-lead",
-          "kicker": "CRICKET • INDIA WOMEN",
-          "paragraphs": [
-            "Smriti Mandhana and Shafali Verma scored centuries as India beat South Africa by 154 runs in the third ODI to complete a 3–0 series sweep.",
-            "India made 378 for five before bowling South Africa out for 224; Verma took four wickets after scoring 131."
-          ],
-          "source": "BCCI",
           "headlineClass": "section-headline",
-          "moreUrl": "https://www.bcci.tv/matches/242330/south-africa-women-vs-india-women/match-details"
+          "source": "BCCI",
+          "paragraphs": [
+            "India defeated Sri Lanka by five wickets in the first T20I at Rajkot, chasing 169 in 16.3 overs.",
+            "Naman Dhir finished unbeaten on 28 as India went 1–0 up in the three-match series."
+          ],
+          "kicker": "CRICKET • INDIA VS SRI LANKA",
+          "className": "section-lead",
+          "headline": "INDIA CHASE 169 TO BEAT SRI LANKA IN RAJKOT T20I",
+          "moreUrl": "https://www.bcci.tv/matches/18d813c0-a7e3-42dd-a3a2-382251cc41ee/india-vs-sri-lanka/scorecard"
         },
         {
-          "headline": "NIKHAT ZAREEN WINS NATIONAL TITLE IN NEW 54KG DIVISION",
+          "headlineClass": "lower-headline",
+          "source": "Prime Volleyball League",
+          "paragraphs": [
+            "Ahmedabad Defenders defeated defending champions Bengaluru Torpedoes in the Prime Volleyball League final.",
+            "The match was played on Wednesday, December 23, in Ahmedabad."
+          ],
+          "kicker": "VOLLEYBALL • PVL FINAL",
           "className": "section-brief listings-box",
-          "kicker": "BOXING • NATIONAL CHAMPIONSHIPS",
-          "paragraphs": [
-            "Nikhat Zareen won the women 54kg national boxing final, edging Preeti Pawar on a split decision.",
-            "It was her first competition after knee surgery and a move up from the 51kg division."
-          ],
-          "source": "The Indian Express",
-          "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/article/sports/nikhat-zareen-triumphant-leap-51-kg-national-title-11014118/lite/"
+          "headline": "AHMEDABAD DEFENDERS BEAT BENGALURU TORPEDOES TO WIN PVL",
+          "moreUrl": "https://www.youtube.com/watch?v=lEtcIZr4aGc"
         },
         {
-          "headline": "NEW ZEALAND END 15-YEAR WAIT WITH TEST WIN IN AUSTRALIA",
-          "className": "section-brief classifieds-box",
-          "kicker": "TEST CRICKET • WORLD CHAMPIONSHIP",
-          "paragraphs": [
-            "New Zealand beat Australia in Adelaide for their first Test victory on Australian soil in 15 years, reshaping World Test Championship standings.",
-            "The result pushed New Zealand above Australia into second place in the current table."
-          ],
-          "source": "The Indian Express",
           "headlineClass": "lower-headline",
-          "moreUrl": "https://indianexpress.com/section/sports/"
+          "source": "myKhel",
+          "paragraphs": [
+            "Praful Patel was elected unopposed as president of the All India Football Federation, succeeding Kalyan Chaubey.",
+            "Patel previously led the national football body from 2009 to 2022."
+          ],
+          "kicker": "FOOTBALL • AIFF",
+          "className": "section-brief classifieds-box",
+          "headline": "PRAFUL PATEL RETURNS AS ALL INDIA FOOTBALL FEDERATION PRESIDENT",
+          "moreUrl": "https://www.mykhel.com/more-sports/december-21-sports-bulletin-praful-patel-takes-charge-of-aiff-arsenal-edge-man-utd-messi-hits-hat-462593.html"
         }
       ]
     }
