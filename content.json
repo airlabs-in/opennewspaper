@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: 17–28°C. No warning in force.",
+    "weatherSummary": "Cloudy with light rain or drizzle. Bengaluru: 17–28°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, THURSDAY, DECEMBER 24, 2026",
+    "dateline": "BENGALURU, FRIDAY, DECEMBER 25, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Partly cloudy skies. Temperatures: 17–28°C; no warning is in force.",
+    "text": "Generally cloudy with a chance of light rain or drizzle. Temperatures: 17–28°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "Associated Press",
-    "deck": "Afghan officials reported 12 dead and about 20 wounded in Paktika; Pakistan said it was targeting militants and accused Afghan territory of sheltering cross-border attacks.",
-    "kicker": "AFGHANISTAN • REGIONAL CONFLICT",
-    "headline": "PAKISTAN AIRSTRIKES IN AFGHANISTAN KILL CIVILIANS, TALIBAN GOVERNMENT SAYS",
+    "headline": "SHEIKH HASINA PLANS TO END EXILE IN INDIA AND RETURN TO BANGLADESH",
+    "moreUrl": "https://apnews.com/article/782193e60273326953ca2cadad1e4a23",
+    "kicker": "BANGLADESH • POLITICAL CRISIS",
     "paragraphs": [
-      "Pakistan carried out airstrikes in eastern Afghanistan, with Afghan officials reporting civilian deaths and injuries in Paktika province, The Associated Press reported.",
-      "Pakistan described the operation as counterterrorism action. The competing accounts and casualty figures could not be independently verified."
+      "Bangladesh former Prime Minister Sheikh Hasina plans to return home by December 26 after more than two years in exile in India, an aide told The Associated Press.",
+      "Hasina fled in 2024 and was sentenced to death by a special tribunal. Her proposed return comes as political tensions rise in Bangladesh."
     ],
-    "moreUrl": "https://apnews.com/article/dd9fcdd4d49f620ac556dcf2e74ca467"
+    "source": "Associated Press",
+    "deck": "An aide said the former prime minister intends to return by Saturday night through a land border, amid rising tensions and a death sentence issued in her absence."
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Economic Times",
-    "kicker": "KARNATAKA • WILDLIFE",
-    "headline": "KARNATAKA TO CREATE ELEPHANT RESERVES IN THREE DISTRICTS",
-    "subhead": "The plan aims to reduce human-elephant conflict by securing habitat and movement corridors in districts affected by repeated encounters.",
+    "source": "The Indian Express",
+    "kicker": "WEST BENGAL • MINE DISASTER",
+    "headline": "CHINAKURI MINE DEWATERING EXPECTED TO BEGIN AS RESCUE CONTINUES",
+    "subhead": "No bodies were recovered overnight as teams prepared to pump water from the blast-hit mine; Rahul Gandhi was expected to meet affected families.",
     "paragraphs": [
-      "Karnataka is planning elephant reserves in three districts as part of efforts to address human-wildlife conflict, The Economic Times reported.",
-      "The proposal comes amid fragmented corridors and recurring encounters between elephants and residents in forest-edge areas."
+      "Rescue work continued at the Chinakuri mine in West Bengal, where an explosion earlier this month killed dozens of workers. Dewatering was expected to begin Thursday.",
+      "The Indian Express reported that no bodies were recovered overnight as authorities prepared the next stage of operations."
     ],
-    "moreUrl": "https://economictimes.indiatimes.com/news/india/karnataka-to-set-up-elephant-reserves-in-three-districts-to-curb-human-wildlife-conflict/articleshow/136965000.cms"
+    "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-december-2026-balaji-telefilms-firing-encounter-akhilesh-yadav-congress-gaddar-delhi-fog-flights-asansol-mine-blast-11018937/lite/"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • DRUGS, METRO & AIRPORT TRAFFIC —",
+      "separator": "— BENGALURU • CITY POLICING, AIRPORT & COMMUNITY —",
       "className": "lower-page-grid",
-      "ariaLabel": "Magic mushroom racket, airport road diversions and Inner Ring Metro proposal",
+      "ariaLabel": "Bengaluru police commissionerates, airport traffic diversions and civic news",
       "stories": [
         {
+          "kicker": "BENGALURU • POLICING",
+          "headline": "BENGALURU POLICE NOW OPERATE UNDER FIVE COMMISSIONERATES",
+          "moreUrl": "https://thebengalurulive.com/",
           "headlineClass": "lower-headline",
-          "source": "The Hans India",
-          "paragraphs": [
-            "Bengaluru police arrested two men after uncovering an alleged psilocybin production unit operating from a rented property under the cover of a mushroom farm.",
-            "Officers seized mushrooms, lab equipment and other material valued at about ₹15 lakh, police said."
-          ],
-          "kicker": "BENGALURU • NARCOTICS",
           "className": "lower-column",
-          "headline": "POLICE BUST MAGIC MUSHROOM GROWING UNIT; TWO ARRESTED",
-          "moreUrl": "https://www.thehansindia.com/news/cities/bengaluru/bengaluru-police-bust-clandestine-magic-mushroom-manufacturing-unit-two-held-1154492"
+          "paragraphs": [
+            "Bengaluru police operations have shifted to five territorial commissionerates covering the city North, South, East, West and Central zones.",
+            "The new structure places the zonal commissioners under the Chief Commissioner of Police."
+          ],
+          "source": "The Bengaluru Live"
         },
         {
+          "kicker": "BENGALURU • AIRPORT ACCESS",
+          "headline": "TRAFFIC CHANGES PLANNED AT FOUR AIRPORT ROAD JUNCTIONS",
+          "moreUrl": "https://thebengalurulive.com/",
           "headlineClass": "lower-headline",
-          "source": "Deccan Herald",
-          "paragraphs": [
-            "Night-time traffic diversions are in place on the Bengaluru airport road for metro construction work, with the arrangements scheduled to continue into March.",
-            "Motorists heading to Kempegowda International Airport should check current diversion instructions before travelling."
-          ],
-          "kicker": "BENGALURU • AIRPORT ROAD",
           "className": "lower-column center-border",
-          "headline": "NIGHT TRAFFIC DIVERSION ON AIRPORT ROAD FOR METRO WORKS",
-          "moreUrl": "https://www.deccanherald.com/india/karnataka/bengaluru/metro-work-night-time-traffic-diversions-on-bengaluru-airport-road-till-march-21-2026-3830000"
+          "paragraphs": [
+            "Traffic changes are planned at Bagalur Cross, Kogilu Cross, Yelahanka Bypass and Vidyanagar on routes serving Kempegowda International Airport.",
+            "Motorists should watch for updated diversion arrangements as work and traffic management proceed."
+          ],
+          "source": "The Bengaluru Live"
         },
         {
+          "kicker": "BENGALURU • STARTUPS",
+          "headline": "THREE KARNATAKA STARTUPS RECEIVE SUPPORT UNDER STARTUP INDIA FUND",
+          "moreUrl": "https://www.thebengalurulive.com/",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "paragraphs": [
-            "Bengaluru MP Tejasvi Surya urged progress on an Inner Ring Metro proposal to improve connections across the city.",
-            "The proposal would add a new transit link for commuters across key neighbourhoods."
-          ],
-          "kicker": "BENGALURU • URBAN TRANSPORT",
           "className": "lower-column",
-          "headline": "MP SEEKS PUSH FOR INNER RING METRO CONNECTION",
-          "moreUrl": "https://navasamaja.com/bengaluru/"
+          "paragraphs": [
+            "Three Karnataka startups were funded under the Startup India Fund of Funds 2.0, with the state leading the count among states, a Lok Sabha reply said.",
+            "The programme channels investment through alternative investment funds to support startup growth."
+          ],
+          "source": "The Times of India"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • ELEPHANT HABITAT, RURAL PROPERTY & MEKEDATU —",
+      "separator": "— KARNATAKA • RAIL, APPRENTICESHIPS & WATER —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Elephant reserves, e-Swathu registrations and Mekedatu water project",
+      "ariaLabel": "Bengaluru train schedule, apprenticeship figures and water project",
       "stories": [
         {
+          "kicker": "KARNATAKA • RAILWAYS",
+          "headline": "BENGALURU-NEW DELHI SPECIAL TRAIN RESCHEDULED ON DECEMBER 24",
+          "moreUrl": "https://thebengalurulive.com/",
           "headlineClass": "section-headline",
-          "source": "The Economic Times",
-          "paragraphs": [
-            "Karnataka plans to establish elephant reserves in three districts to help curb human-wildlife conflict and protect habitat.",
-            "The proposal follows repeated encounters and concerns about fragmented elephant corridors."
-          ],
-          "kicker": "KARNATAKA • HUMAN-WILDLIFE CONFLICT",
           "className": "section-lead",
-          "headline": "STATE PLANS ELEPHANT RESERVES IN THREE DISTRICTS",
-          "moreUrl": "https://economictimes.indiatimes.com/news/india/karnataka-to-set-up-elephant-reserves-in-three-districts-to-curb-human-wildlife-conflict/articleshow/136965000.cms"
+          "paragraphs": [
+            "Train 04005 from Bengaluru to New Delhi was rescheduled to depart at 6:30 am on December 24, railway information showed.",
+            "Passengers were advised to check the revised departure time and current railway updates."
+          ],
+          "source": "The Bengaluru Live"
         },
         {
+          "kicker": "KARNATAKA • APPRENTICESHIPS",
+          "headline": "BENGALURU URBAN ACCOUNTS FOR 19,880 NATIONAL APPRENTICESHIPS",
+          "moreUrl": "https://thebengalurulive.com/",
           "headlineClass": "lower-headline",
-          "source": "Oneindia Kannada",
-          "paragraphs": [
-            "Karnataka set a target to issue e-Swathu records to at least five lakh eligible rural properties by the end of December.",
-            "Minister Eshwar Khandre directed officials to speed up registrations under the rural property documentation programme."
-          ],
-          "kicker": "KARNATAKA • RURAL PROPERTY",
           "className": "section-brief",
-          "headline": "STATE TARGETS FIVE LAKH E-SWATHU RECORDS BY YEAR END",
-          "moreUrl": "https://kannada.oneindia.com/news/karnataka/karnataka-government-target-5-lakh-e-swathu-certificates-year-end-eshwar-khandre-issues-strict-ins-478481.html"
+          "paragraphs": [
+            "Karnataka had 24,513 apprentices under the National Apprenticeship Training Scheme in 2025–26, with 19,880 in Bengaluru Urban, the Centre told Parliament.",
+            "The figures highlight the concentration of apprenticeship placements in the state capital."
+          ],
+          "source": "The Bengaluru Live"
         },
         {
+          "kicker": "KARNATAKA • MEKEDATU",
+          "headline": "STATE MPs COUNTER TAMIL NADU DEMAND ON MEKEDATU SURVEY",
+          "moreUrl": "https://thebengalurulive.com/karnataka/page/68/",
           "headlineClass": "lower-headline",
-          "source": "The Bengaluru Live",
-          "paragraphs": [
-            "Karnataka Rajya Sabha MPs opposed a Tamil Nadu demand to withdraw permission for the Mekedatu project survey, citing the states interests.",
-            "The dispute concerns Karnataka plans for a proposed balancing reservoir on the Cauvery."
-          ],
-          "kicker": "KARNATAKA • MEKEDATU PROJECT",
           "className": "section-brief",
-          "headline": "KARNATAKA MPs PUSH BACK ON DEMAND TO WITHDRAW MEKEDATU SURVEY APPROVAL",
-          "moreUrl": "https://thebengalurulive.com/karnataka/page/68/"
+          "paragraphs": [
+            "Karnataka Rajya Sabha MPs opposed a Tamil Nadu demand to withdraw survey permission for the Mekedatu project.",
+            "The issue concerns Karnataka plans for a proposed Cauvery balancing reservoir."
+          ],
+          "source": "The Bengaluru Live"
         }
       ]
     },
     {
-      "separator": "— INDIA • DEFENCE, RAIL FARES & WATER RESOURCES —",
+      "separator": "— INDIA • BANGLADESH, PARLIAMENT & INVESTIGATION —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Indigenous trainer aircraft, Vande Bharat fares and reservoir levels",
+      "ariaLabel": "Hasina return plan, Parliament banking bill and Bank of Maharashtra cyber heist",
       "stories": [
         {
+          "kicker": "PARLIAMENT • BANKING REFORM",
+          "headline": "BANKING GOVERNANCE REFORM BILL REFERRED TO PARLIAMENTARY PANEL",
+          "moreUrl": "https://www.educationtimes.com/learning/current-affairs-today-24-december-2026-important-national-and-international-news-updates/amp_articleshow/137009950.cms",
           "headlineClass": "section-headline",
-          "source": "Akashvani News",
-          "paragraphs": [
-            "The Indian Air Force inducted the HAL-built HTT-40 basic trainer aircraft, named Ankur, at Air Force Station Tambaram.",
-            "The aircraft is intended for basic training and has a majority of components sourced domestically."
-          ],
-          "kicker": "DEFENCE • INDIGENOUS AIRCRAFT",
           "className": "section-lead city-lead",
-          "headline": "IAF INDUCTS HOME-BUILT HTT-40 TRAINER AIRCRAFT NAMED ANKUR",
-          "moreUrl": "https://newsonair.gov.in/"
+          "paragraphs": [
+            "The Lok Sabha referred the Banking Corporate Governance Reforms Bill to the Parliamentary Standing Committee on Finance for scrutiny.",
+            "The measure was introduced during the winter session alongside three GST amendment bills."
+          ],
+          "source": "The Times of India"
         },
         {
+          "kicker": "CYBERCRIME • BANK OF MAHARASHTRA",
+          "headline": "POLICE TRACE ₹51 CRORE IN BANK CYBER HEIST WITHDRAWALS",
+          "moreUrl": "https://indianexpress.com/article/cities/pune/bom-cyber-heist-police-say-rs-51-cr-withdrawn-across-13-states-11018812/",
           "headlineClass": "lower-headline",
-          "source": "News9Live",
-          "paragraphs": [
-            "Railway Minister Ashwini Vaishnaw told Parliament that Vande Bharat fares remain below the cost of providing the service.",
-            "The statement came in a reply during the winter session as MPs raised questions about rail operations and pricing."
-          ],
-          "kicker": "RAILWAYS • Vande Bharat",
           "className": "section-brief",
-          "headline": "RAIL FARES KEPT BELOW COST OF SERVICE, MINISTER TELLS LOK SABHA",
-          "moreUrl": "https://www.news9live.com/india/breaking-news-live-updates-today-headlines-23-12-2026-pm-modi-hapur-up-elections-wb-mine-kyiv-3035743"
+          "paragraphs": [
+            "Investigators say ₹51 crore of the amount stolen from Bank of Maharashtra was withdrawn in cash across 13 states.",
+            "The probe is following transactions and alleged mule-account networks linked to the cyberattack."
+          ],
+          "source": "The Indian Express"
         },
         {
+          "kicker": "INDIA • NEPAL RELATIONS",
+          "headline": "MODI AND NEPAL PM DISCUSS BILATERAL TIES IN PHONE CALL",
+          "moreUrl": "https://newznow.in/en/news/17974",
           "headlineClass": "lower-headline",
-          "source": "The Hindu",
-          "paragraphs": [
-            "Storage in major reservoirs across India was reported at 22 per cent below normal levels, raising concern over water availability.",
-            "The shortfall was highlighted in a national current-affairs roundup citing The Hindu."
-          ],
-          "kicker": "WATER • RESERVOIR STORAGE",
           "className": "section-brief",
-          "headline": "WATER IN MAJOR INDIAN RESERVOIRS 22 PER CENT BELOW NORMAL",
-          "moreUrl": "https://www.nextias.com/ca/headlines-of-the-day/23-12-2026/91558/"
+          "paragraphs": [
+            "Prime Minister Narendra Modi spoke by telephone with Nepal Prime Minister Balendra Shah on Thursday about strengthening bilateral relations.",
+            "The leaders reaffirmed their governments commitment to the close India-Nepal partnership."
+          ],
+          "source": "NewzNow"
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA T20 WIN, VOLLEYBALL & FOOTBALL —",
+      "separator": "— SPORT • INDIA T20 SERIES, BADMINTON & WRESTLING —",
       "className": "news-section sports-section",
-      "ariaLabel": "India beat Sri Lanka in first T20I, Ahmedabad win Prime Volleyball League and AIFF leadership",
+      "ariaLabel": "India clinch T20 series, national badminton championships and wrestling gold",
       "stories": [
         {
-          "headlineClass": "section-headline",
-          "source": "BCCI",
-          "paragraphs": [
-            "India defeated Sri Lanka by five wickets in the first T20I at Rajkot, chasing 169 in 16.3 overs.",
-            "Naman Dhir finished unbeaten on 28 as India went 1–0 up in the three-match series."
-          ],
           "kicker": "CRICKET • INDIA VS SRI LANKA",
+          "headline": "INDIA BEAT SRI LANKA BY 30 RUNS TO CLINCH T20I SERIES",
+          "moreUrl": "https://www.bcci.tv/matches/237266/More",
+          "headlineClass": "section-headline",
           "className": "section-lead",
-          "headline": "INDIA CHASE 169 TO BEAT SRI LANKA IN RAJKOT T20I",
-          "moreUrl": "https://www.bcci.tv/matches/18d813c0-a7e3-42dd-a3a2-382251cc41ee/india-vs-sri-lanka/scorecard"
+          "paragraphs": [
+            "India defeated Sri Lanka by 30 runs in the second T20I at Cuttack to take an unassailable 2–0 lead in the three-match series.",
+            "India posted 191 for eight before restricting Sri Lanka to 161 for seven."
+          ],
+          "source": "BCCI"
         },
         {
+          "kicker": "BADMINTON • NATIONAL CHAMPIONSHIPS",
+          "headline": "ANMOL KHARB AND DHRUV NEGI WIN SENIOR NATIONAL SINGLES TITLES",
+          "moreUrl": "https://m.rediff.com/archives?section=sports",
           "headlineClass": "lower-headline",
-          "source": "Prime Volleyball League",
-          "paragraphs": [
-            "Ahmedabad Defenders defeated defending champions Bengaluru Torpedoes in the Prime Volleyball League final.",
-            "The match was played on Wednesday, December 23, in Ahmedabad."
-          ],
-          "kicker": "VOLLEYBALL • PVL FINAL",
           "className": "section-brief listings-box",
-          "headline": "AHMEDABAD DEFENDERS BEAT BENGALURU TORPEDOES TO WIN PVL",
-          "moreUrl": "https://www.youtube.com/watch?v=lEtcIZr4aGc"
+          "paragraphs": [
+            "Anmol Kharb and Dhruv Negi won the women and men singles titles at the 88th Senior National Badminton Championships in Bhubaneswar.",
+            "The national finals concluded on December 24."
+          ],
+          "source": "Rediff"
         },
         {
+          "kicker": "WRESTLING • NATIONAL CHAMPIONSHIPS",
+          "headline": "SUNIL KUMAR AND NITESH SIWACH CLAIM GRECO-ROMAN GOLD",
+          "moreUrl": "https://saachibaat.com/sports/trending-sports-news-24-december-2026/",
           "headlineClass": "lower-headline",
-          "source": "myKhel",
-          "paragraphs": [
-            "Praful Patel was elected unopposed as president of the All India Football Federation, succeeding Kalyan Chaubey.",
-            "Patel previously led the national football body from 2009 to 2022."
-          ],
-          "kicker": "FOOTBALL • AIFF",
           "className": "section-brief classifieds-box",
-          "headline": "PRAFUL PATEL RETURNS AS ALL INDIA FOOTBALL FEDERATION PRESIDENT",
-          "moreUrl": "https://www.mykhel.com/more-sports/december-21-sports-bulletin-praful-patel-takes-charge-of-aiff-arsenal-edge-man-utd-messi-hits-hat-462593.html"
+          "paragraphs": [
+            "Asian Games medallist Sunil Kumar and Nitesh Siwach won Greco-Roman gold medals at the Senior National Wrestling Championships in Varanasi.",
+            "Kumar won his final 4–1; Siwach secured his title by technical superiority."
+          ],
+          "source": "Saachi Baat"
         }
       ]
     }
