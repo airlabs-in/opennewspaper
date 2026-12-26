@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Cloudy with light rain or drizzle. Bengaluru: 17–28°C. No warning in force.",
+    "weatherSummary": "Generally cloudy with light rain or drizzle. Bengaluru: 17–28°C. No warning in force.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, FRIDAY, DECEMBER 25, 2026",
+    "dateline": "BENGALURU, SATURDAY, DECEMBER 26, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,204 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Generally cloudy with a chance of light rain or drizzle. Temperatures: 17–28°C; no warning is in force.",
+    "text": "Generally cloudy with light rain or drizzle. Temperatures: 17–28°C; no warning is in force.",
     "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "headline": "SHEIKH HASINA PLANS TO END EXILE IN INDIA AND RETURN TO BANGLADESH",
-    "moreUrl": "https://apnews.com/article/782193e60273326953ca2cadad1e4a23",
-    "kicker": "BANGLADESH • POLITICAL CRISIS",
+    "source": "The Times of India",
+    "kicker": "BENGALURU • NEW YEAR SAFETY",
+    "headline": "BENGALURU PLANS 20,300 POLICE, METRO TILL 3 AM FOR NEW YEAR",
+    "deck": "A new city portal will map traffic restrictions, emergency help, public transport, hospitals and women safety points for December 31 celebrations.",
     "paragraphs": [
-      "Bangladesh former Prime Minister Sheikh Hasina plans to return home by December 26 after more than two years in exile in India, an aide told The Associated Press.",
-      "Hasina fled in 2024 and was sentenced to death by a special tribunal. Her proposed return comes as political tensions rise in Bangladesh."
+      "Bengaluru will deploy about 20,300 police personnel and extend Metro services until 3 am on New Year night, Home Minister Priyank Kharge said.",
+      "The portal lists safety advisories, traffic plans, police stations, watchtowers, ambulances, parking and pick-up points; MG Road station will close from 10 pm."
     ],
-    "source": "Associated Press",
-    "deck": "An aide said the former prime minister intends to return by Saturday night through a land border, amid rising tensions and a death sentence issued in her absence."
+    "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-preps-for-new-year-celebrations/articleshow/137044389.cms"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "WEST BENGAL • MINE DISASTER",
-    "headline": "CHINAKURI MINE DEWATERING EXPECTED TO BEGIN AS RESCUE CONTINUES",
-    "subhead": "No bodies were recovered overnight as teams prepared to pump water from the blast-hit mine; Rahul Gandhi was expected to meet affected families.",
+    "source": "The Economic Times",
+    "kicker": "RURAL LIVELIHOODS • DROUGHT RELIEF",
+    "headline": "DROUGHT-HIT HOUSEHOLDS IN FIVE STATES GET 50 EXTRA WORKDAYS",
+    "subhead": "The additional guarantee brings eligible rural households to 175 workdays in FY27 under the Viksit Bharat–G RAM G scheme.",
     "paragraphs": [
-      "Rescue work continued at the Chinakuri mine in West Bengal, where an explosion earlier this month killed dozens of workers. Dewatering was expected to begin Thursday.",
-      "The Indian Express reported that no bodies were recovered overnight as authorities prepared the next stage of operations."
+      "The Rural Development Ministry approved 50 extra days of guaranteed employment in notified drought-hit areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra.",
+      "Eligible households can receive 175 days of work in 2026–27, compared with the existing 125-day provision."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-december-2026-balaji-telefilms-firing-encounter-akhilesh-yadav-congress-gaddar-delhi-fog-flights-asansol-mine-blast-11018937/lite/"
+    "moreUrl": "https://economictimes.indiatimes.com/news/india/drought-hit-rural-households-in-5-states-get-50-extra-workdays-bringing-fy27-guarantee-to-175-days/articleshow/137026260.cms"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • CITY POLICING, AIRPORT & COMMUNITY —",
+      "separator": "— BENGALURU • NEW YEAR, WORKERS & CONSUMERS —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru police commissionerates, airport traffic diversions and civic news",
+      "ariaLabel": "New Year safety portal, Anganwadi protest and consumer affairs directorate",
       "stories": [
         {
-          "kicker": "BENGALURU • POLICING",
-          "headline": "BENGALURU POLICE NOW OPERATE UNDER FIVE COMMISSIONERATES",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headlineClass": "lower-headline",
           "className": "lower-column",
+          "headlineClass": "lower-headline",
+          "source": "ThePrint",
+          "kicker": "KARNATAKA • HUMAN-WILDLIFE CONFLICT",
+          "headline": "FOREST TEAMS SEARCH FOR TIGER AFTER FATAL KODAGU ATTACK",
           "paragraphs": [
-            "Bengaluru police operations have shifted to five territorial commissionerates covering the city North, South, East, West and Central zones.",
-            "The new structure places the zonal commissioners under the Chief Commissioner of Police."
+            "Three Kumki elephants, drones and hundreds of forest officials are searching for the tiger that killed an 82-year-old man in Kodagu.",
+            "The attack in Begur came days after four people were killed in elephant attacks nearby, intensifying concern about human-wildlife conflict."
           ],
-          "source": "The Bengaluru Live"
+          "moreUrl": "https://theprint.in/environment/kumkis-drones-and-300-people-search-for-tiger-after-fatal-attack-on-82-year-old-in-kodagu/3136203/"
         },
         {
-          "kicker": "BENGALURU • AIRPORT ACCESS",
-          "headline": "TRAFFIC CHANGES PLANNED AT FOUR AIRPORT ROAD JUNCTIONS",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headlineClass": "lower-headline",
           "className": "lower-column center-border",
+          "headlineClass": "lower-headline",
+          "source": "The Week / PTI",
+          "kicker": "BENGALURU • ANGANWADI PROTEST",
+          "headline": "CM WARNS OF ACTION AS ANGANWADI WORKERS PROTEST ENTERS DAY 11",
           "paragraphs": [
-            "Traffic changes are planned at Bagalur Cross, Kogilu Cross, Yelahanka Bypass and Vidyanagar on routes serving Kempegowda International Airport.",
-            "Motorists should watch for updated diversion arrangements as work and traffic management proceed."
+            "Karnataka Chief Minister D K Shivakumar warned of legal action if striking Anganwadi workers continued their agitation, which entered its 11th day.",
+            "Workers are seeking higher monthly honorariums, regularisation and written assurances on their demands."
           ],
-          "source": "The Bengaluru Live"
+          "moreUrl": "https://www.theweek.in/wire-updates/national/2026/12/25/cm-shivakumar-warns-of-legal-action-against-striking-anganwadi-workers.html"
         },
         {
-          "kicker": "BENGALURU • STARTUPS",
-          "headline": "THREE KARNATAKA STARTUPS RECEIVE SUPPORT UNDER STARTUP INDIA FUND",
-          "moreUrl": "https://www.thebengalurulive.com/",
-          "headlineClass": "lower-headline",
           "className": "lower-column",
+          "headlineClass": "lower-headline",
+          "source": "The Hindu",
+          "kicker": "KARNATAKA • CONSUMER RIGHTS",
+          "headline": "KARNATAKA OPENS INDIA’S FIRST CONSUMER AFFAIRS DIRECTORATE",
           "paragraphs": [
-            "Three Karnataka startups were funded under the Startup India Fund of Funds 2.0, with the state leading the count among states, a Lok Sabha reply said.",
-            "The programme channels investment through alternative investment funds to support startup growth."
+            "Karnataka launched a dedicated Directorate of Consumer Affairs to monitor unfair practices and protect consumers in physical and digital marketplaces.",
+            "The state recorded 76,867 National Consumer Helpline complaints in 2023–24, the highest among southern states."
           ],
-          "source": "The Times of India"
+          "moreUrl": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.25_12_2026.pdf#page=3"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • RAIL, APPRENTICESHIPS & WATER —",
+      "separator": "— KARNATAKA • POLICE ACCOUNTABILITY, WORK & RAIL —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Bengaluru train schedule, apprenticeship figures and water project",
+      "ariaLabel": "Lokayukta action, rural work guarantee and cancelled Bengaluru MEMU services",
       "stories": [
         {
-          "kicker": "KARNATAKA • RAILWAYS",
-          "headline": "BENGALURU-NEW DELHI SPECIAL TRAIN RESCHEDULED ON DECEMBER 24",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headlineClass": "section-headline",
           "className": "section-lead",
+          "headlineClass": "section-headline",
+          "source": "Hindustan Times",
+          "kicker": "KARNATAKA • POLICE ACCOUNTABILITY",
+          "headline": "LOKAYUKTA PROBES FIVE OFFICERS AFTER A MURDER VICTIM IS FOUND ALIVE",
           "paragraphs": [
-            "Train 04005 from Bengaluru to New Delhi was rescheduled to depart at 6:30 am on December 24, railway information showed.",
-            "Passengers were advised to check the revised departure time and current railway updates."
+            "The Karnataka Lokayukta opened a case against five police officers over alleged negligence in an investigation that jailed a man for two and a half years for a murder in which the woman was later found alive.",
+            "The inquiry concerns alleged investigative failures and custodial torture, according to the report."
           ],
-          "source": "The Bengaluru Live"
+          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/man-jailed-for-2-5-years-for-murder-of-woman-later-found-alive-lokayukta-books-5-cops-101798121590880-amp.html"
         },
         {
-          "kicker": "KARNATAKA • APPRENTICESHIPS",
-          "headline": "BENGALURU URBAN ACCOUNTS FOR 19,880 NATIONAL APPRENTICESHIPS",
-          "moreUrl": "https://thebengalurulive.com/",
-          "headlineClass": "lower-headline",
           "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Bengaluru Live",
+          "kicker": "BENGALURU • COMMUTER RAIL",
+          "headline": "BANGARAPET-BENGALURU MEMU SERVICES CANCELLED ON THREE DATES",
           "paragraphs": [
-            "Karnataka had 24,513 apprentices under the National Apprenticeship Training Scheme in 2025–26, with 19,880 in Bengaluru Urban, the Centre told Parliament.",
-            "The figures highlight the concentration of apprenticeship placements in the state capital."
+            "Bangarapet–Bengaluru MEMU trains were cancelled on December 24, 26 and 27, according to the railway update.",
+            "Passengers on the route should check railway notices for affected services and alternate travel options."
           ],
-          "source": "The Bengaluru Live"
+          "moreUrl": "https://thebengalurulive.com/"
         },
         {
-          "kicker": "KARNATAKA • MEKEDATU",
-          "headline": "STATE MPs COUNTER TAMIL NADU DEMAND ON MEKEDATU SURVEY",
-          "moreUrl": "https://thebengalurulive.com/karnataka/page/68/",
-          "headlineClass": "lower-headline",
           "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Times of India",
+          "kicker": "KARNATAKA • FOOD SAFETY",
+          "headline": "INSPECTORS CHECK 220 BAKERIES, ISSUE 48 NOTICES IN KARNATAKA",
           "paragraphs": [
-            "Karnataka Rajya Sabha MPs opposed a Tamil Nadu demand to withdraw survey permission for the Mekedatu project.",
-            "The issue concerns Karnataka plans for a proposed Cauvery balancing reservoir."
+            "Food safety officials inspected 220 bakeries across Karnataka and issued notices to 48 establishments after checks on Christmas Eve.",
+            "The inspections covered hygiene and food handling as authorities stepped up checks during the festive season."
           ],
-          "source": "The Bengaluru Live"
+          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/food-safety-officials-inspect-220-bakeries-across-karnataka-issue-notices-to-48/articleshow/137046335.cms"
         }
       ]
     },
     {
-      "separator": "— INDIA • BANGLADESH, PARLIAMENT & INVESTIGATION —",
+      "separator": "— INDIA • MIGRATION, GST & DROUGHT EMPLOYMENT —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Hasina return plan, Parliament banking bill and Bank of Maharashtra cyber heist",
+      "ariaLabel": "India mobility agreements, GST amendments and drought employment guarantee",
       "stories": [
         {
-          "kicker": "PARLIAMENT • BANKING REFORM",
-          "headline": "BANKING GOVERNANCE REFORM BILL REFERRED TO PARLIAMENTARY PANEL",
-          "moreUrl": "https://www.educationtimes.com/learning/current-affairs-today-24-december-2026-important-national-and-international-news-updates/amp_articleshow/137009950.cms",
-          "headlineClass": "section-headline",
           "className": "section-lead city-lead",
+          "headlineClass": "section-headline",
+          "source": "ThePrint / PTI",
+          "kicker": "INDIA • MIGRATION AND MOBILITY",
+          "headline": "INDIA SIGNS 34 MOBILITY PACTS WITH 30 COUNTRIES, PARLIAMENT TOLD",
           "paragraphs": [
-            "The Lok Sabha referred the Banking Corporate Governance Reforms Bill to the Parliamentary Standing Committee on Finance for scrutiny.",
-            "The measure was introduced during the winter session alongside three GST amendment bills."
+            "India has signed 34 migration and mobility agreements or equivalent arrangements with 30 partner countries and regions, External Affairs Minister S Jaishankar told Parliament.",
+            "The agreements create structured pathways for students, researchers, professionals and skilled workers, the government said."
           ],
-          "source": "The Times of India"
+          "moreUrl": "https://theprint.in/india/india-has-signed-34-migration-and-mobility-pacts-with-30-countries-govt-in-parliament/3135701/"
         },
         {
-          "kicker": "CYBERCRIME • BANK OF MAHARASHTRA",
-          "headline": "POLICE TRACE ₹51 CRORE IN BANK CYBER HEIST WITHDRAWALS",
-          "moreUrl": "https://indianexpress.com/article/cities/pune/bom-cyber-heist-police-say-rs-51-cr-withdrawn-across-13-states-11018812/",
-          "headlineClass": "lower-headline",
           "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Indian Express",
+          "kicker": "TAXATION • GST AMENDMENTS",
+          "headline": "LOK SABHA PASSES THREE GST BILLS, RAISES PROSECUTION THRESHOLD",
           "paragraphs": [
-            "Investigators say ₹51 crore of the amount stolen from Bank of Maharashtra was withdrawn in cash across 13 states.",
-            "The probe is following transactions and alleged mule-account networks linked to the cyberattack."
+            "The Lok Sabha passed three GST amendment bills that curb tax officers arrest powers and raise the prosecution threshold to ₹5 crore.",
+            "The changes are intended to simplify administration and reduce litigation, Finance Minister Nirmala Sitharaman said."
           ],
-          "source": "The Indian Express"
+          "moreUrl": "https://indianexpress.com/article/india/?productID=376"
         },
         {
-          "kicker": "INDIA • NEPAL RELATIONS",
-          "headline": "MODI AND NEPAL PM DISCUSS BILATERAL TIES IN PHONE CALL",
-          "moreUrl": "https://newznow.in/en/news/17974",
-          "headlineClass": "lower-headline",
           "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "News9Live",
+          "kicker": "GOVERNANCE • CHIEF SECRETARIES",
+          "headline": "PM MODI CHAIRS NATIONAL CONFERENCE OF CHIEF SECRETARIES",
           "paragraphs": [
-            "Prime Minister Narendra Modi spoke by telephone with Nepal Prime Minister Balendra Shah on Thursday about strengthening bilateral relations.",
-            "The leaders reaffirmed their governments commitment to the close India-Nepal partnership."
+            "Prime Minister Narendra Modi is chairing the sixth National Conference of Chief Secretaries on December 26 and 27.",
+            "The annual conference brings the Centre and states together to discuss governance priorities and policy implementation."
           ],
-          "source": "NewzNow"
+          "moreUrl": "https://www.news9live.com/india/breaking-news-live-updates-todays-news-headlines-december-25-2026-3036471"
         }
       ]
     },
     {
-      "separator": "— SPORT • INDIA T20 SERIES, BADMINTON & WRESTLING —",
+      "separator": "— SPORT • CRICKET, GOLF & BADMINTON —",
       "className": "news-section sports-section",
-      "ariaLabel": "India clinch T20 series, national badminton championships and wrestling gold",
+      "ariaLabel": "India Sri Lanka T20I decider, Tata Open golf and senior badminton champions",
       "stories": [
         {
-          "kicker": "CRICKET • INDIA VS SRI LANKA",
-          "headline": "INDIA BEAT SRI LANKA BY 30 RUNS TO CLINCH T20I SERIES",
-          "moreUrl": "https://www.bcci.tv/matches/237266/More",
-          "headlineClass": "section-headline",
           "className": "section-lead",
+          "headlineClass": "section-headline",
+          "source": "BCCI",
+          "kicker": "CRICKET • INDIA VS SRI LANKA",
+          "headline": "INDIA SEEK CLEAN SWEEP IN SUNDAY FINAL T20I AGAINST SRI LANKA",
           "paragraphs": [
-            "India defeated Sri Lanka by 30 runs in the second T20I at Cuttack to take an unassailable 2–0 lead in the three-match series.",
-            "India posted 191 for eight before restricting Sri Lanka to 161 for seven."
+            "India carry a 2–0 lead into Sunday third and final T20I against Sri Lanka in Pune after wins in Rajkot and Cuttack.",
+            "The match is scheduled for December 27 as India look to finish the series unbeaten."
           ],
-          "source": "BCCI"
+          "moreUrl": "https://www.bcci.tv/series/international/11ba38c8-30d4-438c-8214-0d5ffdc0d9ca/sri-lanka-in-india-9312/schedule"
         },
         {
-          "kicker": "BADMINTON • NATIONAL CHAMPIONSHIPS",
-          "headline": "ANMOL KHARB AND DHRUV NEGI WIN SENIOR NATIONAL SINGLES TITLES",
-          "moreUrl": "https://m.rediff.com/archives?section=sports",
-          "headlineClass": "lower-headline",
           "className": "section-brief listings-box",
+          "headlineClass": "lower-headline",
+          "source": "IANS",
+          "kicker": "GOLF • TATA OPEN",
+          "headline": "SHUBHANKAR SHARMA TAKES EARLY LEAD AT TATA OPEN 2026",
+          "paragraphs": [
+            "Shubhankar Sharma opened with an eight-under 62 at Golmuri Golf Course to take a one-shot lead in the Tata Open.",
+            "The Chandigarh golfer made an eagle in the opening round on Thursday."
+          ],
+          "moreUrl": "https://ianslive.in/category/Sports%2F1"
+        },
+        {
+          "className": "section-brief classifieds-box",
+          "headlineClass": "lower-headline",
+          "source": "Rediff",
+          "kicker": "BADMINTON • NATIONALS",
+          "headline": "KHARB AND NEGI WIN SENIOR NATIONAL BADMINTON SINGLES TITLES",
           "paragraphs": [
             "Anmol Kharb and Dhruv Negi won the women and men singles titles at the 88th Senior National Badminton Championships in Bhubaneswar.",
-            "The national finals concluded on December 24."
+            "The finals concluded on Christmas Eve."
           ],
-          "source": "Rediff"
-        },
-        {
-          "kicker": "WRESTLING • NATIONAL CHAMPIONSHIPS",
-          "headline": "SUNIL KUMAR AND NITESH SIWACH CLAIM GRECO-ROMAN GOLD",
-          "moreUrl": "https://saachibaat.com/sports/trending-sports-news-24-december-2026/",
-          "headlineClass": "lower-headline",
-          "className": "section-brief classifieds-box",
-          "paragraphs": [
-            "Asian Games medallist Sunil Kumar and Nitesh Siwach won Greco-Roman gold medals at the Senior National Wrestling Championships in Varanasi.",
-            "Kumar won his final 4–1; Siwach secured his title by technical superiority."
-          ],
-          "source": "Saachi Baat"
+          "moreUrl": "https://m.rediff.com/archives?section=sports"
         }
       ]
     }
