@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Mostly cloudy. Bengaluru: around 18–28°C.",
+    "weatherSummary": "Partly cloudy. Bengaluru: around 18–29°C.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, MONDAY, DECEMBER 28, 2026",
+    "dateline": "BENGALURU, TUESDAY, DECEMBER 29, 2026",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,204 +34,209 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "Mostly cloudy skies. Bengaluru temperatures: around 18–28°C; little chance of rain.",
-    "attribution": "— Weather Underground"
+    "text": "Partly cloudy skies. Bengaluru temperatures: around 18–29°C; little chance of rain.",
+    "attribution": "— The Times of India"
   },
   "lead": {
-    "source": "The New Indian Express",
-    "kicker": "BENGALURU–MYSURU EXPRESSWAY • FATAL CRASH",
-    "headline": "10 KILLED, INCLUDING THREE CHILDREN, IN EXPRESSWAY CRASH",
-    "deck": "An SUV carrying a Mysuru family hit a divider near Bidadi early Sunday; two children were injured. The Prime Minister announced ex-gratia relief.",
+    "source": "ISRO",
+    "kicker": "ISRO • GAGANYAAN HUMAN SPACEFLIGHT",
+    "headline": "GAGANYAAN CREW MODULE CLEARS MAJOR VIBRATION TEST",
+    "deck": "The G1 Orbital Module passed a key environmental test at Bengaluru’s UR Rao Satellite Centre, moving India’s first crewed spacecraft closer to flight.",
     "paragraphs": [
-      "Ten people, including three children, were killed when an SUV lost control and struck a divider near Kethaganahalli on the Bengaluru–Mysuru expressway early Sunday.",
-      "Two children were injured. Prime Minister Narendra Modi announced ₹2 lakh for each deceased person’s family and ₹50,000 for each injured person from the PM National Relief Fund."
+      "ISRO said the Gaganyaan G1 Orbital Module completed vibration testing on December 27 at the UR Rao Satellite Centre in Bengaluru. More than 450 sensors monitored the module as it endured loads up to 1.48 times the estimated launch levels.",
+      "Electromagnetic interference, acoustic and solar-array deployment tests are next. ISRO plans to dispatch the module to Sriharikota in January, with the uncrewed G1 launch targeted for the first quarter of 2027."
     ],
-    "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/28/ten-from-mysuru-killed-as-suv-crashes-on-expressway-kid-survives"
+    "moreUrl": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+    "image": {
+      "src": "https://www.isro.gov.in/media_isro/image/index/Latest/OM_on_Vibration_Shaker.webp",
+      "alt": "Gaganyaan Orbital Module undergoing vibration testing at ISRO’s UR Rao Satellite Centre",
+      "caption": "The Orbital Module on the vibration table during environmental testing."
+    }
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Times of India",
-    "kicker": "JAMMU AND KASHMIR • EXTREME WEATHER",
-    "headline": "SNOWFALL DEATH TOLL REACHES 12 IN J&K; SIX FEARED BURIED",
-    "subhead": "The severe weather has disrupted flights and roads across Jammu and Kashmir, leaving travellers stranded.",
+    "source": "Associated Press",
+    "kicker": "INDIA–BANGLADESH • BORDER CRISIS",
+    "headline": "BANGLADESH BLOCKS HASINA’S RETURN AS DEADLY CLASHES SPREAD",
+    "subhead": "The former prime minister reached the Petrapole border from India but was turned back amid a security standoff.",
     "paragraphs": [
-      "Avalanches and heavy snow have killed 12 people in Jammu and Kashmir and Ladakh, while six people are feared buried in Gurez, officials said Monday.",
-      "Snow has blocked highways and disrupted flights; Indian Railways ran special services and carried more than 25,000 passengers over the previous two days."
+      "Sheikh Hasina attempted to return from exile in India on Monday but was prevented from entering Bangladesh at the Petrapole–Benapole crossing, the Associated Press reported.",
+      "Clashes between security forces and supporters demanding her return have killed at least seven people and injured dozens, AP said. Hasina said she would try again in January."
     ],
-    "moreUrl": "https://timesofindia.indiatimes.com/india/snowfall-death-toll-rises-to-12-in-jk-several-missing/articleshow/137090063.cms"
+    "moreUrl": "https://apnews.com/article/0792fda17e9416a24e32b97669751553"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • CYBERSECURITY, POLICING & AIR TRAVEL —",
+      "separator": "— BENGALURU • SAFETY, POLICING & INVESTMENT —",
       "className": "lower-page-grid",
-      "ariaLabel": "BESCOM ransomware attack, police extortion case and airport expansion",
+      "ariaLabel": "Bengaluru jogger harassment arrest, traffic enforcement and semiconductor investment",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "Udayavani",
-          "kicker": "BENGALURU • CYBERSECURITY",
-          "headline": "RANSOMWARE ATTACK DISRUPTS BESCOM ROOFTOP-SOLAR APPLICATIONS",
+          "source": "Hindustan Times",
+          "kicker": "BENGALURU • WOMEN’S SAFETY",
+          "headline": "MAN ARRESTED AFTER KASTURI NAGAR JOGGER HARASSMENT CASE",
           "paragraphs": [
-            "A LockBit 3.0 ransomware attack hit BESCOM’s rooftop-solar application server, prompting a police case and investigation.",
-            "The affected online service supports applications linked to rooftop solar; the report did not say electricity supply was interrupted."
+            "Bengaluru East police arrested a 25-year-old man accused of harassing a woman who was jogging in Kasturi Nagar on Christmas Day.",
+            "Police said a team tracked him after video of the incident circulated online; investigators are checking for possible links to similar cases."
           ],
-          "moreUrl": "https://udayavani.com/karnataka/bescom-application-server-hacked-in-ransomware-attack-hackers-demand-money-861947?lang=en"
+          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/man-held-over-harassment-of-woman-jogger-in-bengaluru-101798433219796.html"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • POLICE ACCOUNTABILITY",
-          "headline": "TWO POLICE PERSONNEL BOOKED AFTER 112 CALLER ALLEGES EXTORTION",
+          "source": "Siasat",
+          "kicker": "BENGALURU • ROAD SAFETY",
+          "headline": "POLICE BOOK 1,482 DRUNK-DRIVING CASES IN WEEKLONG DRIVE",
           "paragraphs": [
-            "A 59-year-old interior designer alleged that two officers demanded ₹50,000 after he called emergency helpline 112 and collected ₹20,000.",
-            "Jigani police registered an extortion and intimidation case; the allegations are under investigation."
+            "Bengaluru traffic police registered 1,482 drunk-driving and 156 speeding cases during a special enforcement drive from December 21 to 27.",
+            "Officers checked more than 54,000 vehicles. Police said 260 of the drunk-driving cases were recorded in the South division."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-112-call-extortion-fir-jigani-police-hoysala-personnel-11022706/lite/"
+          "moreUrl": "https://www.siasat.com/bengaluru-tightens-traffic-rules-rs-1k-fine-for-cars-from-new-year-3609809/"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "BENGALURU AIRPORT • CAPACITY",
-          "headline": "KEMPEGOWDA AIRPORT PLANS SPACE FOR 10 MILLION MORE FLYERS AT T1",
+          "source": "NDTV Profit",
+          "kicker": "BENGALURU • SEMICONDUCTORS",
+          "headline": "CENTRE CLEARS ₹5,848-CRORE LAM RESEARCH CHIP COMPONENTS SEZ",
           "paragraphs": [
-            "Bangalore International Airport Limited plans to refurbish Terminal 1 with more boarding gates and food outlets, adding capacity for 10 million passengers a year.",
-            "The airport handled 44.5 million passengers in 2025–26 and is targeting annual capacity of 80 million by 2030."
+            "The Union government approved a 29.69-hectare special economic zone in Bengaluru Rural for Silfex India, a subsidiary of US chip-equipment maker Lam Research.",
+            "The proposed silicon-components facility projects ₹8,161 crore in exports over five years and about 110 direct and 1,000 indirect jobs."
           ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-airport-to-add-capacity-for-1-crore-more-passengers-at-t1-heres-what-will-change-as-kia-targets-8-crore-flyers-by-2030-with-all-international-flights-shifted-to-t2-bial-plans-more-boarding-gates-and-food-outlets-at-t1-to-handle-rising-domestic-traffic/amp_articleshow/137054280.cms"
+          "moreUrl": "https://www.ndtvprofit.com/business/lam-research-gets-sez-nod-for-rs-5-848-crore-bengaluru-chip-unit-amid-embassy-land-fight-12521558"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • SKILLS, EDUCATION & PUBLIC DEBATE —",
+      "separator": "— KARNATAKA • WATER, SKILLS & TECHNOLOGY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "State technology training rollout, vacant professional seats and Vande Mataram controversy",
+      "ariaLabel": "Karnataka drought water curbs, ITI instructor portal and legal education AI plans",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "The Economic Times",
-          "kicker": "KARNATAKA • DIGITAL SKILLS",
-          "headline": "KEONICS TO ROLL OUT COMMON DIGITAL TRAINING PLATFORM FROM JANUARY",
+          "source": "Hindustan Times",
+          "kicker": "KARNATAKA • DROUGHT RESPONSE",
+          "headline": "DRINKING WATER TO TAKE PRIORITY AS KARNATAKA CURBS DAM RELEASES",
           "paragraphs": [
-            "Karnataka’s state-run KEONICS will introduce a shared curriculum and digital learning platform at its training centres from January 1.",
-            "Courses will cover areas including AI, Python, Microsoft 365 and TallyPrime, with common assessment and certification."
+            "Chief Minister D K Shivakumar said drinking water would take precedence as drought conditions intensify, signalling that dams would not release water for irrigation.",
+            "He said new borewells would be allowed only for drinking-water needs and would not receive electricity connections, according to the report."
           ],
-          "moreUrl": "https://economictimes.indiatimes.com/news/india/keonics-to-roll-out-uniform-digital-training-platform-across-karnataka-from-jan-1/articleshow/137082726.cms"
+          "moreUrl": "https://www.hindustantimes.com/cities/bengaluru-news/drinking-water-first-k-taka-cm-signals-curbs-on-farm-use-new-borewells-amid-drought-101798452670068.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
-          "source": "The Hindu / AllIndia.news",
-          "kicker": "KARNATAKA • HIGHER EDUCATION",
-          "headline": "52,228 PROFESSIONAL COURSE SEATS REMAIN VACANT AFTER COUNSELLING",
+          "source": "The Bengaluru Live",
+          "kicker": "KARNATAKA • INDUSTRIAL TRAINING",
+          "headline": "7,701 KARNATAKA ITI INSTRUCTORS ONBOARDED ON NATIONAL PORTAL",
           "paragraphs": [
-            "The Karnataka Examinations Authority’s final allotment left 52,228 of 1,71,557 government-quota undergraduate professional seats unfilled.",
-            "For the first time, 26 state-quota medical seats also remained vacant, according to the reported counselling figures."
+            "A parliamentary reply said 7,701 of Karnataka’s 12,092 ITI instructors had been onboarded to the National Instructor Management System portal.",
+            "The portal is part of a national effort to build a centralised record of instructors at industrial training institutes."
           ],
-          "moreUrl": "https://allindia.news/news/over-52-000-professional-course-seats-lie-vacant-in-karnataka-after-counselling/"
+          "moreUrl": "https://thebengalurulive.com/karnataka-iti-instructors-onboarded-nims-portal-parliament-reply/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "The Samaja / PTI",
+          "kicker": "KARNATAKA • AI & LEGAL EDUCATION",
+          "headline": "STATE DISCUSSES AI COURSES WITH NATIONAL LAW SCHOOL",
+          "paragraphs": [
+            "Karnataka IT and Biotechnology Minister Priyank Kharge discussed integrating artificial intelligence into legal education with National Law School of India University leaders.",
+            "The discussion forms part of the state’s plans for a proposed AI university and related courses."
+          ],
+          "moreUrl": "https://www.thesamaja.com/en/business/karnataka-minister-priyank-kharge-discusses-ai-integration-in-legal-education-with-nlsiu"
+        }
+      ]
+    },
+    {
+      "separator": "— INDIA • SECURITY, RAILWAYS & DIGITAL FINANCE —",
+      "className": "news-section foreign-section",
+      "ariaLabel": "Manipur ambush, railway amendment bill and digital lending fraud complaints",
+      "stories": [
+        {
+          "className": "section-lead city-lead",
+          "headlineClass": "section-headline",
+          "source": "Deccan Chronicle / PTI",
+          "kicker": "MANIPUR • DEADLY AMBUSH",
+          "headline": "SEVEN NAGA COMMUNITY MEMBERS KILLED IN MANIPUR FIRING",
+          "paragraphs": [
+            "Suspected militants opened fire on vehicles in Manipur’s Kamjong district on Monday, killing seven members of the Naga community and injuring another person, officials said.",
+            "The dead included civil-society leaders, a student activist and two village guards. The identities of the attackers had not been confirmed in the initial reports."
+          ],
+          "moreUrl": "https://www.deccanchronicle.com/nation/seven-killed-in-militant-attack-in-manipur-2018249"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Business Standard",
+          "kicker": "PARLIAMENT • RAILWAYS BILL",
+          "headline": "RAJYA SABHA PASSES BILL SETTING HIGH-SPEED RAIL FRAMEWORK",
+          "paragraphs": [
+            "The Rajya Sabha passed the Railways (Amendment) Bill, 2026, providing a separate safety framework for high-speed rail and penalties for damage to railway property.",
+            "The government said the measure supports new transport systems and passenger safety; Opposition members had sought committee scrutiny."
+          ],
+          "moreUrl": "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "The Indian Express",
-          "kicker": "KARNATAKA • Vande Mataram ROW",
-          "headline": "MINISTER’S WARNING OVER TWO-STANZA RULE SPARKS POLITICAL ROW",
+          "kicker": "INDIA • DIGITAL LENDING FRAUD",
+          "headline": "RBI PORTAL GETS 8,986 FRAUDULENT LENDING APP COMPLAINTS",
           "paragraphs": [
-            "Kannada and Culture Minister Shivaraj S Tangadagi said action would be taken against officials violating the state circular limiting Vande Mataram to two stanzas at official events.",
-            "The remarks drew criticism from the BJP and renewed debate over the government order."
+            "Finance Minister Nirmala Sitharaman told the Lok Sabha that 8,986 complaints about fraudulent digital lending apps reached the RBI’s Sachet portal between April and November 2026.",
+            "The count compares with 2,498 complaints in 2025–26 and 3,965 in 2024–25, according to the parliamentary reply."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-minister-shivaraj-tangadagi-vande-mataram-two-stanzas-warning-bjp-11023064/"
+          "moreUrl": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/lite/"
         }
       ]
     },
     {
-      "separator": "— INDIA • PARLIAMENT, MINING & THE ECONOMY —",
-      "className": "news-section foreign-section",
-      "ariaLabel": "Parliamentary debate on tribal rights, Meghalaya mine rescue and agricultural exports",
-      "stories": [
-        {
-          "className": "section-lead city-lead",
-          "headlineClass": "section-headline",
-          "source": "The New Indian Express",
-          "kicker": "PARLIAMENT • TRIBAL RIGHTS",
-          "headline": "LOK SABHA TAKES UP DEBATE ON TRIBAL RIGHTS AND WELFARE",
-          "paragraphs": [
-            "The Lok Sabha is scheduled to hold a full-day discussion on tribal dignity, opportunity and inclusive development on Monday.",
-            "The debate follows demands for attention to land and forest rights, safeguards and implementation of tribal welfare programmes."
-          ],
-          "moreUrl": "https://www.newindianexpress.com/india/2026/Dec/27/lok-sabha-gears-up-for-full-day-tribal-rights-debate-on-december-28"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The Times of India",
-          "kicker": "MEGHALAYA • MINE RESCUE",
-          "headline": "NDRF FINDS THREE MORE POSSIBLY LINKED MINES AT BLAST SITE",
-          "paragraphs": [
-            "Rescuers in Meghalaya’s East Jaintia Hills found signs of blasts in three additional, possibly interconnected mines during a search operation.",
-            "Officials said the number of workers who may be trapped in the newly identified workings was not yet known; difficult terrain and poor connectivity are hampering the response."
-          ],
-          "moreUrl": "https://timesofindia.indiatimes.com/city/guwahati/ndrf-finds-signs-of-blast-in-3-more-interconnected-meghalaya-mines/articleshow/137089506.cms"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The Tribune / PTI",
-          "kicker": "INDIA • FARM EXPORTS",
-          "headline": "MODI SAYS FARM AND ALLIED EXPORTS REACHED NEARLY ₹5 LAKH CRORE",
-          "paragraphs": [
-            "In his year-end Mann Ki Baat address, Prime Minister Narendra Modi said India’s agricultural and allied exports had reached nearly ₹5 lakh crore annually.",
-            "He also cited estimated economic growth near 8% in 2026 and called for more value addition to help farmers access export markets."
-          ],
-          "moreUrl": "https://www.tribuneindia.com/news/india/indias-economy-grows-nearly-8-exports-touch-usd-860bn-pm-lists-indias-2026-milestones-in-mann-ki-baat/"
-        }
-      ]
-    },
-    {
-      "separator": "— SPORT • MEN’S AND WOMEN’S CRICKET, DOMESTIC ONE-DAY —",
+      "separator": "— SPORT • NATIONAL HOCKEY, BASKETBALL & BILLIARDS —",
       "className": "news-section sports-section",
-      "ariaLabel": "India Sri Lanka T20 sweep, women beat South Africa and Vijay Hazare Trophy",
+      "ariaLabel": "Women’s hockey nationals, senior national basketball championships and Asian billiards title",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "ICC",
-          "kicker": "CRICKET • INDIA VS SRI LANKA",
-          "headline": "INDIA COMPLETE 3–0 T20I SWEEP WITH 17-RUN WIN",
+          "source": "Hockey India",
+          "kicker": "HOCKEY • WOMEN’S NATIONALS",
+          "headline": "PUNJAB BEAT ODISHA TO WIN WOMEN’S NATIONAL HOCKEY TITLE",
           "paragraphs": [
-            "India beat Sri Lanka by 17 runs in Pune to complete a clean sweep of the three-match T20I series.",
-            "Vaibhav Sooryavanshi hit 66 from 25 balls and Shreyas Iyer made 51 as India posted 259 for six."
+            "Punjab edged Odisha 1–0 in the final of the 16th Hockey India Senior Women National Championship.",
+            "Rajwinder Kaur scored the decisive goal in the 38th minute."
           ],
-          "moreUrl": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep"
+          "moreUrl": "https://hockeyindia.org/index.php/news/final-day-results-16th-hockey-india-senior-women-national-championship-2026"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "Cricbuzz / BCCI",
-          "kicker": "WOMEN’S CRICKET • INDIA IN SOUTH AFRICA",
-          "headline": "INDIA WOMEN WIN FIRST T20I BY FIVE WICKETS",
+          "source": "The New Indian Express",
+          "kicker": "BASKETBALL • SENIOR NATIONALS",
+          "headline": "TAMIL NADU SWEEP MEN’S AND WOMEN’S NATIONAL TITLES",
           "paragraphs": [
-            "India chased South Africa’s 157 for nine in 17.3 overs to win the opening T20I in Benoni by five wickets.",
-            "Shafali Verma scored an unbeaten 61 and Harmanpreet Kaur added 34 from 22 balls."
+            "Tamil Nadu’s men beat Railways 63–58 and its women defeated Kerala 71–61 to win both Senior National Basketball Championship titles.",
+            "The double victory completed a historic clean sweep for the state teams."
           ],
-          "moreUrl": "https://www.cricbuzz.com/cricket-series/11784/india-women-tour-of-south-africa-2026/matches"
+          "moreUrl": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/27/tamil-nadu-cagers-script-history-to-clean-sweep-senior-national-basketball-championships"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "ANI / New Kerala",
-          "kicker": "VIJAY HAZARE TROPHY • UDAY SAHARAN",
-          "headline": "SAHARAN HITS SIXTH STRAIGHT 50-PLUS SCORE, TOPS 700 RUNS",
+          "source": "ThePrint / PTI",
+          "kicker": "BILLIARDS • ASIAN CHAMPIONSHIP",
+          "headline": "SOURAV KOTHARI COMPLETES WORLD, ASIAN AND NATIONAL TITLE SWEEP",
           "paragraphs": [
-            "Punjab captain Uday Saharan made his sixth consecutive 50-plus score and third century of the season in the Vijay Hazare Trophy.",
-            "He reached 710 runs in six innings, leading the tournament run charts after Sunday’s round."
+            "Sourav Kothari defeated Myanmar’s Min Sithu Tun 4–2 to win the Asian billiards crown.",
+            "The title completed a rare season sweep for Kothari, who had already won the world and national championships."
           ],
-          "moreUrl": "https://www.newkerala.com/news/a/vijay-hazare-trophy-saharan-nikin-prasidh-raichandani-highlight-203.htm"
+          "moreUrl": "https://theprint.in/sport/kothari-completes-billiards-grand-slam-adds-asian-crown-to-world-and-national-titles/3137300/?amp="
         }
       ]
     }
