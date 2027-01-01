@@ -5,12 +5,12 @@
     "tagline": "Open sources. Fresh news. One paper. A newspaper assembled from the open web",
     "established": "2026",
     "weatherLabel": "BENGALURU WEATHER",
-    "weatherSummary": "Partly cloudy. Bengaluru: around 19–29°C.",
+    "weatherSummary": "Dry weather. Bengaluru: around 18–30°C.",
     "motto": "FROM OPEN SOURCES DESK",
     "editionLabel": "DAILY READ",
     "editionSummary": "Complete Morning Ledger",
     "edition": "BENGALURU • INDIA EDITION",
-    "dateline": "BENGALURU, WEDNESDAY, DECEMBER 30, 2026",
+    "dateline": "BENGALURU, FRIDAY, JANUARY 1, 2027",
     "greeting": "GOOD MORNING :)",
     "footer": "Open Newspaper • Bengaluru and India Edition • Independent coverage from open sources."
   },
@@ -34,142 +34,137 @@
   ],
   "cityWatch": {
     "label": "CITY WATCH",
-    "text": "A mix of clouds and sun. Bengaluru temperatures: around 19–29°C; low chance of rain.",
-    "attribution": "— Weather Underground"
+    "text": "Dry conditions expected across Karnataka. Bengaluru temperatures: around 18–30°C.",
+    "attribution": "— India Meteorological Department"
   },
   "lead": {
-    "source": "The New Indian Express",
-    "kicker": "BENGALURU • CYBER FRAUD TRAFFICKING",
-    "headline": "BENGALURU MAN AMONG 300 INDIANS TRAPPED IN MYANMAR SCAM RING",
-    "deck": "Job seekers from India, including women and several Kannadigas, are believed to be held in a cyber-fraud compound after being lured by fake overseas offers.",
+    "source": "The Indian Express",
+    "kicker": "KASHMIR • DEADLY AVALANCHE",
+    "headline": "AT LEAST 65 KILLED AS AVALANCHE BURIES VILLAGE IN KASHMIR",
+    "deck": "Rescue work in the remote Gurez valley has been hampered by severe weather, while residents protested what they called a slow official response.",
     "paragraphs": [
-      "A Bengaluru resident says he was taken from Thailand into Myanmar after accepting a fake data-entry job offer. He and other workers were allegedly forced to carry out online fraud and had their passports and phones confiscated.",
-      "The New Indian Express reported that about 300 Indians may be trapped in the network. Karnataka minister Priyank Kharge said he would contact the Ministry of External Affairs and urged job seekers to verify overseas offers."
+      "At least 65 people were killed after an avalanche buried a village in Indian-administered Kashmir, Science and Technology Minister Jitendra Singh said Thursday.",
+      "Recovering bodies has proved difficult because of bad weather. Heavy snowfall has triggered avalanches, flash floods and landslides across the region, damaging homes and disrupting daily life."
     ],
-    "moreUrl": "https://www.newindianexpress.com/states/karnataka/2026/Dec/29/bengaluru-man-among-300-indians-trapped-in-myanmar-cyber-fraud-ring",
-    "image": {
-      "src": "https://cf-images.assettype.com/newindianexpress/2026-12-29/u2gwytqm/india.jpg?auto=format%2Ccompress&fit=max&w=480",
-      "alt": "Passports and mobile phones taken from workers at immigration, shown with the report about Indians trapped in a Myanmar scam compound",
-      "caption": "The report says workers’ passports and phones were confiscated after they were taken into Myanmar."
-    }
+    "moreUrl": "https://apnews.com/article/ee2e7bd2c5f334c38507dff66905db9a"
   },
   "sidebarStory": {
     "className": "sidebar-item",
     "headlineClass": "side-headline",
     "tag": "div",
-    "source": "The Indian Express",
-    "kicker": "STRAIT OF HORMUZ • ATTACK ON SHIPPING",
-    "headline": "INDIAN SAILOR DIES AFTER DRONE STRIKE ON SHIP CARRYING 17",
-    "subhead": "Tudar Bellarmine Fernando was injured when the Antigua and Barbuda-flagged MV Ocean Freedom was attacked and diverted to the UAE.",
+    "source": "India Today",
+    "kicker": "NEW YEAR • INDIA",
+    "headline": "CITIES ACROSS INDIA WELCOME 2027 WITH FESTIVITIES",
+    "subhead": "From Goa’s beaches to hill towns and temples, crowds marked the start of the new year.",
     "paragraphs": [
-      "India confirmed the death of seafarer Tudar Bellarmine Fernando after a drone attack on the MV Ocean Freedom in the Strait of Hormuz.",
-      "The other 16 Indian crew members are safe, the Ministry of External Affairs said. The government is coordinating the return of Fernando’s remains."
+      "India welcomed 2027 with celebrations across the country, with Goa among the busiest destinations and about eight lakh tourists arriving ahead of the festivities.",
+      "Devotees also gathered at temples, while fresh snowfall drew visitors to Auli in Uttarakhand."
     ],
-    "moreUrl": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/lite/"
+    "moreUrl": "https://www.indiatoday.in/india/story/happy-new-year-india-cities-light-up-with-dazzling-fireworks-as-country-welcomes-2027-3072930-2027-01-01"
   },
   "groups": [
     {
-      "separator": "— BENGALURU • PUBLIC ACCOUNTABILITY & NEW YEAR TRAVEL —",
+      "separator": "— BENGALURU • NEW YEAR SAFETY & CITY LIFE —",
       "className": "lower-page-grid",
-      "ariaLabel": "Bengaluru bribery arrest, RTO conviction and New Year metro services",
+      "ariaLabel": "New Year celebrations, police restrictions and city culture",
       "stories": [
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Bengaluru Live",
-          "kicker": "BENGALURU • ANTI-CORRUPTION",
-          "headline": "LOKAYUKTA TRAPS POLICE INSPECTOR IN ₹20,000 BRIBERY CASE",
+          "source": "Moneycontrol",
+          "kicker": "BENGALURU • NEW YEAR SAFETY",
+          "headline": "POLICE DEPLOY AI CROWD MONITORING; WARN AGAINST NON-CONSENSUAL FILMING",
           "paragraphs": [
-            "Lokayukta police trapped a Govindarajanagar inspector while he allegedly accepted ₹20,000 from a complainant seeking action on a case.",
-            "An assistant sub-inspector is also named in the case. The allegations have not been proved in court."
+            "Bengaluru police said AI-assisted heat maps linked to CCTV would help spot crowd congestion during New Year celebrations.",
+            "The commissioner warned revellers not to photograph women or children without consent; BMTC arranged special buses on 51 routes after midnight."
           ],
-          "moreUrl": "https://thebengalurulive.com/govindarajanagar-police-inspector-caught-bribe-lokayukta-trap/"
+          "moreUrl": "https://www.moneycontrol.com/news/india/bengaluru-ny-celebrations-police-warn-against-photographing-women-children-without-consent-deploy-ai-powered-heat-mapping-tech-14114050.html"
         },
         {
           "className": "lower-column center-border",
           "headlineClass": "lower-headline",
-          "source": "The Indian Express",
-          "kicker": "BENGALURU • COURTS & PUBLIC SERVICE",
-          "headline": "FORMER RTO INSPECTOR GETS FOUR YEARS IN ASSETS CASE",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • PUBLIC SAFETY",
+          "headline": "FOUR FLYOVERS CLOSED OVERNIGHT AS CITY RINGS IN 2027",
           "paragraphs": [
-            "A Bengaluru special court convicted former motor vehicle inspector N Eshwar in a disproportionate-assets case opened by Lokayukta police in 2007.",
-            "The court sentenced him to four years of rigorous imprisonment and imposed a ₹61.57-lakh fine."
+            "Police imposed New Year traffic and crowd controls across Bengaluru, including overnight flyover closures and restrictions around central celebration districts.",
+            "The city said more than 20,000 personnel and 152 women’s safety islands were part of the operation."
           ],
-          "moreUrl": "https://indianexpress.com/article/cities/bangalore/bengaluru-special-court-convicts-ex-rto-inspector-n-eshwar-da-case-11025075/"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/26/20000-boots-on-ground-152-womens-safety-islands-in-bengaluru-for-new-year"
         },
         {
           "className": "lower-column",
           "headlineClass": "lower-headline",
-          "source": "The Samaja / PTI",
-          "kicker": "NAMMA METRO • NEW YEAR EVE",
-          "headline": "METRO EXTENDS NEW YEAR SERVICES; MG ROAD STATION TO CLOSE",
+          "source": "The New Indian Express",
+          "kicker": "BENGALURU • ARTS",
+          "headline": "CHITRA SANTHE RETURNS TO THE CITY ON JANUARY 3",
           "paragraphs": [
-            "Bengaluru Metro will run late-night services into January 1 to support New Year travel. MG Road station will close from 10 pm on December 31 for crowd management.",
-            "Purple and Green line trains are scheduled every eight minutes during the extended period, with Yellow and Pink line trains every 15 minutes."
+            "Bengaluru’s annual open-air art fair is scheduled to bring artists and visitors together this weekend.",
+            "The event is among the city’s first major public cultural gatherings of the new year."
           ],
-          "moreUrl": "https://www.thesamaja.com/en/automobile/bengaluru-metro-to-run-late-night-services-for-new-year-mg-road-station-to-shut-at-10-pm-on-dec-31"
+          "moreUrl": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/31/chitra-santhe-to-be-held-in-bengaluru-on-jan-3"
         }
       ]
     },
     {
-      "separator": "— KARNATAKA • TOURISM, WELFARE & RAILWAYS —",
+      "separator": "— KARNATAKA • RURAL WORK & LOCAL RESTRICTIONS —",
       "className": "news-section foreign-section",
-      "ariaLabel": "Bengaluru tourism rank, Karnataka scheme identification cards and railway service changes",
+      "ariaLabel": "Karnataka village employment campaign and New Year access restrictions",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "ThePrint / PTI",
-          "kicker": "BENGALURU • TOURISM STATISTICS",
-          "headline": "BENGALURU RANKS THIRD NATIONWIDE FOR FOREIGN TOURIST ARRIVALS",
+          "source": "AllIndia.news",
+          "kicker": "KARNATAKA • RURAL EMPLOYMENT",
+          "headline": "STATE STARTS WORK CAMPAIGN ACROSS 5,927 GRAM PANCHAYATS",
           "paragraphs": [
-            "Bengaluru International Airport handled 830,821 foreign tourist arrivals in 2025, up 19.21% from the previous year, according to the Union Tourism Ministry’s 2026 report.",
-            "The city ranked first among South Indian gateways and third nationally, behind Delhi and Mumbai. Karnataka placed fourth in domestic tourist visits."
+            "Karnataka is launching a village work campaign from January 1 to provide jobs to rural workers affected by drought and reduce the need to migrate for work.",
+            "The programme is planned across all 5,927 gram panchayats, according to the report."
           ],
-          "moreUrl": "https://theprint.in/india/bluru-tops-south-india-in-foreign-tourist-arrivals-ktaka-ranks-4th-in-domestic-tourism-minister/3139256/"
+          "moreUrl": "https://allindia.news/state/karnataka/"
+        },
+        {
+          "className": "section-brief",
+          "headlineClass": "lower-headline",
+          "source": "Asianet Newsable / ANI",
+          "kicker": "MYSURU & MANDYA • NEW YEAR ADVISORY",
+          "headline": "POLICE RESTRICT ACCESS TO KRS, KABINI AND CAUVERY BANKS",
+          "paragraphs": [
+            "Police imposed temporary entry restrictions at KRS backwaters, Talakadu, Kabini and other riverbank locations for New Year safety.",
+            "The restrictions run from December 31 morning until January 2 morning; visitors were asked to check local directions before travelling."
+          ],
+          "moreUrl": "https://newsable.asianetnews.com/karnataka-news/karnataka-new-year-tourist-restrictions-krs-backwaters-talakadu-kabini-check-details-articleshow-ld6c6ia"
         },
         {
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "The Bengaluru Live",
-          "kicker": "KARNATAKA • GUARANTEE SCHEMES",
-          "headline": "GRUHA LAKSHMI, SHAKTI BENEFICIARIES TO GET SEPARATE ID CARDS",
+          "kicker": "KARNATAKA • CABINET",
+          "headline": "STATE CABINET MEETING POSTPONED TO JANUARY 4",
           "paragraphs": [
-            "Karnataka plans separate identity cards for Gruha Lakshmi and Shakti beneficiaries, with staff expected to verify phone and bank details at homes.",
-            "The proposed Shakti card-swipe system is intended to prevent people from outside the state using the free bus-travel benefit."
+            "The Karnataka Cabinet meeting scheduled for December 31 has been postponed to Monday, January 4, at 11 am.",
+            "The government notice did not give a reason for the change."
           ],
-          "moreUrl": "https://thebengalurulive.com/gruha-lakshmi-shakti-separate-id-cards-home-verification-karnataka/"
-        },
-        {
-          "className": "section-brief",
-          "headlineClass": "lower-headline",
-          "source": "The Bengaluru Live",
-          "kicker": "SOUTH WESTERN RAILWAY • KYATSANDRA WORK",
-          "headline": "TRACK WORK TO DISRUPT BENGALURU-DIVISION TRAINS THROUGH JANUARY 6",
-          "paragraphs": [
-            "Railways have cancelled, diverted or rescheduled several services from December 30 to January 6 for subway girder work at Kyatsandra Goods Yard.",
-            "Affected services include trains on Bengaluru–Tumakuru and Bengaluru–Mysuru routes; passengers should check the revised timetable before travel."
-          ],
-          "moreUrl": "https://thebengalurulive.com/bengaluru-tumakuru-mysuru-trains-cancelled-diverted-rescheduled-december-30-january-6-kyatsandra-limited-height-subway/"
+          "moreUrl": "https://thebengalurulive.com/karnataka-cabinet-meeting-december-31-postponed-january-4-2027/"
         }
       ]
     },
     {
-      "separator": "— INDIA • TAX REFORM, REGIONAL FLIGHTS & TESTING —",
+      "separator": "— INDIA • WEATHER, AVIATION & PUBLIC POLICY —",
       "className": "news-section foreign-section",
-      "ariaLabel": "GST amendments, UDAN airport services and National Test House staffing",
+      "ariaLabel": "Kashmir avalanche, dense fog alerts and aviation policy",
       "stories": [
         {
           "className": "section-lead city-lead",
           "headlineClass": "section-headline",
-          "source": "The Indian Express",
-          "kicker": "PARLIAMENT • GST AMENDMENTS",
-          "headline": "PARLIAMENT CLEARS GST BILLS THAT REMOVE TAX OFFICERS’ ARREST POWERS",
+          "source": "Akashvani News",
+          "kicker": "NORTH INDIA • WINTER WEATHER",
+          "headline": "IMD ISSUES ORANGE ALERT FOR VERY DENSE FOG IN FOUR STATES",
           "paragraphs": [
-            "Parliament passed three amendments to GST laws, including removal of tax officers’ arrest powers and a higher prosecution threshold, according to the report.",
-            "The changes are intended to simplify compliance; the new rules take effect on different dates in 2027."
+            "The India Meteorological Department issued an orange warning for very dense fog in Delhi, Haryana, Chandigarh and Punjab on December 31.",
+            "Cold-wave conditions were also forecast in Himachal Pradesh, Jammu and Kashmir and Ladakh through January 1, with reduced visibility likely to affect travel."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/"
+          "moreUrl": "https://newsonair.gov.in/imd-issues-orange-alert-for-very-dense-fog-in-haryana-punjab-chandigarh-and-delhi-today/"
         },
         {
           "className": "section-brief",
@@ -179,7 +174,7 @@
           "headline": "18 UDAN AIRPORTS HAVE NO SCHEDULED FLIGHTS, PARLIAMENT TOLD",
           "paragraphs": [
             "The government told the Rajya Sabha that 18 airports developed under the UDAN regional connectivity scheme currently have no scheduled services.",
-            "It also said 191 routes stopped operating after the end of viability-gap funding; ₹707.91 crore was spent on developing 16 of the airports."
+            "It also said 191 routes stopped operating after viability-gap funding ended; ₹707.91 crore was spent developing 16 of those airports."
           ],
           "moreUrl": "https://www.hindustantimes.com/india-news/no-scheduled-flights-at-18-udan-airports-191-rcs-routes-discontinued-after-3-yr-tenure-aviation-minister-tells-rajya-sabha-101798508838049.html"
         },
@@ -187,56 +182,56 @@
           "className": "section-brief",
           "headlineClass": "lower-headline",
           "source": "The Indian Express",
-          "kicker": "INDIA • PRODUCT TESTING",
-          "headline": "PANEL FLAGS VACANCIES AT NATIONAL TEST HOUSE",
+          "kicker": "INDIA • SHIPPING SECURITY",
+          "headline": "INDIA CONDEMNS DRONE ATTACK THAT KILLED SEAFARER",
           "paragraphs": [
-            "A parliamentary panel said only 377 of 712 sanctioned posts were filled at the National Test House, including 58 vacancies among 99 scientific-assistant posts.",
-            "The committee warned that planned specialist laboratories could not deliver their intended work without trained staff."
+            "India condemned the attack on the commercial vessel MV Ocean Freedom in the Strait of Hormuz, in which Indian seafarer Tudar Bellarmine Fernando died.",
+            "The other 16 Indian crew members were reported safe, and authorities were arranging repatriation of Fernando’s remains."
           ],
-          "moreUrl": "https://indianexpress.com/article/india/national-test-house-staff-shortage-parliamentary-panel-report-11024842/"
+          "moreUrl": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/lite/"
         }
       ]
     },
     {
-      "separator": "— SPORT • WORLD CHESS, WOMEN’S CRICKET & DOMESTIC ONE-DAY —",
+      "separator": "— SPORT • CHESS, WOMEN’S CRICKET & THROWBALL —",
       "className": "news-section sports-section",
-      "ariaLabel": "World Rapid chess title, India South Africa women’s T20 and Vijay Hazare Trophy",
+      "ariaLabel": "World Blitz chess, women’s T20 series and throwball international cup",
       "stories": [
         {
           "className": "section-lead",
           "headlineClass": "section-headline",
-          "source": "FIDE / The Indian Express",
-          "kicker": "CHESS • WORLD RAPID CHAMPIONSHIP",
-          "headline": "PRANAV VENKATESH WINS WORLD RAPID TITLE AT 20",
+          "source": "Akashvani News",
+          "kicker": "CHESS • WORLD BLITZ",
+          "headline": "CARLSEN CLAIMS RECORD 10TH WORLD BLITZ CHESS TITLE",
           "paragraphs": [
-            "Chennai grandmaster Pranav Venkatesh became only the second Indian to win the World Rapid Championship, finishing unbeaten on 10 points from 13 rounds.",
-            "He sealed the title with a final-round win over R Praggnanandhaa, while Magnus Carlsen finished half a point behind."
+            "Magnus Carlsen won the FIDE World Blitz Championship in Istanbul, extending his record with a 10th title.",
+            "Türkiye’s Ediz Gürel finished runner-up after the final."
           ],
-          "moreUrl": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+          "moreUrl": "https://newsonair.gov.in/category/sports/?filter_by=featured"
         },
         {
           "className": "section-brief listings-box",
           "headlineClass": "lower-headline",
-          "source": "ThePrint / PTI",
-          "kicker": "WOMEN’S CRICKET • INDIA IN SOUTH AFRICA",
-          "headline": "SOUTH AFRICA LEVEL T20I SERIES WITH 29-RUN WIN OVER INDIA",
+          "source": "India Today",
+          "kicker": "WOMEN’S CRICKET • SOUTH AFRICA TOUR",
+          "headline": "SOUTH AFRICA BEAT INDIA BY SEVEN WICKETS TO TAKE SERIES 2–1",
           "paragraphs": [
-            "South Africa beat India by 29 runs in Potchefstroom to tie the three-match series 1–1.",
-            "Marizanne Kapp made 71 from 39 balls and Chloe Tryon took a career-best five wickets for 16 runs."
+            "South Africa won the third T20I by seven wickets and clinched the series 2–1 after India had taken the opening match.",
+            "The hosts won the final two games, completing a comeback in the series."
           ],
-          "moreUrl": "https://theprint.in/sport/kapp-tryon-star-as-south-africa-level-t20i-series-with-29-run-win/3139764/?amp="
+          "moreUrl": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31"
         },
         {
           "className": "section-brief classifieds-box",
           "headlineClass": "lower-headline",
-          "source": "India.com / ANI",
-          "kicker": "VIJAY HAZARE TROPHY • MUMBAI",
-          "headline": "JAISWAL HITS FOURTH CENTURY OF SEASON IN MUMBAI WIN",
+          "source": "DD News Arunachal",
+          "kicker": "THROWBALL • INTERNATIONAL CUP",
+          "headline": "INDIA WINS BOTH MEN’S AND WOMEN’S THROWBALL TITLES",
           "paragraphs": [
-            "Yashasvi Jaiswal scored 137 against Haryana in the Vijay Hazare Trophy, his fourth century of the season.",
-            "The Mumbai opener equalled Prithvi Shaw’s mark for the most centuries by a Mumbai batter in one Vijay Hazare season."
+            "India won the men’s final against Bangladesh and the women’s final against Sri Lanka at the 2026 Throwball International Cup in Itanagar.",
+            "The three-day event featured teams from India, the United States, Bangladesh, Nepal and Sri Lanka."
           ],
-          "moreUrl": "https://www.ipl.com/cricket/news/vijay-hazare-trophy-2026-27-yashasvi-jaiswal-smashes-unbeaten-137-against-haryana/"
+          "moreUrl": "https://www.youtube.com/watch?v=Tg79xD9qcwc"
         }
       ]
     }
